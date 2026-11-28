@@ -1,5 +1,70 @@
 [
   {
+    "id": 52085,
+    "projectId": 5386,
+    "projectName": "This War of Mine: Second Edition",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "this-war-of-mine-second-edition",
+    "title": "English edition's SHIPPING UPDATE #5",
+    "excerpt": "Check out today's fulfillment progress report for the English edition!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5386/44ab4603-9f52-453f-9433-6b627a5b0684.webp",
+    "publishedAt": "2026-11-28T17:50:41.53Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/38",
+    "sequenceNumber": 38
+  },
+  {
+    "id": 51050,
+    "projectId": 10031,
+    "projectName": "The Thing: The Boardgame & The Cardgame",
+    "projectCreator": "pendragon-game-studio-srl",
+    "projectSlug": "the-thing-the-boardgame--the-cardgame",
+    "title": "Localization update",
+    "excerpt": "Update on the French and German Localizations",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/10031/fe2244ae-a444-45be-aa9e-c5ecd10c0d4a.png",
+    "publishedAt": "2026-11-28T16:00:00Z",
+    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/21",
+    "sequenceNumber": 21
+  },
+  {
+    "id": 50967,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Penitent",
+    "excerpt": "Not everything on the Continent stays buried!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/88c4afe0-cff9-4963-9eec-8659f2c683c4.jpg",
+    "publishedAt": "2026-11-28T14:42:38.977Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/12",
+    "sequenceNumber": 12
+  },
+  {
+    "id": 51040,
+    "projectId": 6398,
+    "projectName": "Feed the Kraken: Sea of Shadows",
+    "projectCreator": "funtails-gmbh",
+    "projectSlug": "feed-the-kraken-sea-of-shadows",
+    "title": "The Last Weekend!",
+    "excerpt": "Let’s take a close look at how the new Shadow Tiles and Cult Rituals work...",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6398/9ada5fb7-853d-4b61-bf43-5a30b484568f.png",
+    "publishedAt": "2026-11-28T12:38:48.373Z",
+    "url": "https://gamefound.com/en/projects/funtails-gmbh/feed-the-kraken-sea-of-shadows/updates/10",
+    "sequenceNumber": 10
+  },
+  {
+    "id": 51070,
+    "projectId": 13010,
+    "projectName": "Dice Valley",
+    "projectCreator": "smart-flamingo",
+    "projectSlug": "dice-valley",
+    "title": "STRETCH GOALS SUMMARY / LANGUAGE VERSIONS / HOW 2 PLAY VIDEO",
+    "excerpt": "In this update we talk about unlocked stretch goals and exciting things to come.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13010/c09987de-7015-4b8a-a8b5-eb6a94a3ba1a.png",
+    "publishedAt": "2026-11-28T11:06:23.09Z",
+    "url": "https://gamefound.com/en/projects/smart-flamingo/dice-valley/updates/8",
+    "sequenceNumber": 8
+  },
+  {
     "id": 51061,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -24,32 +89,6 @@
     "publishedAt": "2026-11-27T17:32:18.26Z",
     "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/15",
     "sequenceNumber": 15
-  },
-  {
-    "id": 51044,
-    "projectId": 10031,
-    "projectName": "The Thing: The Boardgame & The Cardgame",
-    "projectCreator": "pendragon-game-studio-srl",
-    "projectSlug": "the-thing-the-boardgame--the-cardgame",
-    "title": "It's time to Stretch Things out!",
-    "excerpt": "Campaign Stretch Goals Reveal",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/10031/ed7c8a5e-021e-43bb-97bd-0308994f9924.png",
-    "publishedAt": "2026-11-27T16:00:00Z",
-    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/20",
-    "sequenceNumber": 20
-  },
-  {
-    "id": 50961,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Wham-A-Wham",
-    "excerpt": "Wham, Bam, Glam-A-Wham! It's Day 11!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/896e446c-617e-4804-af66-c9ea0e14b43f.jpg",
-    "publishedAt": "2026-11-27T15:18:07.843Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/11",
-    "sequenceNumber": 11
   },
   {
     "id": 51031,
@@ -182,19 +221,6 @@
     "sequenceNumber": 20
   },
   {
-    "id": 50886,
-    "projectId": 13010,
-    "projectName": "Dice Valley",
-    "projectCreator": "smart-flamingo",
-    "projectSlug": "dice-valley",
-    "title": "SPANISH VERSION UNLOCKED / NEW ADD-ONS",
-    "excerpt": "We've done it! The Spanish version has been unlocked! We've also added new add-ons.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13010/fb2d6627-2986-4530-aadb-aa8f8fe110ce.png",
-    "publishedAt": "2026-11-24T15:38:14.83Z",
-    "url": "https://gamefound.com/en/projects/smart-flamingo/dice-valley/updates/7",
-    "sequenceNumber": 7
-  },
-  {
     "id": 50870,
     "projectId": 10157,
     "projectName": "Aeon's End: System Overload",
@@ -312,19 +338,6 @@
     "sequenceNumber": 18
   },
   {
-    "id": 50490,
-    "projectId": 6398,
-    "projectName": "Feed the Kraken: Sea of Shadows",
-    "projectCreator": "funtails-gmbh",
-    "projectSlug": "feed-the-kraken-sea-of-shadows",
-    "title": "We are halfway there!",
-    "excerpt": "Check out the new Pledge Guide and watch an interview with Maikel",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6398/ea094bb5-62aa-4097-a61a-c7d2408e0545.png",
-    "publishedAt": "2026-11-19T14:37:35.657Z",
-    "url": "https://gamefound.com/en/projects/funtails-gmbh/feed-the-kraken-sea-of-shadows/updates/9",
-    "sequenceNumber": 9
-  },
-  {
     "id": 50688,
     "projectId": 13329,
     "projectName": "Transformers: Resistance",
@@ -375,19 +388,6 @@
     "publishedAt": "2026-11-16T18:05:17.043Z",
     "url": "https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/47",
     "sequenceNumber": 47
-  },
-  {
-    "id": 50512,
-    "projectId": 5386,
-    "projectName": "This War of Mine: Second Edition",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "this-war-of-mine-second-edition",
-    "title": "English edition's SHIPPING UPDATE #4",
-    "excerpt": "Check out today's fulfillment progress report for the English edition!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5386/10d9f4d6-61bc-4fea-bfec-cdaf5e9056d6.jpg",
-    "publishedAt": "2026-11-16T15:55:57.217Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/37",
-    "sequenceNumber": 37
   },
   {
     "id": 50419,
