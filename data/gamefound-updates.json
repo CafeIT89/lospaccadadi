@@ -1,5 +1,18 @@
 [
   {
+    "id": 52089,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "The West beyond the gunfight",
+    "excerpt": "Exploring the frontier, managing supplies, meeting strangers, and taking on jobs that don't always require a gun.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/fae25db0-3781-4962-aa1f-375c8408a8a9.png",
+    "publishedAt": "2026-11-28T21:43:03.65Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/16",
+    "sequenceNumber": 16
+  },
+  {
     "id": 52085,
     "projectId": 5386,
     "projectName": "This War of Mine: Second Edition",
@@ -76,19 +89,6 @@
     "publishedAt": "2026-11-27T20:21:03.813Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/7",
     "sequenceNumber": 7
-  },
-  {
-    "id": 51065,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "How Dust in the Wind came to be",
-    "excerpt": "The origins of the game and the long road from Vietnam to the Wild West. Also, check out the next chapter in our Paragraph Game!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/4cd50b7f-1374-4b0b-9e5e-bbec4873165c.png",
-    "publishedAt": "2026-11-27T17:32:18.26Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/15",
-    "sequenceNumber": 15
   },
   {
     "id": 51031,
