@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-29T07:17:27.019Z",
+  "updatedAt": "2026-11-29T20:27:14.140Z",
   "projects": [
     {
       "name": "The Thing: The Boardgame & The Cardgame",
       "creator": "Pendragon Game Studio srl",
       "url": "https://gamefound.com/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/10031/70fed4be-3f15-4d8b-ba54-b6b719be76f5.png",
-      "fundsGathered": 584639.77,
+      "fundsGathered": 614199.89,
       "currency": "EUR",
-      "backerCount": 4127,
+      "backerCount": 4338,
       "campaignEndDate": "2026-12-01T16:00:00Z"
     },
     {
@@ -16,39 +16,39 @@
       "creator": "Funtails GmbH",
       "url": "https://gamefound.com/projects/funtails-gmbh/feed-the-kraken-sea-of-shadows",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/6398/ed15fa6d-e04a-436b-84b6-3a3cefb9f2ca.png",
-      "fundsGathered": 331647.55,
+      "fundsGathered": 354810.01,
       "currency": "EUR",
-      "backerCount": 2145,
+      "backerCount": 2295,
       "campaignEndDate": "2026-12-01T17:00:00Z"
-    },
-    {
-      "name": "Dust in the Wind",
-      "creator": "PHALANX",
-      "url": "https://gamefound.com/projects/phalanx/dust-in-the-wind",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/8199/01363ef0-2caa-4d97-aaab-9b860d8dda09.png",
-      "fundsGathered": 186735.71,
-      "currency": "EUR",
-      "backerCount": 939,
-      "campaignEndDate": "2026-12-10T20:30:00Z"
     },
     {
       "name": "The Breach: Reprint & Hellcore expansion",
       "creator": "Ludus Magnus Studio",
       "url": "https://gamefound.com/projects/lms/thebreach-reprint-hellcoreexpansion",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9795/b9a31b4d-706f-4939-af4c-a6845d3d5f83.png",
-      "fundsGathered": 185808.67,
+      "fundsGathered": 188127.75,
       "currency": "EUR",
-      "backerCount": 1129,
+      "backerCount": 1145,
       "campaignEndDate": "2026-12-10T22:00:00Z"
+    },
+    {
+      "name": "Dust in the Wind",
+      "creator": "PHALANX",
+      "url": "https://gamefound.com/projects/phalanx/dust-in-the-wind",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/8199/01363ef0-2caa-4d97-aaab-9b860d8dda09.png",
+      "fundsGathered": 187538.75,
+      "currency": "EUR",
+      "backerCount": 942,
+      "campaignEndDate": "2026-12-10T20:30:00Z"
     },
     {
       "name": "Mindbug - Dinopunk",
       "creator": "Nerdlab Games",
       "url": "https://gamefound.com/projects/marvin-hegen/mindbug-dinopunk",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg",
-      "fundsGathered": 157678.06,
+      "fundsGathered": 161335.76,
       "currency": "EUR",
-      "backerCount": 1309,
+      "backerCount": 1342,
       "campaignEndDate": "2026-12-12T21:00:00Z"
     }
   ]

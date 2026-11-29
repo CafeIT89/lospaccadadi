@@ -1,16 +1,42 @@
 [
   {
-    "id": 52089,
+    "id": 52101,
     "projectId": 8199,
     "projectName": "Dust in the Wind",
     "projectCreator": "phalanx",
     "projectSlug": "dust-in-the-wind",
-    "title": "The West beyond the gunfight",
-    "excerpt": "Exploring the frontier, managing supplies, meeting strangers, and taking on jobs that don't always require a gun.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/fae25db0-3781-4962-aa1f-375c8408a8a9.png",
-    "publishedAt": "2026-11-28T21:43:03.65Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/16",
-    "sequenceNumber": 16
+    "title": "Inside a scenario",
+    "excerpt": "From exploring the frontier to making difficult choices, surviving a gunfight, and seeing what your Characters have accomplished. Plus, the next chapter in our Paragraph Game!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/adf60fe3-ef3d-4a03-8cd7-21a80dccdd2d.png",
+    "publishedAt": "2026-11-29T16:59:26.223Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/17",
+    "sequenceNumber": 17
+  },
+  {
+    "id": 51060,
+    "projectId": 10031,
+    "projectName": "The Thing: The Boardgame & The Cardgame",
+    "projectCreator": "pendragon-game-studio-srl",
+    "projectSlug": "the-thing-the-boardgame--the-cardgame",
+    "title": "Final 48 Hours!",
+    "excerpt": "Final 48 Hours and great news for Norwegian Outpost!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/10031/d36da113-ce15-49ce-9bec-56f58c764175.png",
+    "publishedAt": "2026-11-29T16:00:00Z",
+    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/22",
+    "sequenceNumber": 22
+  },
+  {
+    "id": 50969,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Reckless Apprentice",
+    "excerpt": "Playing with Fire",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/c0b53540-97a5-4c11-a6e8-cb824913fe7b.jpg",
+    "publishedAt": "2026-11-29T14:08:43.303Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/13",
+    "sequenceNumber": 13
   },
   {
     "id": 52085,
@@ -24,32 +50,6 @@
     "publishedAt": "2026-11-28T17:50:41.53Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/38",
     "sequenceNumber": 38
-  },
-  {
-    "id": 51050,
-    "projectId": 10031,
-    "projectName": "The Thing: The Boardgame & The Cardgame",
-    "projectCreator": "pendragon-game-studio-srl",
-    "projectSlug": "the-thing-the-boardgame--the-cardgame",
-    "title": "Localization update",
-    "excerpt": "Update on the French and German Localizations",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/10031/fe2244ae-a444-45be-aa9e-c5ecd10c0d4a.png",
-    "publishedAt": "2026-11-28T16:00:00Z",
-    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/21",
-    "sequenceNumber": 21
-  },
-  {
-    "id": 50967,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Penitent",
-    "excerpt": "Not everything on the Continent stays buried!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/88c4afe0-cff9-4963-9eec-8659f2c683c4.jpg",
-    "publishedAt": "2026-11-28T14:42:38.977Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/12",
-    "sequenceNumber": 12
   },
   {
     "id": 51040,
