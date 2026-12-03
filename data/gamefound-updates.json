@@ -1,5 +1,109 @@
 [
   {
+    "id": 52305,
+    "projectId": 8534,
+    "projectName": "Call of Cthulhu: Old Ones Origins",
+    "projectCreator": "chaosium",
+    "projectSlug": "call-of-cthulhu-old-ones-origins",
+    "title": "Update 34",
+    "excerpt": "Update 34",
+    "image": "https://imgcdn.gamefound.com/projectimage/projects/8534/836e992f-a1f0-4a32-9de6-4ad0c05f95dd.png",
+    "publishedAt": "2026-12-02T21:10:56.883Z",
+    "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/34",
+    "sequenceNumber": 34
+  },
+  {
+    "id": 52227,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Humble Priest",
+    "excerpt": "Never underestimate the power of a little faith! Today's preorder bonus introduces the Humble Priest miniature, a supportive Pawn whose abilities can keep your most valuable Characters in the fight, even after his own has ended.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/a964acbb-80b2-4d6b-8f87-160acaacd955.png",
+    "publishedAt": "2026-12-02T18:30:19.507Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/16",
+    "sequenceNumber": 16
+  },
+  {
+    "id": 52226,
+    "projectId": 11645,
+    "projectName": "Grimdark Future: Jade Claw",
+    "projectCreator": "onepagerules",
+    "projectSlug": "grimdark-future-jade-claw",
+    "title": "Late Pledge Now Open!",
+    "excerpt": "If you missed the campaign or want to add more items to your pledge, Late Pledge is Now Open for Grimdark Future: Jade & Claw for a limited time.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11645/243eee77-2d56-441d-a6c2-793dca867bce.jpg",
+    "publishedAt": "2026-12-02T18:10:29.603Z",
+    "url": "https://gamefound.com/en/projects/onepagerules/grimdark-future-jade-claw/updates/24",
+    "sequenceNumber": 24
+  },
+  {
+    "id": 50780,
+    "projectId": 6025,
+    "projectName": "Here to Slay DUNGEONS",
+    "projectCreator": "unstable-games",
+    "projectSlug": "here-to-slay-dungeons",
+    "title": "Play Here to Slay DUNGEONS Online Now! 🤯🔥",
+    "excerpt": "You can now play Here to Slay DUNGEONS online through Gamefound Play + we’re reopening Pledge Manager!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6025/2cae778a-4c72-4f95-9626-80d7e98dce20.jpg",
+    "publishedAt": "2026-12-02T17:11:46.75Z",
+    "url": "https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/48",
+    "sequenceNumber": 48
+  },
+  {
+    "id": 52286,
+    "projectId": 10031,
+    "projectName": "The Thing: The Boardgame & The Cardgame",
+    "projectCreator": "pendragon-game-studio-srl",
+    "projectSlug": "the-thing-the-boardgame--the-cardgame",
+    "title": "Thank you for this incredible campaign!",
+    "excerpt": "Thank You to the Community and Crowdfunding Campaign recap",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/10031/456eca57-9e4d-45b6-bfd3-6bd621347d4c.png",
+    "publishedAt": "2026-12-02T16:00:00Z",
+    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/26",
+    "sequenceNumber": 26
+  },
+  {
+    "id": 52280,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "The Age of Horses",
+    "excerpt": "Before we unveil the final small expansion tomorrow, let’s take a look back at the first one: the Horses expansion, and what it brings to your Dust in the Wind experience!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/d366e4ea-e16c-4fa7-ac24-af7f6301157e.png",
+    "publishedAt": "2026-12-02T14:45:33.63Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/20",
+    "sequenceNumber": 20
+  },
+  {
+    "id": 52208,
+    "projectId": 4392,
+    "projectName": "Blasphemous: The Board Game",
+    "projectCreator": "lms",
+    "projectSlug": "blasphemous-the-boardgame",
+    "title": "Beyond the Veil of Dreams",
+    "excerpt": "Wounds of Eventide spotlight and Pre-production Update",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4392/bc501fca-cfe6-4539-b6e1-b3f048539bfa.png",
+    "publishedAt": "2026-12-02T11:19:45.907Z",
+    "url": "https://gamefound.com/en/projects/lms/blasphemous-the-boardgame/updates/55",
+    "sequenceNumber": 55
+  },
+  {
+    "id": 52241,
+    "projectId": 13247,
+    "projectName": "The Waste of Parts: Siren Signals",
+    "projectCreator": "skykingdomgames",
+    "projectSlug": "the-waste-of-parts-siren-signals",
+    "title": "Day 1 - We are funded and new details!",
+    "excerpt": "Transmission Confirmed: We're Funded!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13247/765661ad-1ddd-4aeb-afd4-9ac90f5aa077.png",
+    "publishedAt": "2026-12-02T02:55:52.36Z",
+    "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/5",
+    "sequenceNumber": 5
+  },
+  {
     "id": 52239,
     "projectId": 13309,
     "projectName": "Biozero: Tokyo",
@@ -13,32 +117,6 @@
     "sequenceNumber": 7
   },
   {
-    "id": 52225,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "A Closer Look at the Components",
-    "excerpt": "From Terrain tiles and Combat boards to Character cards and the Action Cylinder — here’s what brings Dust in the Wind to life on the table. Plus another chapter in our Paragraph Game awaits you!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/5eb496ad-76af-478f-9e2b-2a44552747c3.png",
-    "publishedAt": "2026-12-01T21:07:11.633Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/19",
-    "sequenceNumber": 19
-  },
-  {
-    "id": 52202,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "The White Lady",
-    "excerpt": "Not every Monster can be defeated by steel or silver! Discover the White Lady, her haunting abilities, and a new co-op scenario that puts your magical prowess to the test. Plus, experience the game at home with our Demo Print & Play DLC!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/7e907e9d-99ad-42af-8c65-c69a87ea4573.jpg",
-    "publishedAt": "2026-12-01T19:28:56.43Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/15",
-    "sequenceNumber": 15
-  },
-  {
     "id": 52192,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -50,32 +128,6 @@
     "publishedAt": "2026-12-01T18:32:15.03Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/9",
     "sequenceNumber": 9
-  },
-  {
-    "id": 52216,
-    "projectId": 10031,
-    "projectName": "The Thing: The Boardgame & The Cardgame",
-    "projectCreator": "pendragon-game-studio-srl",
-    "projectSlug": "the-thing-the-boardgame--the-cardgame",
-    "title": "Welcome to the Endgame!",
-    "excerpt": "Endgame and Event Cards",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/10031/79b58e9a-4c51-4042-b89e-a1389bee8060.png",
-    "publishedAt": "2026-12-01T16:28:41.417Z",
-    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/25",
-    "sequenceNumber": 25
-  },
-  {
-    "id": 52213,
-    "projectId": 13247,
-    "projectName": "The Waste of Parts: Siren Signals",
-    "projectCreator": "skykingdomgames",
-    "projectSlug": "the-waste-of-parts-siren-signals",
-    "title": "The journey into the Wasteland has begun!",
-    "excerpt": "A signal echoes in the distance",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13247/b421455c-9479-49de-9ce1-ffdcf9761c96.png",
-    "publishedAt": "2026-12-01T16:01:55.58Z",
-    "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/4",
-    "sequenceNumber": 4
   },
   {
     "id": 52194,
@@ -286,19 +338,6 @@
     "sequenceNumber": 18
   },
   {
-    "id": 50869,
-    "projectId": 8534,
-    "projectName": "Call of Cthulhu: Old Ones Origins",
-    "projectCreator": "chaosium",
-    "projectSlug": "call-of-cthulhu-old-ones-origins",
-    "title": "Update 33",
-    "excerpt": "Update 33",
-    "image": "https://imgcdn.gamefound.com/projectimage/projects/8534/836e992f-a1f0-4a32-9de6-4ad0c05f95dd.png",
-    "publishedAt": "2026-11-24T02:08:38.607Z",
-    "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/33",
-    "sequenceNumber": 33
-  },
-  {
     "id": 50868,
     "projectId": 6096,
     "projectName": "The Elder Scrolls: Heroes of Tamriel",
@@ -429,19 +468,6 @@
     "sequenceNumber": 27
   },
   {
-    "id": 50460,
-    "projectId": 6025,
-    "projectName": "Here to Slay DUNGEONS",
-    "projectCreator": "unstable-games",
-    "projectSlug": "here-to-slay-dungeons",
-    "title": "The Party Leader Box looks epic 🤩 (+ Scenario Stream and Timeline)",
-    "excerpt": "Fulfillment begins in a couple of months! Learn more about the road ahead, get a preview of the Party Leader Box, and mark your calendar for our next live Scenario playthrough stream.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6025/612e7f5a-2364-46bb-b842-9d61cdcac97c.png",
-    "publishedAt": "2026-11-16T18:05:17.043Z",
-    "url": "https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/47",
-    "sequenceNumber": 47
-  },
-  {
     "id": 50419,
     "projectId": 13003,
     "projectName": "Infestia",
@@ -570,19 +596,6 @@
     "publishedAt": "2026-11-09T17:41:08.703Z",
     "url": "https://gamefound.com/en/projects/wearecgs/blade-runner-2049/updates/1",
     "sequenceNumber": 1
-  },
-  {
-    "id": 50127,
-    "projectId": 11645,
-    "projectName": "Grimdark Future: Jade Claw",
-    "projectCreator": "onepagerules",
-    "projectSlug": "grimdark-future-jade-claw",
-    "title": "Thank You Again, Everyone!",
-    "excerpt": "Grimdark Future: Jade & Claw has been a fantastic success! Time for us to get back to work making all these new minis!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11645/4af70351-c8ca-4f25-92b9-baf3864cdf6f.jpg",
-    "publishedAt": "2026-11-06T22:54:50.493Z",
-    "url": "https://gamefound.com/en/projects/onepagerules/grimdark-future-jade-claw/updates/23",
-    "sequenceNumber": 23
   },
   {
     "id": 50105,
@@ -804,19 +817,6 @@
     "publishedAt": "2026-10-21T14:51:57.853Z",
     "url": "https://gamefound.com/en/projects/hexa-house/barbaric-crown-of-the-frost/updates/20",
     "sequenceNumber": 20
-  },
-  {
-    "id": 48117,
-    "projectId": 4392,
-    "projectName": "Blasphemous: The Board Game",
-    "projectCreator": "lms",
-    "projectSlug": "blasphemous-the-boardgame",
-    "title": "Fire & Madness",
-    "excerpt": "October Pre-Production Update",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4392/df157ed0-464c-46aa-a64a-5fdc0aaa348d.jpg",
-    "publishedAt": "2026-10-20T12:14:53.727Z",
-    "url": "https://gamefound.com/en/projects/lms/blasphemous-the-boardgame/updates/54",
-    "sequenceNumber": 54
   },
   {
     "id": 48116,
