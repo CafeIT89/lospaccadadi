@@ -1,5 +1,83 @@
 [
   {
+    "id": 52401,
+    "projectId": 11645,
+    "projectName": "Grimdark Future: Jade Claw",
+    "projectCreator": "onepagerules",
+    "projectSlug": "grimdark-future-jade-claw",
+    "title": "First Wave of Digital Rewards are Going Out!",
+    "excerpt": "We're happy to announce that the first wave of Grimdark Future: Jade & Claw Digital Rewards are Going Out!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11645/9761627b-66de-4263-abc4-37991abf0ac7.png",
+    "publishedAt": "2026-12-04T20:39:08.177Z",
+    "url": "https://gamefound.com/en/projects/onepagerules/grimdark-future-jade-claw/updates/25",
+    "sequenceNumber": 25
+  },
+  {
+    "id": 52289,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "King Of The Wolves",
+    "excerpt": "The hunt takes a dangerous turn with the King of the Wolves alternate Monster profile and a new Co-Op scenario! Plus, discover how to assemble your ideal company using the Quick Play coin system and Competitive points.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/3af48739-fb75-4bb8-90c5-195eb8437282.png",
+    "publishedAt": "2026-12-04T19:09:03.017Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/18",
+    "sequenceNumber": 18
+  },
+  {
+    "id": 52352,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "What We're Testing Now, and What Comes After the Campaign",
+    "excerpt": "Scenario writing and testing remain top priorities for the core game, as is working on combat balance and campaign ratings.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/273f13b4-416f-4dc8-b0a0-c63341af1230.jpg",
+    "publishedAt": "2026-12-04T17:30:00Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/22",
+    "sequenceNumber": 22
+  },
+  {
+    "id": 52371,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Off-Day update: S.T.A.L.K.E.R. The Board Game REPRINT",
+    "excerpt": "Today we're back with an extra update to shed some more light on S.T.A.L.K.E.R. TBG, for which we offer a reprint in this campaign.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8527/f3a8f8da-bc1a-46bc-b809-d2df1cb4c1cd.jpg",
+    "publishedAt": "2026-12-04T16:13:00Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/11",
+    "sequenceNumber": 11
+  },
+  {
+    "id": 52374,
+    "projectId": 6043,
+    "projectName": "Echoes of Arkham",
+    "projectCreator": "dark-gate-games",
+    "projectSlug": "echoes-of-arkham",
+    "title": "New Horrors Take Shape",
+    "excerpt": "New illustrations and the latest progress on the development of The Void Unveiled.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6043/aa3d791f-1597-41fc-b3e0-0cde369862b7.jpg",
+    "publishedAt": "2026-12-04T12:19:02.827Z",
+    "url": "https://gamefound.com/en/projects/dark-gate-games/echoes-of-arkham/updates/40",
+    "sequenceNumber": 40
+  },
+  {
+    "id": 52257,
+    "projectId": 4792,
+    "projectName": "DMD: Forbidden Reaches",
+    "projectCreator": "asmodee",
+    "projectSlug": "dmd-forbidden-reaches",
+    "title": "Production Update",
+    "excerpt": "Bigzilla Plastic Previews and Bigthulhu's Packing Progress.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4792/339d23ec-69b9-454d-8af0-52696a80f46d.png",
+    "publishedAt": "2026-12-04T12:03:00Z",
+    "url": "https://gamefound.com/en/projects/asmodee/dmd-forbidden-reaches/updates/102",
+    "sequenceNumber": 102
+  },
+  {
     "id": 52319,
     "projectId": 11418,
     "projectName": "Aberration: Oblivion's Embrace",
@@ -13,32 +91,6 @@
     "sequenceNumber": 26
   },
   {
-    "id": 52351,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "Metal, Wood, Leather and Ammo",
-    "excerpt": "The final small expansion, Iron & Ember, delivers crafting mechanics and special ammunition! In addition, another chapter in our Paragraph Game is ready for you.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/ab245746-1fa5-4fc7-8187-07a6253fc6dd.png",
-    "publishedAt": "2026-12-03T18:45:50.883Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/21",
-    "sequenceNumber": 21
-  },
-  {
-    "id": 52228,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Greater Cockatrice & Shrieker",
-    "excerpt": "Two alternate Monster profiles, two new digital scenarios, and twice the trouble! Meet the Greater Cockatrice and Shrieker, and discover how Competitive Play puts your tactical skills to the test.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/db46da14-fbda-4351-8dcd-25160f529774.jpg",
-    "publishedAt": "2026-12-03T18:18:26.07Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/17",
-    "sequenceNumber": 17
-  },
-  {
     "id": 48121,
     "projectId": 9719,
     "projectName": "The Lord of the Rings: Ascension",
@@ -50,19 +102,6 @@
     "publishedAt": "2026-12-03T17:00:00Z",
     "url": "https://gamefound.com/en/projects/stoneblade/the-lord-of-the-rings-ascension/updates/52",
     "sequenceNumber": 52
-  },
-  {
-    "id": 52333,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Day 3: Another Stretch Goal revealed - Choose your Scoundrel | New add-on - When the Dust Settles",
-    "excerpt": "Welcome to Day 3 of the Heist, Scoundrels! Today, we come to you with a Stretch Goal of your choice - the new Scoundrel that will join the crew, and a very special add-on that will give you a slightly different story from Firstlight.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8527/d666c1a4-33a7-4c39-9d1e-367f14e73050.jpg",
-    "publishedAt": "2026-12-03T16:43:31.61Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/10",
-    "sequenceNumber": 10
   },
   {
     "id": 52324,
@@ -102,19 +141,6 @@
     "publishedAt": "2026-12-02T21:10:56.883Z",
     "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/34",
     "sequenceNumber": 34
-  },
-  {
-    "id": 52226,
-    "projectId": 11645,
-    "projectName": "Grimdark Future: Jade Claw",
-    "projectCreator": "onepagerules",
-    "projectSlug": "grimdark-future-jade-claw",
-    "title": "Late Pledge Now Open!",
-    "excerpt": "If you missed the campaign or want to add more items to your pledge, Late Pledge is Now Open for Grimdark Future: Jade & Claw for a limited time.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11645/243eee77-2d56-441d-a6c2-793dca867bce.jpg",
-    "publishedAt": "2026-12-02T18:10:29.603Z",
-    "url": "https://gamefound.com/en/projects/onepagerules/grimdark-future-jade-claw/updates/24",
-    "sequenceNumber": 24
   },
   {
     "id": 50780,
@@ -414,19 +440,6 @@
     "publishedAt": "2026-11-20T17:47:30.16Z",
     "url": "https://gamefound.com/en/projects/chip-theory-games/20-strong-awaken-realms-nemesis/updates/18",
     "sequenceNumber": 18
-  },
-  {
-    "id": 50616,
-    "projectId": 4792,
-    "projectName": "DMD: Forbidden Reaches",
-    "projectCreator": "asmodee",
-    "projectSlug": "dmd-forbidden-reaches",
-    "title": "Production Update",
-    "excerpt": "Print Proofs, Dream Dice, New Plastics, and a Fully Assembled Forbidden Reaches!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4792/3176d485-7c88-4794-8fd3-53464f7ef675.png",
-    "publishedAt": "2026-11-20T13:02:00Z",
-    "url": "https://gamefound.com/en/projects/asmodee/dmd-forbidden-reaches/updates/101",
-    "sequenceNumber": 101
   },
   {
     "id": 50702,
@@ -856,19 +869,6 @@
     "publishedAt": "2026-10-19T04:30:16.507Z",
     "url": "https://gamefound.com/en/projects/boiling-point-games/ready-set-fight/updates/3",
     "sequenceNumber": 3
-  },
-  {
-    "id": 47887,
-    "projectId": 6043,
-    "projectName": "Echoes of Arkham",
-    "projectCreator": "dark-gate-games",
-    "projectSlug": "echoes-of-arkham",
-    "title": "Development Update – Beyond the Veil",
-    "excerpt": "New Artwork, Miniatures Ahead of Schedule.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6043/0ed13071-bdc1-4e39-994b-597529cae7d0.jpg",
-    "publishedAt": "2026-10-15T09:24:17.937Z",
-    "url": "https://gamefound.com/en/projects/dark-gate-games/echoes-of-arkham/updates/39",
-    "sequenceNumber": 39
   },
   {
     "id": 46537,
