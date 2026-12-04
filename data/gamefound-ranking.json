@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T07:03:33.371Z",
+  "updatedAt": "2026-12-04T07:52:12.028Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 1057805.69,
+      "fundsGathered": 1161434.7,
       "currency": "EUR",
-      "backerCount": 3848,
+      "backerCount": 4232,
       "campaignEndDate": "2026-12-22T19:00:00Z"
     },
     {
@@ -16,9 +16,9 @@
       "creator": "Ludus Magnus Studio",
       "url": "https://gamefound.com/projects/lms/thebreach-reprint-hellcoreexpansion",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9795/b9a31b4d-706f-4939-af4c-a6845d3d5f83.png",
-      "fundsGathered": 198966.85,
+      "fundsGathered": 201678.17,
       "currency": "EUR",
-      "backerCount": 1205,
+      "backerCount": 1217,
       "campaignEndDate": "2026-12-10T22:00:00Z"
     },
     {
@@ -26,9 +26,9 @@
       "creator": "PHALANX",
       "url": "https://gamefound.com/projects/phalanx/dust-in-the-wind",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8199/694f737a-8e4f-42fb-832b-9ef866d9bd8e.png",
-      "fundsGathered": 198093.6,
+      "fundsGathered": 200125.98,
       "currency": "EUR",
-      "backerCount": 1001,
+      "backerCount": 1014,
       "campaignEndDate": "2026-12-10T20:30:00Z"
     },
     {
@@ -36,9 +36,9 @@
       "creator": "Nerdlab Games",
       "url": "https://gamefound.com/projects/marvin-hegen/mindbug-dinopunk",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg",
-      "fundsGathered": 182551.66,
+      "fundsGathered": 185351.16,
       "currency": "EUR",
-      "backerCount": 1516,
+      "backerCount": 1540,
       "campaignEndDate": "2026-12-12T21:00:00Z"
     },
     {
@@ -46,9 +46,9 @@
       "creator": "Yellow King",
       "url": "https://gamefound.com/projects/yellow-king/keyforge-online",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11690/f49eade6-1cff-4878-9a5f-f6834b4fc21e.png",
-      "fundsGathered": 166447,
+      "fundsGathered": 168956.71,
       "currency": "USD",
-      "backerCount": 1061,
+      "backerCount": 1091,
       "campaignEndDate": "2026-12-12T15:00:00Z"
     }
   ]

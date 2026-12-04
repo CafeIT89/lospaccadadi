@@ -1,5 +1,96 @@
 [
   {
+    "id": 52319,
+    "projectId": 11418,
+    "projectName": "Aberration: Oblivion's Embrace",
+    "projectCreator": "ghostfire-gaming",
+    "projectSlug": "aberration-oblivions-embrace-expansion-and-reprint",
+    "title": "Development Update: Playtesting and New Boards",
+    "excerpt": "Development is tracking to schedule, here's a short check-in update!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11418/aac4ab09-95ad-406d-9bc3-233090ff01d1.png",
+    "publishedAt": "2026-12-04T01:24:37.143Z",
+    "url": "https://gamefound.com/en/projects/ghostfire-gaming/aberration-oblivions-embrace-expansion-and-reprint/updates/26",
+    "sequenceNumber": 26
+  },
+  {
+    "id": 52351,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "Metal, Wood, Leather and Ammo",
+    "excerpt": "The final small expansion, Iron & Ember, delivers crafting mechanics and special ammunition! In addition, another chapter in our Paragraph Game is ready for you.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/ab245746-1fa5-4fc7-8187-07a6253fc6dd.png",
+    "publishedAt": "2026-12-03T18:45:50.883Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/21",
+    "sequenceNumber": 21
+  },
+  {
+    "id": 52228,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Greater Cockatrice & Shrieker",
+    "excerpt": "Two alternate Monster profiles, two new digital scenarios, and twice the trouble! Meet the Greater Cockatrice and Shrieker, and discover how Competitive Play puts your tactical skills to the test.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/db46da14-fbda-4351-8dcd-25160f529774.jpg",
+    "publishedAt": "2026-12-03T18:18:26.07Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/17",
+    "sequenceNumber": 17
+  },
+  {
+    "id": 48121,
+    "projectId": 9719,
+    "projectName": "The Lord of the Rings: Ascension",
+    "projectCreator": "stoneblade",
+    "projectSlug": "the-lord-of-the-rings-ascension",
+    "title": "New Art: Cave Troll & Hammerhand's Horn",
+    "excerpt": "We’re back with another look at two new pieces of art from The Lord of the Rings™: Ascension™",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/9719/1ebd5a89-e610-470d-b953-a34034fa484e.png",
+    "publishedAt": "2026-12-03T17:00:00Z",
+    "url": "https://gamefound.com/en/projects/stoneblade/the-lord-of-the-rings-ascension/updates/52",
+    "sequenceNumber": 52
+  },
+  {
+    "id": 52333,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Day 3: Another Stretch Goal revealed - Choose your Scoundrel | New add-on - When the Dust Settles",
+    "excerpt": "Welcome to Day 3 of the Heist, Scoundrels! Today, we come to you with a Stretch Goal of your choice - the new Scoundrel that will join the crew, and a very special add-on that will give you a slightly different story from Firstlight.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8527/d666c1a4-33a7-4c39-9d1e-367f14e73050.jpg",
+    "publishedAt": "2026-12-03T16:43:31.61Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/10",
+    "sequenceNumber": 10
+  },
+  {
+    "id": 52324,
+    "projectId": 11313,
+    "projectName": "Miskatonic Expeditions",
+    "projectCreator": "papertigers",
+    "projectSlug": "miskatonic-expeditions",
+    "title": "From Lovecraftian Horrors to Furry Evolution",
+    "excerpt": "The monsters of Miskatonic Expeditions are finally all gathered! Take a look at some familiar Lovecraftian creatures and discover what we've been up to at Paper Tigers with our newly funded project, EWOLVE!",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11313/eff046ee-5c46-4984-a1e9-acb44d93a750.png",
+    "publishedAt": "2026-12-03T16:04:27.73Z",
+    "url": "https://gamefound.com/en/projects/papertigers/miskatonic-expeditions/updates/28",
+    "sequenceNumber": 28
+  },
+  {
+    "id": 52151,
+    "projectId": 11582,
+    "projectName": "Arkham Horror",
+    "projectCreator": "asmodee",
+    "projectSlug": "arkham-horror",
+    "title": "The Pledge Manager is Open - With 2 Last Investigators and a Twilight Surprise!",
+    "excerpt": "Make sure to complete your Pledge Manager by February 3rd.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11582/7bb5ec45-300c-4bdf-ad8f-9aab8df93f21.png",
+    "publishedAt": "2026-12-03T13:01:15.143Z",
+    "url": "https://gamefound.com/en/projects/asmodee/arkham-horror/updates/99",
+    "sequenceNumber": 99
+  },
+  {
     "id": 52305,
     "projectId": 8534,
     "projectName": "Call of Cthulhu: Old Ones Origins",
@@ -11,19 +102,6 @@
     "publishedAt": "2026-12-02T21:10:56.883Z",
     "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/34",
     "sequenceNumber": 34
-  },
-  {
-    "id": 52227,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Humble Priest",
-    "excerpt": "Never underestimate the power of a little faith! Today's preorder bonus introduces the Humble Priest miniature, a supportive Pawn whose abilities can keep your most valuable Characters in the fight, even after his own has ended.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/a964acbb-80b2-4d6b-8f87-160acaacd955.png",
-    "publishedAt": "2026-12-02T18:30:19.507Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/16",
-    "sequenceNumber": 16
   },
   {
     "id": 52226,
@@ -65,19 +143,6 @@
     "sequenceNumber": 26
   },
   {
-    "id": 52280,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "The Age of Horses",
-    "excerpt": "Before we unveil the final small expansion tomorrow, let’s take a look back at the first one: the Horses expansion, and what it brings to your Dust in the Wind experience!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/d366e4ea-e16c-4fa7-ac24-af7f6301157e.png",
-    "publishedAt": "2026-12-02T14:45:33.63Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/20",
-    "sequenceNumber": 20
-  },
-  {
     "id": 52208,
     "projectId": 4392,
     "projectName": "Blasphemous: The Board Game",
@@ -115,19 +180,6 @@
     "publishedAt": "2026-12-02T00:09:12.24Z",
     "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/7",
     "sequenceNumber": 7
-  },
-  {
-    "id": 52192,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Day 1: We are FUNDED! | The very first Stretch Goal opens the NEW Story Campaign!",
-    "excerpt": "Scoundrels, you've made it - the Heist is now LIVE! Dive into today's update and learn more about the very first Stretch Goal of this campaign.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8527/7adbbb00-3d23-43a1-a00e-be36cbbf8b0c.jpg",
-    "publishedAt": "2026-12-01T18:32:15.03Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/9",
-    "sequenceNumber": 9
   },
   {
     "id": 52194,
@@ -219,19 +271,6 @@
     "publishedAt": "2026-11-28T17:50:41.53Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/38",
     "sequenceNumber": 38
-  },
-  {
-    "id": 48192,
-    "projectId": 9719,
-    "projectName": "The Lord of the Rings: Ascension",
-    "projectCreator": "stoneblade",
-    "projectSlug": "the-lord-of-the-rings-ascension",
-    "title": "New Art: Watcher in the Water",
-    "excerpt": "We’re back with another look at a new piece of art from The Lord of the Rings™: Ascension™",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/9719/8b31d160-e2dc-45a3-975b-2c8ce11c663e.png",
-    "publishedAt": "2026-11-26T17:00:00Z",
-    "url": "https://gamefound.com/en/projects/stoneblade/the-lord-of-the-rings-ascension/updates/51",
-    "sequenceNumber": 51
   },
   {
     "id": 51002,
@@ -533,19 +572,6 @@
     "sequenceNumber": 6
   },
   {
-    "id": 50311,
-    "projectId": 11313,
-    "projectName": "Miskatonic Expeditions",
-    "projectCreator": "papertigers",
-    "projectSlug": "miskatonic-expeditions",
-    "title": "A Quick Update: Add-ons Delivered, Late Pledges and a New Project Incoming!",
-    "excerpt": "Print-and-Play add-on links have been sent, Late Pledges for Miskatonic Expeditions open tomorrow evening, and we have a new Print-and-Play adventure coming to Kickstarter: EWOLVE! Here's everything you need to know.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11313/373ee8db-c586-4b04-b46e-3fec44241d10.png",
-    "publishedAt": "2026-11-11T17:20:00Z",
-    "url": "https://gamefound.com/en/projects/papertigers/miskatonic-expeditions/updates/27",
-    "sequenceNumber": 27
-  },
-  {
     "id": 46607,
     "projectId": 8094,
     "projectName": "Bloodwork: The Reckoning",
@@ -557,19 +583,6 @@
     "publishedAt": "2026-11-10T14:46:06.8Z",
     "url": "https://gamefound.com/en/projects/i-demo-games/bloodwork-the-reckoning/updates/53",
     "sequenceNumber": 53
-  },
-  {
-    "id": 50001,
-    "projectId": 11582,
-    "projectName": "Arkham Horror",
-    "projectCreator": "asmodee",
-    "projectSlug": "arkham-horror",
-    "title": "The Curtain Falls on the Endgame",
-    "excerpt": "You have answered the call!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11582/1f7e3648-26bf-4e16-a5b3-63b5ac8eb37e.png",
-    "publishedAt": "2026-11-10T11:35:31.94Z",
-    "url": "https://gamefound.com/en/projects/asmodee/arkham-horror/updates/98",
-    "sequenceNumber": 98
   },
   {
     "id": 50097,
@@ -661,19 +674,6 @@
     "publishedAt": "2026-11-04T15:54:33.727Z",
     "url": "https://gamefound.com/en/projects/monolith-board-games-sarl/incarnation/updates/6",
     "sequenceNumber": 6
-  },
-  {
-    "id": 49934,
-    "projectId": 11418,
-    "projectName": "Aberration: Oblivion's Embrace",
-    "projectCreator": "ghostfire-gaming",
-    "projectSlug": "aberration-oblivions-embrace-expansion-and-reprint",
-    "title": "Oblivion’s Embrace: A First Look at the Rulebook!",
-    "excerpt": "The Oblivion's Embrace rulebook draft is out now!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11418/ce9403b9-f33a-4855-be04-9e8a07e44994.png",
-    "publishedAt": "2026-11-04T03:13:02.42Z",
-    "url": "https://gamefound.com/en/projects/ghostfire-gaming/aberration-oblivions-embrace-expansion-and-reprint/updates/25",
-    "sequenceNumber": 25
   },
   {
     "id": 49859,
