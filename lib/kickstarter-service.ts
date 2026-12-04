@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 
 import { redis } from "@/lib/redis";
 
@@ -79,35 +80,35 @@ function isCacheValue(
   );
 }
 
-export async function getCachedKickstarterProjects(): Promise<
-  KickstarterProject[]
-> {
-  try {
-    const stored =
-      await redis.get<unknown>(CACHE_KEY);
+export const getCachedKickstarterProjects = cache(
+  async (): Promise<KickstarterProject[]> => {
+    try {
+      const stored =
+        await redis.get<unknown>(CACHE_KEY);
 
-    if (!isCacheValue(stored)) {
-      console.warn(
-        "[Kickstarter Service] Cache assente o non valida."
+      if (!isCacheValue(stored)) {
+        console.warn(
+          "[Kickstarter Service] Cache assente o non valida."
+        );
+
+        return [];
+      }
+
+      console.log(
+        `[Kickstarter Service] Cache letta: ${stored.projects.length} campagne.`
+      );
+
+      return stored.projects.slice(0, 4);
+    } catch (error) {
+      console.error(
+        "[Kickstarter Service] Errore lettura Redis:",
+        error
       );
 
       return [];
     }
-
-    console.log(
-      `[Kickstarter Service] Cache letta: ${stored.projects.length} campagne.`
-    );
-
-    return stored.projects.slice(0, 4);
-  } catch (error) {
-    console.error(
-      "[Kickstarter Service] Errore lettura Redis:",
-      error
-    );
-
-    return [];
   }
-}
+);
 
 export async function saveKickstarterProjects(
   projects: KickstarterProject[]

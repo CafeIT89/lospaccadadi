@@ -1,4 +1,3 @@
-
 import Hero from "@/components/Hero";
 import { GamefoundUpdatesSection } from "@/components/gamefound/GamefoundUpdatesSection";
 import { KickstarterUpdatesSection } from "@/components/kickstarter/KickstarterUpdatesSection";
@@ -7,6 +6,7 @@ import TgLudicoSidebar from "@/components/TgLudicoSidebar";
 import CheCosaGiochiamoSidebar from "@/components/CheCosaGiochiamoSidebar";
 import Settimanale from "@/components/Settimanale";
 import CrowdfundingRadar from "@/components/CrowdfundingRadar";
+import CrowdfundingRadarSidebar from "@/components/CrowdfundingRadarSidebar";
 import Recensioni from "@/components/Recensioni";
 import type { Metadata } from "next";
 
@@ -33,6 +33,9 @@ export default function Home() {
           {/* SIDEBAR SINISTRA */}
           <div className="order-2 hidden space-y-6 py-8 xl:order-1 xl:block">
             <TgLudicoSidebar />
+
+            <CrowdfundingRadarSidebar platform="Kickstarter" />
+
             <CheCosaGiochiamoSidebar />
           </div>
 
@@ -44,7 +47,10 @@ export default function Home() {
 
             <KickstarterUpdatesSection />
 
-            <CrowdfundingRadar />
+            {/* CROWDFUNDING RADAR MOBILE E TABLET */}
+            <div className="xl:hidden">
+              <CrowdfundingRadar />
+            </div>
 
             <Settimanale />
 
@@ -56,8 +62,10 @@ export default function Home() {
           </div>
 
           {/* SIDEBAR DESTRA */}
-          <div className="order-3 hidden py-8 xl:block">
+          <div className="order-3 hidden space-y-6 py-8 xl:block">
             <GamefoundRankingSidebar />
+
+            <CrowdfundingRadarSidebar platform="Gamefound" />
           </div>
 
         </div>
