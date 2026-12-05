@@ -1,5 +1,18 @@
 [
   {
+    "id": 52397,
+    "projectId": 13247,
+    "projectName": "The Waste of Parts: Siren Signals",
+    "projectCreator": "skykingdomgames",
+    "projectSlug": "the-waste-of-parts-siren-signals",
+    "title": "Day 4 - Some Like It Hot!",
+    "excerpt": "New transmission incoming - Coordinates Received",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13247/00959607-2157-4d8f-9f03-e75339da1e73.png",
+    "publishedAt": "2026-12-04T22:28:01Z",
+    "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/6",
+    "sequenceNumber": 6
+  },
+  {
     "id": 52401,
     "projectId": 11645,
     "projectName": "Grimdark Future: Jade Claw",
@@ -180,19 +193,6 @@
     "publishedAt": "2026-12-02T11:19:45.907Z",
     "url": "https://gamefound.com/en/projects/lms/blasphemous-the-boardgame/updates/55",
     "sequenceNumber": 55
-  },
-  {
-    "id": 52241,
-    "projectId": 13247,
-    "projectName": "The Waste of Parts: Siren Signals",
-    "projectCreator": "skykingdomgames",
-    "projectSlug": "the-waste-of-parts-siren-signals",
-    "title": "Day 1 - We are funded and new details!",
-    "excerpt": "Transmission Confirmed: We're Funded!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13247/765661ad-1ddd-4aeb-afd4-9ac90f5aa077.png",
-    "publishedAt": "2026-12-02T02:55:52.36Z",
-    "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/5",
-    "sequenceNumber": 5
   },
   {
     "id": 52239,
