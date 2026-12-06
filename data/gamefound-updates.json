@@ -1,5 +1,18 @@
 [
   {
+    "id": 52357,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "Sunday at the Saloon: What's Your Favourite Western?",
+    "excerpt": "From classic films and unforgettable books to video games that kept us playing all night — let's share the western stories that stayed with us.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/b5ab069f-c49a-4c94-ad2f-c6b158d7bda4.png",
+    "publishedAt": "2026-12-06T16:30:00Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/24",
+    "sequenceNumber": 24
+  },
+  {
     "id": 52416,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -11,19 +24,6 @@
     "publishedAt": "2026-12-05T18:26:18.987Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/12",
     "sequenceNumber": 12
-  },
-  {
-    "id": 52354,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "Back in the Saddle: A Different Way Through the West",
-    "excerpt": "Different Characters, unexplored narrative paths, and stories that can unfold in another order. Here's why your first campaign won’t be your last.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/d7a9f946-3c2d-44c1-9178-a1c9e04f9a16.png",
-    "publishedAt": "2026-12-05T16:30:00Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/23",
-    "sequenceNumber": 23
   },
   {
     "id": 52392,
