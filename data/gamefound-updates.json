@@ -1,5 +1,18 @@
 [
   {
+    "id": 52353,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "White Striga",
+    "excerpt": "The White Striga brings even more ferocity to the battlefield with today's alternate Monster profile card! Plus, find out how much time you have left to secure your preorder and claim all 24 days of guaranteed bonuses.",
+    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/da450253-ae1b-422d-8299-b8f7f8931713.jpg",
+    "publishedAt": "2026-12-06T21:51:51.927Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/20",
+    "sequenceNumber": 20
+  },
+  {
     "id": 52357,
     "projectId": 8199,
     "projectName": "Dust in the Wind",
@@ -24,19 +37,6 @@
     "publishedAt": "2026-12-05T18:26:18.987Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/12",
     "sequenceNumber": 12
-  },
-  {
-    "id": 52392,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Hired Thug",
-    "excerpt": "Sometimes it pays to let someone else do the dirty work! Meet the Hired Thug, an inexpensive Pawn with a knack for finishing off weakened rivals.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/c68147b9-02de-48b6-9a05-52aa1761f3d2.jpg",
-    "publishedAt": "2026-12-05T16:18:18.863Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/19",
-    "sequenceNumber": 19
   },
   {
     "id": 52358,
