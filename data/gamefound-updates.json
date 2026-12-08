@@ -1,42 +1,133 @@
 [
   {
-    "id": 52353,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "White Striga",
-    "excerpt": "The White Striga brings even more ferocity to the battlefield with today's alternate Monster profile card! Plus, find out how much time you have left to secure your preorder and claim all 24 days of guaranteed bonuses.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6883/da450253-ae1b-422d-8299-b8f7f8931713.jpg",
-    "publishedAt": "2026-12-06T21:51:51.927Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/20",
-    "sequenceNumber": 20
-  },
-  {
-    "id": 52357,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "Sunday at the Saloon: What's Your Favourite Western?",
-    "excerpt": "From classic films and unforgettable books to video games that kept us playing all night — let's share the western stories that stayed with us.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8199/b5ab069f-c49a-4c94-ad2f-c6b158d7bda4.png",
-    "publishedAt": "2026-12-06T16:30:00Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/24",
-    "sequenceNumber": 24
-  },
-  {
-    "id": 52416,
+    "id": 52477,
     "projectId": 8527,
     "projectName": "Scoundrels",
     "projectCreator": "awaken-realms",
     "projectSlug": "scoundrels",
-    "title": "Day 5: Lunis joins the Scoundrels crew! | New Stretch Goal: Side Gigs | Commissions EXPLAINED",
-    "excerpt": "Welcome, Scoundrels! The voting is over, and Lunis has won the contest, which makes her a full-fledged crew member. Today, we come with another Stretch Goal reveal - Side Gigs - and some more details on how Commissions work!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8527/2e985bbf-e642-457b-923c-69be9262fea1.jpg",
-    "publishedAt": "2026-12-05T18:26:18.987Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/12",
-    "sequenceNumber": 12
+    "title": "Day 7: Vote for NEW Scoundrel! | Board Game Hangover YouTube REVIEW",
+    "excerpt": "Welcome Scoundrels! Time for another Stretch Goal reveal, and today the choice is yours!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/829d1446-b9bf-408d-ae29-71c820e7e34c.jpg",
+    "publishedAt": "2026-12-07T19:42:00.46Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/13",
+    "sequenceNumber": 13
+  },
+  {
+    "id": 52463,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "The Mourntart",
+    "excerpt": "A gruesome new threat awaits! Discover the Mourntart's alternate Monster profile and a new digital Co-Op scenario that puts your companies in a race against time to rescue her unfortunate captives.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/9d8f3aa6-d13b-41fd-b1f8-4d98985c0aa3.jpg",
+    "publishedAt": "2026-12-07T18:07:20.973Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/21",
+    "sequenceNumber": 21
+  },
+  {
+    "id": 52472,
+    "projectId": 5297,
+    "projectName": "Dead by Daylight: The Board Game",
+    "projectCreator": "level-99-games",
+    "projectSlug": "dbd",
+    "title": "December News",
+    "excerpt": "Our small update is here!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5297/f06328bd-aaf5-406d-b73a-abd0d2b1f8f7.png",
+    "publishedAt": "2026-12-07T18:04:10.553Z",
+    "url": "https://gamefound.com/en/projects/level-99-games/dbd/updates/20",
+    "sequenceNumber": 20
+  },
+  {
+    "id": 52467,
+    "projectId": 5522,
+    "projectName": "Boktor",
+    "projectCreator": "fox-troll-games",
+    "projectSlug": "boktor-a-cooperative-dungeon-quest",
+    "title": "Fulfilment Update & Webshop Opening!",
+    "excerpt": "Good news for our US backers: fulfilment is expected to start this week! We also have updates for Canada, Asia and Oceania. Plus, our European webshop is now open!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5522/0da5c563-e80c-4ebf-83c1-b31c1daa465c.png",
+    "publishedAt": "2026-12-07T16:41:12.693Z",
+    "url": "https://gamefound.com/en/projects/fox-troll-games/boktor-a-cooperative-dungeon-quest/updates/45",
+    "sequenceNumber": 45
+  },
+  {
+    "id": 52470,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "The Final Expansion, A Dish Best Served Cold",
+    "excerpt": "Cold Vengeance joins The Wild West, Cowboys & Gold, and Gunfighters expansions. Let’s take a look inside! Also, the final part of our Paragraph Game is here!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8199/8e7751e9-a357-48a0-a9a9-24b1875b60e3.png",
+    "publishedAt": "2026-12-07T16:32:38.747Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/25",
+    "sequenceNumber": 25
+  },
+  {
+    "id": 52471,
+    "projectId": 5385,
+    "projectName": "Dragon Eclipse: The Grand Quest",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "dragon-eclipse-the-grand-quest",
+    "title": "1st wave (OG Dragon Eclipse & MA) SHIPPING UPDATE #5",
+    "excerpt": "Welcome, Tamers! Check out today's update for the latest news on the 1st wave fulfillment progress.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5385/0b9bcd46-e6e2-438b-88f4-9b1abb705d78.png",
+    "publishedAt": "2026-12-07T16:29:01.143Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/dragon-eclipse-the-grand-quest/updates/30",
+    "sequenceNumber": 30
+  },
+  {
+    "id": 52461,
+    "projectId": 13240,
+    "projectName": "Dark Blood: Anathema",
+    "projectCreator": "meeple-pug",
+    "projectSlug": "dark-blood-anathema",
+    "title": "Join the Ritual Tomorrow on Gamefound!",
+    "excerpt": "Dark Blood: Anathema is almost here! Delve through all the new content, updated rules, prototype photos, backer upgrades, revised translations, and new Rituals you get to vote for!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/6e4f759c-65d7-4a43-ba18-ba6e02d470a4.jpg",
+    "publishedAt": "2026-12-07T14:21:33.957Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/2",
+    "sequenceNumber": 2
+  },
+  {
+    "id": 52206,
+    "projectId": 13244,
+    "projectName": "Blade Runner 2049",
+    "projectCreator": "wearecgs",
+    "projectSlug": "blade-runner-2049",
+    "title": "A First Look at Blade Runner 2049: The Board Game",
+    "excerpt": "Discover how investigations, branching narratives, iconic detective tools, and meaningful choices shape your experience in Blade Runner 2049: The Board Game.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13244/383f69b0-7151-4c9d-9ce6-fd31e09c90d0.png",
+    "publishedAt": "2026-12-07T13:40:36.42Z",
+    "url": "https://gamefound.com/en/projects/wearecgs/blade-runner-2049/updates/2",
+    "sequenceNumber": 2
+  },
+  {
+    "id": 52441,
+    "projectId": 13309,
+    "projectName": "Biozero: Tokyo",
+    "projectCreator": "giza-games",
+    "projectSlug": "biozero-tokyo",
+    "title": "Last 24 HOURS to Get Your FREE Bonus Game!",
+    "excerpt": "Still thinking about joining us? Now's the time!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/9589de6d-0cd5-49cd-8b7e-107dfa630124.jpg",
+    "publishedAt": "2026-12-07T11:03:01.037Z",
+    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/8",
+    "sequenceNumber": 8
+  },
+  {
+    "id": 52447,
+    "projectId": 13010,
+    "projectName": "Dice Valley",
+    "projectCreator": "smart-flamingo",
+    "projectSlug": "dice-valley",
+    "title": "LAST DAY AND FINAL BOSS",
+    "excerpt": "With over 20 stretch goals reached it's now the final chance to join the DICE VALLEY and help us unlock even more good stuff!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13010/0eff084a-071b-4acd-9c2e-816349f59942.png",
+    "publishedAt": "2026-12-07T08:59:36.62Z",
+    "url": "https://gamefound.com/en/projects/smart-flamingo/dice-valley/updates/11",
+    "sequenceNumber": 11
   },
   {
     "id": 52358,
@@ -46,7 +137,7 @@
     "projectSlug": "fable-quest",
     "title": "Fable Quest Late pledges are open!",
     "excerpt": "The campaign may have wrapped up, but we're keeping late pledges open for a good while longer for anyone who missed the campaign or has been waiting to jump on board.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/9823/3b5cad13-1976-4ab2-a3ff-758248b60719.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/9823/3b5cad13-1976-4ab2-a3ff-758248b60719.png",
     "publishedAt": "2026-12-05T15:00:00Z",
     "url": "https://gamefound.com/en/projects/tabletop-tycoon/fable-quest/updates/19",
     "sequenceNumber": 19
@@ -72,23 +163,10 @@
     "projectSlug": "eldfall-chronicles-apocrypha",
     "title": "Thank You, Adventurers!",
     "excerpt": "You've made this incredible journey possible! A little look back at our expedition and some important information for our backers.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/10066/b1124751-9d5b-470e-ac1c-21c1553e874e.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/10066/b1124751-9d5b-470e-ac1c-21c1553e874e.jpg",
     "publishedAt": "2026-12-05T11:00:00Z",
     "url": "https://gamefound.com/en/projects/eldfall-chronicles/eldfall-chronicles-apocrypha/updates/26",
     "sequenceNumber": 26
-  },
-  {
-    "id": 52405,
-    "projectId": 13010,
-    "projectName": "Dice Valley",
-    "projectCreator": "smart-flamingo",
-    "projectSlug": "dice-valley",
-    "title": "ITALIAN VERSION UNLOCKED + NEW GAMEPLAY VIDEO",
-    "excerpt": "You've done it! The Italian version has been unlocked! There is also new video available.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13010/4e1f46d0-983e-4db7-9beb-194325f01ea6.png",
-    "publishedAt": "2026-12-05T09:04:18.263Z",
-    "url": "https://gamefound.com/en/projects/smart-flamingo/dice-valley/updates/10",
-    "sequenceNumber": 10
   },
   {
     "id": 52397,
@@ -98,7 +176,7 @@
     "projectSlug": "the-waste-of-parts-siren-signals",
     "title": "Day 4 - Some Like It Hot!",
     "excerpt": "New transmission incoming - Coordinates Received",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13247/00959607-2157-4d8f-9f03-e75339da1e73.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13247/00959607-2157-4d8f-9f03-e75339da1e73.png",
     "publishedAt": "2026-12-04T22:28:01Z",
     "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/6",
     "sequenceNumber": 6
@@ -111,7 +189,7 @@
     "projectSlug": "grimdark-future-jade-claw",
     "title": "First Wave of Digital Rewards are Going Out!",
     "excerpt": "We're happy to announce that the first wave of Grimdark Future: Jade & Claw Digital Rewards are Going Out!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11645/9761627b-66de-4263-abc4-37991abf0ac7.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11645/9761627b-66de-4263-abc4-37991abf0ac7.png",
     "publishedAt": "2026-12-04T20:39:08.177Z",
     "url": "https://gamefound.com/en/projects/onepagerules/grimdark-future-jade-claw/updates/25",
     "sequenceNumber": 25
@@ -124,7 +202,7 @@
     "projectSlug": "echoes-of-arkham",
     "title": "New Horrors Take Shape",
     "excerpt": "New illustrations and the latest progress on the development of The Void Unveiled.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6043/aa3d791f-1597-41fc-b3e0-0cde369862b7.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6043/aa3d791f-1597-41fc-b3e0-0cde369862b7.jpg",
     "publishedAt": "2026-12-04T12:19:02.827Z",
     "url": "https://gamefound.com/en/projects/dark-gate-games/echoes-of-arkham/updates/40",
     "sequenceNumber": 40
@@ -137,7 +215,7 @@
     "projectSlug": "dmd-forbidden-reaches",
     "title": "Production Update",
     "excerpt": "Bigzilla Plastic Previews and Bigthulhu's Packing Progress.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4792/339d23ec-69b9-454d-8af0-52696a80f46d.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4792/339d23ec-69b9-454d-8af0-52696a80f46d.png",
     "publishedAt": "2026-12-04T12:03:00Z",
     "url": "https://gamefound.com/en/projects/asmodee/dmd-forbidden-reaches/updates/102",
     "sequenceNumber": 102
@@ -150,7 +228,7 @@
     "projectSlug": "aberration-oblivions-embrace-expansion-and-reprint",
     "title": "Development Update: Playtesting and New Boards",
     "excerpt": "Development is tracking to schedule, here's a short check-in update!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11418/aac4ab09-95ad-406d-9bc3-233090ff01d1.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11418/aac4ab09-95ad-406d-9bc3-233090ff01d1.png",
     "publishedAt": "2026-12-04T01:24:37.143Z",
     "url": "https://gamefound.com/en/projects/ghostfire-gaming/aberration-oblivions-embrace-expansion-and-reprint/updates/26",
     "sequenceNumber": 26
@@ -163,7 +241,7 @@
     "projectSlug": "the-lord-of-the-rings-ascension",
     "title": "New Art: Cave Troll & Hammerhand's Horn",
     "excerpt": "We’re back with another look at two new pieces of art from The Lord of the Rings™: Ascension™",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/9719/1ebd5a89-e610-470d-b953-a34034fa484e.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/9719/1ebd5a89-e610-470d-b953-a34034fa484e.png",
     "publishedAt": "2026-12-03T17:00:00Z",
     "url": "https://gamefound.com/en/projects/stoneblade/the-lord-of-the-rings-ascension/updates/52",
     "sequenceNumber": 52
@@ -176,7 +254,7 @@
     "projectSlug": "miskatonic-expeditions",
     "title": "From Lovecraftian Horrors to Furry Evolution",
     "excerpt": "The monsters of Miskatonic Expeditions are finally all gathered! Take a look at some familiar Lovecraftian creatures and discover what we've been up to at Paper Tigers with our newly funded project, EWOLVE!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11313/eff046ee-5c46-4984-a1e9-acb44d93a750.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11313/eff046ee-5c46-4984-a1e9-acb44d93a750.png",
     "publishedAt": "2026-12-03T16:04:27.73Z",
     "url": "https://gamefound.com/en/projects/papertigers/miskatonic-expeditions/updates/28",
     "sequenceNumber": 28
@@ -189,7 +267,7 @@
     "projectSlug": "arkham-horror",
     "title": "The Pledge Manager is Open - With 2 Last Investigators and a Twilight Surprise!",
     "excerpt": "Make sure to complete your Pledge Manager by February 3rd.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11582/7bb5ec45-300c-4bdf-ad8f-9aab8df93f21.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11582/7bb5ec45-300c-4bdf-ad8f-9aab8df93f21.png",
     "publishedAt": "2026-12-03T13:01:15.143Z",
     "url": "https://gamefound.com/en/projects/asmodee/arkham-horror/updates/99",
     "sequenceNumber": 99
@@ -215,7 +293,7 @@
     "projectSlug": "here-to-slay-dungeons",
     "title": "Play Here to Slay DUNGEONS Online Now! 🤯🔥",
     "excerpt": "You can now play Here to Slay DUNGEONS online through Gamefound Play + we’re reopening Pledge Manager!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6025/2cae778a-4c72-4f95-9626-80d7e98dce20.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6025/2cae778a-4c72-4f95-9626-80d7e98dce20.jpg",
     "publishedAt": "2026-12-02T17:11:46.75Z",
     "url": "https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/48",
     "sequenceNumber": 48
@@ -228,7 +306,7 @@
     "projectSlug": "the-thing-the-boardgame--the-cardgame",
     "title": "Thank you for this incredible campaign!",
     "excerpt": "Thank You to the Community and Crowdfunding Campaign recap",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/10031/456eca57-9e4d-45b6-bfd3-6bd621347d4c.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/10031/456eca57-9e4d-45b6-bfd3-6bd621347d4c.png",
     "publishedAt": "2026-12-02T16:00:00Z",
     "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/26",
     "sequenceNumber": 26
@@ -241,23 +319,10 @@
     "projectSlug": "blasphemous-the-boardgame",
     "title": "Beyond the Veil of Dreams",
     "excerpt": "Wounds of Eventide spotlight and Pre-production Update",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4392/bc501fca-cfe6-4539-b6e1-b3f048539bfa.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4392/bc501fca-cfe6-4539-b6e1-b3f048539bfa.png",
     "publishedAt": "2026-12-02T11:19:45.907Z",
     "url": "https://gamefound.com/en/projects/lms/blasphemous-the-boardgame/updates/55",
     "sequenceNumber": 55
-  },
-  {
-    "id": 52239,
-    "projectId": 13309,
-    "projectName": "Biozero: Tokyo",
-    "projectCreator": "giza-games",
-    "projectSlug": "biozero-tokyo",
-    "title": "Meet OUTPOST: ZERO (A Free Standalone Bonus Game) + Final Stretch Goal!",
-    "excerpt": "Let's have a quick look at Outpost: Zero",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13309/ab4fe618-40d9-4e44-95ca-3aafb977d484.jpg",
-    "publishedAt": "2026-12-02T00:09:12.24Z",
-    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/7",
-    "sequenceNumber": 7
   },
   {
     "id": 52194,
@@ -267,23 +332,10 @@
     "projectSlug": "hell-legends",
     "title": "November Update - Pre-Production Print Components, Last Minute Adjusments, WebApp Screenshots, Production Limits and BGG Microbadge",
     "excerpt": "November is over and we're going full speed ahead! Our Pre-Production Print Components have arrived and passed inspection, bringing us another big step closer to the finish line. We're also sharing updates on the WebApp, improved Player Aids and more.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/1939/c73b31dd-f8d0-4e92-8235-a39defd290aa.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/1939/c73b31dd-f8d0-4e92-8235-a39defd290aa.jpg",
     "publishedAt": "2026-12-01T14:49:29.187Z",
     "url": "https://gamefound.com/en/projects/hodarispiele/hell-legends/updates/36",
     "sequenceNumber": 36
-  },
-  {
-    "id": 52125,
-    "projectId": 13240,
-    "projectName": "Dark Blood: Anathema",
-    "projectCreator": "meeple-pug",
-    "projectSlug": "dark-blood-anathema",
-    "title": "The Anathema Is Upon Us – A New Scripture, Renewed Rites & Gifts for the Faithful",
-    "excerpt": "Dark Blood: Anathema approaches! Discover a refined rulebook, improved miniatures, new rewards, revised translations, and an all-new solo mode. The Anathema will fall upon us December 8th!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13240/b3d841f8-f920-4311-ab0d-3dc2ea75a2a7.jpg",
-    "publishedAt": "2026-12-01T10:29:49.993Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/1",
-    "sequenceNumber": 1
   },
   {
     "id": 52141,
@@ -293,7 +345,7 @@
     "projectSlug": "feed-the-kraken-sea-of-shadows",
     "title": "Less than 24 hours to go!",
     "excerpt": "The Sea of Shadows awaits. Don't miss the boat!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6398/c5fa7473-e675-4bab-809e-5ccd1037441f.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6398/c5fa7473-e675-4bab-809e-5ccd1037441f.png",
     "publishedAt": "2026-11-30T17:20:42.57Z",
     "url": "https://gamefound.com/en/projects/funtails-gmbh/feed-the-kraken-sea-of-shadows/updates/11",
     "sequenceNumber": 11
@@ -306,7 +358,7 @@
     "projectSlug": "nemesis-ttrpg",
     "title": "Dev Diary #10: RED System & Playtest Update",
     "excerpt": "In this tenth Dev Diary, we take a closer look at the RED system in action, from core resolution and Red Dice to confrontation and solo play. We also share the latest playtest updates and celebrate reaching 10k followers!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8499/1fa9aba1-8326-400c-b2e7-41be2090f93a.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8499/1fa9aba1-8326-400c-b2e7-41be2090f93a.jpg",
     "publishedAt": "2026-11-30T17:02:14.723Z",
     "url": "https://gamefound.com/en/projects/studio-agate/nemesis-ttrpg/updates/10",
     "sequenceNumber": 10
@@ -319,7 +371,7 @@
     "projectSlug": "terrorscape-2",
     "title": "Season 2 Fulfillment is About to Begin!",
     "excerpt": "In this update, we'll share the latest progress on the global fulfillment.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5586/a67446c9-394f-44da-8354-5fd7b8a094ec.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5586/a67446c9-394f-44da-8354-5fd7b8a094ec.jpg",
     "publishedAt": "2026-11-30T15:21:15.63Z",
     "url": "https://gamefound.com/en/projects/ice-makes/terrorscape-2/updates/62",
     "sequenceNumber": 62
@@ -332,7 +384,7 @@
     "projectSlug": "this-war-of-mine-second-edition",
     "title": "English edition's SHIPPING UPDATE #5",
     "excerpt": "Check out today's fulfillment progress report for the English edition!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5386/44ab4603-9f52-453f-9433-6b627a5b0684.webp",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5386/44ab4603-9f52-453f-9433-6b627a5b0684.webp",
     "publishedAt": "2026-11-28T17:50:41.53Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/38",
     "sequenceNumber": 38
@@ -345,7 +397,7 @@
     "projectSlug": "heroesvshordes",
     "title": "Hello there!",
     "excerpt": "Saying hi and thank you!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11735/6d93afad-b783-4c44-be84-304f3441f7c3.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11735/6d93afad-b783-4c44-be84-304f3441f7c3.png",
     "publishedAt": "2026-11-26T14:20:19.863Z",
     "url": "https://gamefound.com/en/projects/luteloot/heroesvshordes/updates/1",
     "sequenceNumber": 1
@@ -358,7 +410,7 @@
     "projectSlug": "cyberpunk-2077-the-board-game",
     "title": "Wounds from the last game healed, progress uploaded.",
     "excerpt": "Factory Update / Community Q&A /\nEDIT — [30.11.2026]",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/3809/f6e4249e-7b67-4378-b53a-b5b3975cc839.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3809/f6e4249e-7b67-4378-b53a-b5b3975cc839.png",
     "publishedAt": "2026-11-26T13:46:49.37Z",
     "url": "https://gamefound.com/en/projects/go-on-board/cyberpunk-2077-the-board-game/updates/64",
     "sequenceNumber": 64
@@ -371,7 +423,7 @@
     "projectSlug": "dungeon-of-tanares",
     "title": "Late Pledge Is Open, Plus the Complete Miniature Guide",
     "excerpt": "Our first monthly update: how the open world is taking shape, all 400+ miniatures, and the first vote to design our Heroes’ Caravan miniature.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11765/a1b4df73-e680-4fc7-a884-f2eafcede65b.jpeg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11765/a1b4df73-e680-4fc7-a884-f2eafcede65b.jpeg",
     "publishedAt": "2026-11-26T04:45:31.12Z",
     "url": "https://gamefound.com/en/projects/dragori-games/dungeon-of-tanares/updates/22",
     "sequenceNumber": 22
@@ -384,7 +436,7 @@
     "projectSlug": "machina-arcana-vivarium",
     "title": "Miniatures and Tray solution: Approved",
     "excerpt": "With miniature boxes, miniatures, and the tray solution (for Core, Veteran, and Ultimate boxes) all Approved - Production moves to the next phase.\nI've recorded a full walkthrough so you can see exactly what will arrive at your table.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5249/b23eea3d-3e75-426d-8f50-d4a3412865f4.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5249/b23eea3d-3e75-426d-8f50-d4a3412865f4.png",
     "publishedAt": "2026-11-25T18:53:28.093Z",
     "url": "https://gamefound.com/en/projects/adreama-games/machina-arcana-vivarium/updates/23",
     "sequenceNumber": 23
@@ -410,7 +462,7 @@
     "projectSlug": "the-bad-karmas-and-the-curse-of-cthulhu-volume-6--curse-of-competition-dlc",
     "title": "Late Pledge Now Open!",
     "excerpt": "A post-campaign update on the launch of the Late Pledge.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11178/34ddbbac-81f9-4afb-8eb6-eec44887807b.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11178/34ddbbac-81f9-4afb-8eb6-eec44887807b.png",
     "publishedAt": "2026-11-24T17:00:00Z",
     "url": "https://gamefound.com/en/projects/xplored/the-bad-karmas-and-the-curse-of-cthulhu-volume-6--curse-of-competition-dlc/updates/20",
     "sequenceNumber": 20
@@ -436,7 +488,7 @@
     "projectSlug": "the-elder-scrolls-heroes-of-tamriel",
     "title": "The Guild Vault Is Back...",
     "excerpt": "*Cue \"O Fortuna\" from Carmina Burana*",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6096/46100963-dc82-4827-b850-e51083e5ee78.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6096/46100963-dc82-4827-b850-e51083e5ee78.png",
     "publishedAt": "2026-11-24T02:01:37.663Z",
     "url": "https://gamefound.com/en/projects/chip-theory-games/the-elder-scrolls-heroes-of-tamriel/updates/27",
     "sequenceNumber": 27
@@ -449,7 +501,7 @@
     "projectSlug": "ronins-revenge",
     "title": "Game Design Is Complete. Production Begins Next Month with the Miniatures.",
     "excerpt": "I’ll personally review each sculpt, and we’re planning at least 120 playtests to fine-tune hero powers, balance Boss fights, and check the story’s branching paths.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5640/01d1964a-9709-4347-abe3-9773e6bcab8e.jpeg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5640/01d1964a-9709-4347-abe3-9773e6bcab8e.jpeg",
     "publishedAt": "2026-11-21T05:23:39.6Z",
     "url": "https://gamefound.com/en/projects/dragori-games/ronins-revenge/updates/18",
     "sequenceNumber": 18
@@ -462,23 +514,10 @@
     "projectSlug": "20-strong-awaken-realms-nemesis",
     "title": "ALL CLEAR on fulfillment! One final thank you!",
     "excerpt": "That's a wrap on 20 Strong Awaken Realms!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8333/e5819846-d466-450f-9879-ddc933a368fa.webp",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8333/e5819846-d466-450f-9879-ddc933a368fa.webp",
     "publishedAt": "2026-11-20T17:47:30.16Z",
     "url": "https://gamefound.com/en/projects/chip-theory-games/20-strong-awaken-realms-nemesis/updates/18",
     "sequenceNumber": 18
-  },
-  {
-    "id": 50702,
-    "projectId": 5385,
-    "projectName": "Dragon Eclipse: The Grand Quest",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "dragon-eclipse-the-grand-quest",
-    "title": "1st wave (OG Dragon Eclipse & MA) SHIPPING UPDATE #4",
-    "excerpt": "We're back with the latest 1st wave shipping report! Learn more about the current progress.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5385/f439cf10-f37f-4473-9a4f-38e1a6abb5be.png",
-    "publishedAt": "2026-11-20T12:50:00Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/dragon-eclipse-the-grand-quest/updates/29",
-    "sequenceNumber": 29
   },
   {
     "id": 50729,
@@ -488,7 +527,7 @@
     "projectSlug": "t-t-k",
     "title": "Polish Localisation of the Project Page",
     "excerpt": "Just updated the page with full Polish localisation. Enjoy the gibberish ;)\nPL: Strona projektu właśnie dostała pełne polskie tłumaczenie.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13513/5f273789-0db4-453c-bcb4-c4ae9c764bef.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13513/5f273789-0db4-453c-bcb4-c4ae9c764bef.png",
     "publishedAt": "2026-11-20T02:14:44.593Z",
     "url": "https://gamefound.com/en/projects/tinek/t-t-k/updates/1",
     "sequenceNumber": 1
@@ -501,7 +540,7 @@
     "projectSlug": "transformers-resistance",
     "title": "SOUNDWAVE: The Eyes and Ears of the Decepticons!",
     "excerpt": "Silent. Relentless. Always listening. Soundwave doesn't need to lead the charge to control the battlefield. As Megatron's most trusted intelligence officer, he knows that information can be just as powerful as any weapon.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13329/8cf9a52e-2f28-40cc-82eb-2c08ccd949c9.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13329/8cf9a52e-2f28-40cc-82eb-2c08ccd949c9.jpg",
     "publishedAt": "2026-11-19T12:14:53.98Z",
     "url": "https://gamefound.com/en/projects/ocgames/transformers-resistance/updates/3",
     "sequenceNumber": 3
@@ -514,7 +553,7 @@
     "projectSlug": "quake-the-board-game",
     "title": "Some Important News",
     "excerpt": "An update on the project as a whole",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6517/dffd1c5d-14e9-42aa-b826-9f4e822c5e17.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6517/dffd1c5d-14e9-42aa-b826-9f4e822c5e17.png",
     "publishedAt": "2026-11-18T15:00:00Z",
     "url": "https://gamefound.com/en/projects/archon-studio/quake-the-board-game/updates/12",
     "sequenceNumber": 12
@@ -527,7 +566,7 @@
     "projectSlug": "below-asylum",
     "title": "Development insights: Berry Pomeroy DEEP DIVE!",
     "excerpt": "Learn more about the Berry Pomeroy, Agents! Check out the latest developments, the new mechanics introduced in this gameplay expansion, and see what the box includes!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5384/51202465-2bdd-43f8-921f-8eebfa6c9126.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5384/51202465-2bdd-43f8-921f-8eebfa6c9126.jpg",
     "publishedAt": "2026-11-17T14:24:30.903Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/below-asylum/updates/27",
     "sequenceNumber": 27
@@ -540,7 +579,7 @@
     "projectSlug": "infestia",
     "title": "Explore the Game Board & Terrain + German Edition Update!",
     "excerpt": "We've updated the INFESTIA campaign page with new details on the modular game board and tactical terrain elements! Plus, a quick update on our ongoing efforts to bring the game to German-speaking backers.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13003/f002cc0c-8067-4ac6-b9c0-e70387e7a0b8.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13003/f002cc0c-8067-4ac6-b9c0-e70387e7a0b8.jpg",
     "publishedAt": "2026-11-16T11:12:40.943Z",
     "url": "https://gamefound.com/en/projects/greenstuffworld/infestia/updates/2",
     "sequenceNumber": 2
@@ -553,7 +592,7 @@
     "projectSlug": "pirate_piggies",
     "title": "Update #4 Take the Helm 🧭",
     "excerpt": "Climb aboard the 3D ship in Pirate Piggies. Your pirate has a place on deck, and every turn your crew makes carries you all a little closer to trouble.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13182/0870e0c7-52d9-4cd2-96a9-d172a84ff5dc.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13182/0870e0c7-52d9-4cd2-96a9-d172a84ff5dc.png",
     "publishedAt": "2026-11-14T19:02:00Z",
     "url": "https://gamefound.com/en/projects/pirate-piggies/pirate_piggies/updates/4",
     "sequenceNumber": 4
@@ -566,7 +605,7 @@
     "projectSlug": "too-little-time",
     "title": "The Time Loop Continues - $25k Away from Fully Stretched!",
     "excerpt": "This End Game time loop might have as much replayability as Too Little Time!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/12995/5907d9b1-07b9-4d52-b9b4-bed88879c390.webp",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/12995/5907d9b1-07b9-4d52-b9b4-bed88879c390.webp",
     "publishedAt": "2026-11-14T17:45:32.47Z",
     "url": "https://gamefound.com/en/projects/chip-theory-games/too-little-time/updates/14",
     "sequenceNumber": 14
@@ -579,7 +618,7 @@
     "projectSlug": "gi-joe-operation-cobra---first-chapter",
     "title": "G.I. JOE: Operation Cobra – First Chapter Is Manufactured and Ready for Pre-Order!",
     "excerpt": "The game is already manufactured, and we're taking an important step to get it onto your tables as efficiently as possible.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11311/8afc9b59-63c0-4e7c-b925-27e44d0fdd61.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11311/8afc9b59-63c0-4e7c-b925-27e44d0fdd61.jpg",
     "publishedAt": "2026-11-12T12:35:07.643Z",
     "url": "https://gamefound.com/en/projects/ocgames/gi-joe-operation-cobra---first-chapter/updates/6",
     "sequenceNumber": 6
@@ -605,23 +644,10 @@
     "projectSlug": "avalon-the-riven-veil-2nd-printing",
     "title": "Update #8 - Pledge Manager Opens Soon, Panda Lights the Forges, Component Improvements and Games 4 Good",
     "excerpt": "The pledge manager opens within the next week (and what to do when it does), the first stage of manufacturing has begun with our partner Panda, a fix for the warping holofoil tiles and our 1% match-fund for Games 4 Good.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13201/69a1b552-58f5-48bd-af08-8d471948e00c.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13201/69a1b552-58f5-48bd-af08-8d471948e00c.png",
     "publishedAt": "2026-11-09T18:31:57.777Z",
     "url": "https://gamefound.com/en/projects/shadowborne-games/avalon-the-riven-veil-2nd-printing/updates/8",
     "sequenceNumber": 8
-  },
-  {
-    "id": 50218,
-    "projectId": 13244,
-    "projectName": "Blade Runner 2049",
-    "projectCreator": "wearecgs",
-    "projectSlug": "blade-runner-2049",
-    "title": "Blade Runner 2049: The Investigation Begins",
-    "excerpt": "Discover more about Blade Runner 2049: The Board Game, investigate an exclusive case using ESPER, shape the game's future.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13244/3b7896d3-d09c-49f9-a604-fe481a2fa7dd.png",
-    "publishedAt": "2026-11-09T17:41:08.703Z",
-    "url": "https://gamefound.com/en/projects/wearecgs/blade-runner-2049/updates/1",
-    "sequenceNumber": 1
   },
   {
     "id": 50105,
@@ -631,7 +657,7 @@
     "projectSlug": "heroes-of-might-and-magic-iii-the-board-game-factory-bulwark-forge-expansions",
     "title": "Post-Campaign Survey",
     "excerpt": "Leave your feedback to shape the future!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8492/3a9ecdc9-f5fd-487a-ba4b-13243a695556.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8492/3a9ecdc9-f5fd-487a-ba4b-13243a695556.png",
     "publishedAt": "2026-11-06T15:00:00Z",
     "url": "https://gamefound.com/en/projects/archon-studio/heroes-of-might-and-magic-iii-the-board-game-factory-bulwark-forge-expansions/updates/19",
     "sequenceNumber": 19
@@ -644,7 +670,7 @@
     "projectSlug": "diablo-unbound",
     "title": "First Blood at SPIEL Essen",
     "excerpt": "With Diablo: Unbound unleashed upon the world, we’re taking a look at the game’s debut at SPIEL Essen and the overwhelmingly positive response from Diablo fans around the globe.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/13438/69f13ddc-da07-43a2-be6d-3c4cd167b7e3.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13438/69f13ddc-da07-43a2-be6d-3c4cd167b7e3.png",
     "publishedAt": "2026-11-05T14:01:39.123Z",
     "url": "https://gamefound.com/en/projects/glass-cannon-unplugged/diablo-unbound/updates/2",
     "sequenceNumber": 2
@@ -670,7 +696,7 @@
     "projectSlug": "chronicles-of-drunagor-aftermath",
     "title": "Drunagor App Update",
     "excerpt": "Explore the latest Drunagor App features, discover what's ahead for Aftermath, and learn more about Blade Runner 2049!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6846/1cc61d6b-a356-4dac-9287-b667c68eb890.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6846/1cc61d6b-a356-4dac-9287-b667c68eb890.png",
     "publishedAt": "2026-11-04T18:39:35.66Z",
     "url": "https://gamefound.com/en/projects/wearecgs/chronicles-of-drunagor-aftermath/updates/29",
     "sequenceNumber": 29
@@ -683,7 +709,7 @@
     "projectSlug": "incarnation",
     "title": "15,000 Followers, 6 Heralds & 1 Nightmare from Dirz!",
     "excerpt": "Our biggest Follower Gift yet, six factions ready for battle, news from Festival en Jeux, and a deeper look into the world of Aarklash.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11336/d59125ab-1a62-49e5-b1f3-12d43f505259.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11336/d59125ab-1a62-49e5-b1f3-12d43f505259.png",
     "publishedAt": "2026-11-04T15:54:33.727Z",
     "url": "https://gamefound.com/en/projects/monolith-board-games-sarl/incarnation/updates/6",
     "sequenceNumber": 6
@@ -696,7 +722,7 @@
     "projectSlug": "blood_lms",
     "title": "THE GATES ARE STILL OPEN!",
     "excerpt": "Production Galore!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/3917/564eb0ce-9cfe-4208-80b5-7f61ed77359e.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3917/564eb0ce-9cfe-4208-80b5-7f61ed77359e.png",
     "publishedAt": "2026-11-03T14:24:15.07Z",
     "url": "https://gamefound.com/en/projects/lms/blood_lms/updates/58",
     "sequenceNumber": 58
@@ -709,7 +735,7 @@
     "projectSlug": "claustrophobia-1692",
     "title": "Last Week for Pledge Management!",
     "excerpt": "Pledge management closes Sunday! There are still 197 outstanding forms, so make sure to fill yours out soon!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6571/597410ef-3c1b-4725-b3f4-7027f94fc124.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6571/597410ef-3c1b-4725-b3f4-7027f94fc124.jpg",
     "publishedAt": "2026-11-02T21:22:45.367Z",
     "url": "https://gamefound.com/en/projects/devir/claustrophobia-1692/updates/24",
     "sequenceNumber": 24
@@ -722,7 +748,7 @@
     "projectSlug": "spell-rift-legends",
     "title": "The Miniature Samples Are Here",
     "excerpt": "A look at them before their final round of polish.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5617/9565be1d-5340-4f57-85d2-2bfa548aecaf.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5617/9565be1d-5340-4f57-85d2-2bfa548aecaf.png",
     "publishedAt": "2026-10-31T20:42:36.163Z",
     "url": "https://gamefound.com/en/projects/dragori-games/spell-rift-legends/updates/22",
     "sequenceNumber": 22
@@ -735,23 +761,10 @@
     "projectSlug": "wroth-reprint--wreck-expansion",
     "title": "October Update: Dev Done, Creators Played, Ship Shapes, On Schedule!",
     "excerpt": "We're done devving, we're showing off the game, and we're trying to figure out what kind of shape these ships should be in!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11207/eef6e3b9-b935-441d-9a7b-52326489fae6.webp",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11207/eef6e3b9-b935-441d-9a7b-52326489fae6.webp",
     "publishedAt": "2026-10-30T20:40:34.97Z",
     "url": "https://gamefound.com/en/projects/chip-theory-games/wroth-reprint--wreck-expansion/updates/13",
     "sequenceNumber": 13
-  },
-  {
-    "id": 48582,
-    "projectId": 5297,
-    "projectName": "Dead by Daylight: The Board Game",
-    "projectCreator": "level-99-games",
-    "projectSlug": "dbd",
-    "title": "October News",
-    "excerpt": "Happy Halloween! We're going through the pre-press process with our localizers right now, and hope to start printing by the end of the year.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5297/b68071e0-eae8-4399-a334-d5aa0b13b479.webp",
-    "publishedAt": "2026-10-28T18:43:17.25Z",
-    "url": "https://gamefound.com/en/projects/level-99-games/dbd/updates/19",
-    "sequenceNumber": 19
   },
   {
     "id": 48169,
@@ -761,7 +774,7 @@
     "projectSlug": "grimcoven",
     "title": "LANG (other than English) versions SHIPPING UPDATE #8 | New chapter for fulfillment and REPLACEMENT shipments",
     "excerpt": "Check out the latest LANG edition's shipping news. Also, learn more about the Awaken Realms' warehouse and what this new chapter means for our future projects' deliveries and replacement shipments handling!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/3848/251e8d5a-4ce6-4c74-a642-4a3020e6ea83.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3848/251e8d5a-4ce6-4c74-a642-4a3020e6ea83.png",
     "publishedAt": "2026-10-28T14:02:00Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/grimcoven/updates/54",
     "sequenceNumber": 54
@@ -774,7 +787,7 @@
     "projectSlug": "six-sided-summoner",
     "title": "Thank You! Campaign Closed & What’s Next",
     "excerpt": "The campaign has officially come to an end! Thank you for believing in Six Sided Summoner.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8531/df03819e-4598-4ec9-94e2-cbadb1c92e69.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8531/df03819e-4598-4ec9-94e2-cbadb1c92e69.jpg",
     "publishedAt": "2026-10-24T19:00:34.353Z",
     "url": "https://gamefound.com/en/projects/ply-games/six-sided-summoner/updates/9",
     "sequenceNumber": 9
@@ -787,7 +800,7 @@
     "projectSlug": "labyrinth",
     "title": "Wave 2 Fulfillment is CONCLUDED!",
     "excerpt": "THANK YOU!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5354/36f84384-15c3-4f1a-89f4-9c74eaa43f61.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5354/36f84384-15c3-4f1a-89f4-9c74eaa43f61.png",
     "publishedAt": "2026-10-23T12:00:34.917Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/labyrinth/updates/28",
     "sequenceNumber": 28
@@ -800,7 +813,7 @@
     "projectSlug": "the-witcher-legacy",
     "title": "The Ancient Leshen Wins! And That’s Just the Beginning…",
     "excerpt": "Development Progress / Scenario First Blood Hits the Table / Monster Battle Winner / October 29 Live Stream / More Path of Destiny / Q&A",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6154/87d51790-1149-41f9-ae29-92c394b9adbf.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6154/87d51790-1149-41f9-ae29-92c394b9adbf.png",
     "publishedAt": "2026-10-22T12:29:23.007Z",
     "url": "https://gamefound.com/en/projects/go-on-board/the-witcher-legacy/updates/45",
     "sequenceNumber": 45
@@ -813,7 +826,7 @@
     "projectSlug": "trialsofmaya",
     "title": "Play Trials of MAYA at SPIEL Essen! + Late Pledges Are Open!",
     "excerpt": "Hall 3, Booth 3V120, October 22-25",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/6461/a78b7c6e-4a68-412b-a125-6e55015431eb.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6461/a78b7c6e-4a68-412b-a125-6e55015431eb.jpg",
     "publishedAt": "2026-10-21T21:56:18.9Z",
     "url": "https://gamefound.com/en/projects/zainmemon/trialsofmaya/updates/27",
     "sequenceNumber": 27
@@ -826,23 +839,10 @@
     "projectSlug": "barbaric-crown-of-the-frost",
     "title": "🇩🇪 HEXA HOUSE IS HEADING TO SPIEL ESSEN 2026! 🎲",
     "excerpt": "Greetings from Essen, Germany! 🇩🇪",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8391/7a2159cd-047a-4abe-8e38-d0e8ca2cbdbd.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8391/7a2159cd-047a-4abe-8e38-d0e8ca2cbdbd.jpg",
     "publishedAt": "2026-10-21T14:51:57.853Z",
     "url": "https://gamefound.com/en/projects/hexa-house/barbaric-crown-of-the-frost/updates/20",
     "sequenceNumber": 20
-  },
-  {
-    "id": 48116,
-    "projectId": 5522,
-    "projectName": "Boktor",
-    "projectCreator": "fox-troll-games",
-    "projectSlug": "boktor-a-cooperative-dungeon-quest",
-    "title": "Shipping & Other News",
-    "excerpt": "Things are moving quickly, so here are plenty of small updates: shipping, playlist, Discord, BGG, Essen, and more!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/5522/07908868-e240-4c8e-895c-c28859df26a1.jpeg",
-    "publishedAt": "2026-10-19T15:54:55.257Z",
-    "url": "https://gamefound.com/en/projects/fox-troll-games/boktor-a-cooperative-dungeon-quest/updates/44",
-    "sequenceNumber": 44
   },
   {
     "id": 48099,
@@ -852,7 +852,7 @@
     "projectSlug": "blackrosewars-re",
     "title": "Inferno: Part 3",
     "excerpt": "Dominate the power of Hell and discover the new add-ons!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4693/5a1d4d6c-2b85-42e0-8884-12df2e3d920a.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4693/5a1d4d6c-2b85-42e0-8884-12df2e3d920a.png",
     "publishedAt": "2026-10-19T14:51:47.667Z",
     "url": "https://gamefound.com/en/projects/lms/blackrosewars-re/updates/45",
     "sequenceNumber": 45
@@ -865,7 +865,7 @@
     "projectSlug": "ready-set-fight",
     "title": "Campaign Update",
     "excerpt": "The campaign may be ending, but Ready Set Fight isn't! We're moving forward with manufacturing, a planned early 2027 retail release, and exclusive thank-you rewards for our backers. Here's what's next for Ready Set Fight and Boiling Point Games.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8196/b4da699b-1442-47f3-843d-6504fee9fcee.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8196/b4da699b-1442-47f3-843d-6504fee9fcee.jpg",
     "publishedAt": "2026-10-19T04:30:16.507Z",
     "url": "https://gamefound.com/en/projects/boiling-point-games/ready-set-fight/updates/3",
     "sequenceNumber": 3
@@ -878,7 +878,7 @@
     "projectSlug": "exceed-skytear",
     "title": "Last 4 hours to get Exceed Skytear",
     "excerpt": "Since we are not doing retail distribution or late pledges, these are the last hours to get Exceed Skytear. Thank you to the 1191 people who backed us so far... we're at work to ensure a delivery this March.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/9793/4a9d4857-95b2-4aa2-af8c-e99127274da3.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/9793/4a9d4857-95b2-4aa2-af8c-e99127274da3.jpg",
     "publishedAt": "2026-10-08T11:07:26.473Z",
     "url": "https://gamefound.com/en/projects/skytear/exceed-skytear/updates/9",
     "sequenceNumber": 9
@@ -891,7 +891,7 @@
     "projectSlug": "nemesis-retaliation",
     "title": "NEMESIS: RETALIATION IS NOW ON BOARD GAME ARENA & LEGACY LAUNCHES TOMORROW!",
     "excerpt": "Nemesis: Retaliation is now officially playable on Board Game Arena! See how the adaptation came together, then get ready: Nemesis: Legacy launches tomorrow, with a free SAM Robot Pack for returning Nemesis backers.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/2750/3eef9356-1f1b-44dd-81e5-a82e0211b571.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/2750/3eef9356-1f1b-44dd-81e5-a82e0211b571.jpg",
     "publishedAt": "2026-10-05T14:20:54.017Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/nemesis-retaliation/updates/73",
     "sequenceNumber": 73
@@ -904,7 +904,7 @@
     "projectSlug": "dino-battle",
     "title": "Campaign Update #7 | Play Dino Battle! at SPIEL",
     "excerpt": "Heading to Essen for SPIEL? Come and play Dino Battle! before anyone else! We'll be bringing our prototype to the show, with demos running all weekend at the Rebellion Unplugged booth.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/11736/4816b285-d277-45d2-908f-aa74a159c2c5.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11736/4816b285-d277-45d2-908f-aa74a159c2c5.jpg",
     "publishedAt": "2026-10-02T22:00:00Z",
     "url": "https://gamefound.com/en/projects/rebellionunplugged/dino-battle/updates/7",
     "sequenceNumber": 7
@@ -930,7 +930,7 @@
     "projectSlug": "tekken-the-board-game",
     "title": "To All 3,957 Challengers…",
     "excerpt": "Thank You, Fighters / If This Campaign Was a Tournament… / TEKKEN at the Table / What’s Next",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4948/96abca1b-1e6f-46d6-bff8-77a17b8e2878.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4948/96abca1b-1e6f-46d6-bff8-77a17b8e2878.png",
     "publishedAt": "2026-09-09T12:00:34.93Z",
     "url": "https://gamefound.com/en/projects/go-on-board/tekken-the-board-game/updates/32",
     "sequenceNumber": 32
@@ -943,7 +943,7 @@
     "projectSlug": "batman-gotham-city-chronicles---season-4",
     "title": "THE STORAGE BOX CHALLENGE!",
     "excerpt": "In short: Over 2,000 Gothamites shared their thoughts on our Storage Box survey. Here's what we learned, why Kallax presents a challenge, and why we're leaning toward one Storage Box per Season. What do you think?",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8595/7e38b20b-a874-4c1f-830c-5f67babac1c0.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8595/7e38b20b-a874-4c1f-830c-5f67babac1c0.jpg",
     "publishedAt": "2026-07-22T14:07:51.573Z",
     "url": "https://gamefound.com/en/projects/monolith-board-games-sarl/batman-gotham-city-chronicles---season-4/updates/8",
     "sequenceNumber": 8
