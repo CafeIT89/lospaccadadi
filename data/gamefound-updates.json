@@ -1,5 +1,31 @@
 [
   {
+    "id": 52495,
+    "projectId": 13240,
+    "projectName": "Dark Blood: Anathema",
+    "projectCreator": "meeple-pug",
+    "projectSlug": "dark-blood-anathema",
+    "title": "Anathema Is Funded!",
+    "excerpt": "Anathema has awakened! Behold the prototype miniatures, witness gameplay and the Nightmare Solo Mode, and prepare to vote tomorrow for the new Modular Rituals.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/8ab66585-b843-4d2b-974b-b585bb0ceb9b.png",
+    "publishedAt": "2026-12-08T16:31:46.943Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/3",
+    "sequenceNumber": 3
+  },
+  {
+    "id": 52500,
+    "projectId": 6154,
+    "projectName": "The Witcher: Legacy",
+    "projectCreator": "go-on-board",
+    "projectSlug": "the-witcher-legacy",
+    "title": "Revised Shipping Schedule",
+    "excerpt": "Shipping update / New equipment illustrations / Development and story progress / You Ask, We Answer",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6154/8f2d8d6c-ae84-4a35-a8b0-facf0562c436.png",
+    "publishedAt": "2026-12-08T15:37:53.683Z",
+    "url": "https://gamefound.com/en/projects/go-on-board/the-witcher-legacy/updates/46",
+    "sequenceNumber": 46
+  },
+  {
     "id": 52477,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -78,19 +104,6 @@
     "sequenceNumber": 30
   },
   {
-    "id": 52461,
-    "projectId": 13240,
-    "projectName": "Dark Blood: Anathema",
-    "projectCreator": "meeple-pug",
-    "projectSlug": "dark-blood-anathema",
-    "title": "Join the Ritual Tomorrow on Gamefound!",
-    "excerpt": "Dark Blood: Anathema is almost here! Delve through all the new content, updated rules, prototype photos, backer upgrades, revised translations, and new Rituals you get to vote for!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/6e4f759c-65d7-4a43-ba18-ba6e02d470a4.jpg",
-    "publishedAt": "2026-12-07T14:21:33.957Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/2",
-    "sequenceNumber": 2
-  },
-  {
     "id": 52206,
     "projectId": 13244,
     "projectName": "Blade Runner 2049",
@@ -150,7 +163,7 @@
     "projectSlug": "dead-men-tales",
     "title": "Production Update – Graphic Previews",
     "excerpt": "An updated WIP Rulebook and a handful of cards you haven’t seen yet!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8203/93d7d9f8-f4ed-4c5e-bd92-94ab2f4a7eaf.png",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8203/93d7d9f8-f4ed-4c5e-bd92-94ab2f4a7eaf.png",
     "publishedAt": "2026-12-05T14:18:10.333Z",
     "url": "https://gamefound.com/en/projects/asmodee/dead-men-tales/updates/122",
     "sequenceNumber": 122
@@ -449,7 +462,7 @@
     "projectSlug": "primal-hex",
     "title": "MASS PRODUCTION SAMPLE ARRIVED! PRODUCTION STATUS",
     "excerpt": "The MPS has arrived – lots of good news, but not all of it.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/4287/6576a68b-84d1-4c5d-a2c8-ab8d65f4e576.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4287/6576a68b-84d1-4c5d-a2c8-ab8d65f4e576.jpg",
     "publishedAt": "2026-11-25T18:46:28.373Z",
     "url": "https://gamefound.com/en/projects/smart-flamingo/primal-hex/updates/26",
     "sequenceNumber": 26
@@ -631,7 +644,7 @@
     "projectSlug": "bloodwork-the-reckoning",
     "title": "Deep Dive #1 - Hallbjorn the Warrior",
     "excerpt": "Hallbjorn begins with a hammer. Somehow he ends up wearing a wizard's hat and wielding a wand. Join us for our first Deep Dive as we explore his story, skills, subclasses, and outrageous build possibilities!",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8094/677f25f6-f2fe-43c4-a22a-e7e409f521ce.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8094/677f25f6-f2fe-43c4-a22a-e7e409f521ce.jpg",
     "publishedAt": "2026-11-10T14:46:06.8Z",
     "url": "https://gamefound.com/en/projects/i-demo-games/bloodwork-the-reckoning/updates/53",
     "sequenceNumber": 53
@@ -804,19 +817,6 @@
     "publishedAt": "2026-10-23T12:00:34.917Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/labyrinth/updates/28",
     "sequenceNumber": 28
-  },
-  {
-    "id": 48240,
-    "projectId": 6154,
-    "projectName": "The Witcher: Legacy",
-    "projectCreator": "go-on-board",
-    "projectSlug": "the-witcher-legacy",
-    "title": "The Ancient Leshen Wins! And That’s Just the Beginning…",
-    "excerpt": "Development Progress / Scenario First Blood Hits the Table / Monster Battle Winner / October 29 Live Stream / More Path of Destiny / Q&A",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6154/87d51790-1149-41f9-ae29-92c394b9adbf.png",
-    "publishedAt": "2026-10-22T12:29:23.007Z",
-    "url": "https://gamefound.com/en/projects/go-on-board/the-witcher-legacy/updates/45",
-    "sequenceNumber": 45
   },
   {
     "id": 48272,
