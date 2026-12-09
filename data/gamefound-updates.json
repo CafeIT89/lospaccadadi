@@ -1,5 +1,31 @@
 [
   {
+    "id": 52517,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "The Final 48 Hours! And why back now?",
+    "excerpt": "Save up to €402, get The Wild West expansion for free, unlock extra content, and secure Gamefound exclusives before the campaign ends.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8199/cbc62982-5afa-4612-b89d-73bbf65f18d0.png",
+    "publishedAt": "2026-12-08T20:30:00Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/26",
+    "sequenceNumber": 26
+  },
+  {
+    "id": 52480,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Royal Wyvern & Moa",
+    "excerpt": "The skies of the Continent just got a little more dangerous! Discover the Royal Wyvern and Moa alternate Monster profiles, two challenging new digital scenarios, and a glimpse into the ever-growing future of The Witcher: No Man's Land.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/0a1e3218-08d8-42f5-a33d-c063330766b9.jpg",
+    "publishedAt": "2026-12-08T19:38:48.56Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/22",
+    "sequenceNumber": 22
+  },
+  {
     "id": 52495,
     "projectId": 13240,
     "projectName": "Dark Blood: Anathema",
@@ -39,19 +65,6 @@
     "sequenceNumber": 13
   },
   {
-    "id": 52463,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "The Mourntart",
-    "excerpt": "A gruesome new threat awaits! Discover the Mourntart's alternate Monster profile and a new digital Co-Op scenario that puts your companies in a race against time to rescue her unfortunate captives.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/9d8f3aa6-d13b-41fd-b1f8-4d98985c0aa3.jpg",
-    "publishedAt": "2026-12-07T18:07:20.973Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/21",
-    "sequenceNumber": 21
-  },
-  {
     "id": 52472,
     "projectId": 5297,
     "projectName": "Dead by Daylight: The Board Game",
@@ -76,19 +89,6 @@
     "publishedAt": "2026-12-07T16:41:12.693Z",
     "url": "https://gamefound.com/en/projects/fox-troll-games/boktor-a-cooperative-dungeon-quest/updates/45",
     "sequenceNumber": 45
-  },
-  {
-    "id": 52470,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "The Final Expansion, A Dish Best Served Cold",
-    "excerpt": "Cold Vengeance joins The Wild West, Cowboys & Gold, and Gunfighters expansions. Let’s take a look inside! Also, the final part of our Paragraph Game is here!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8199/8e7751e9-a357-48a0-a9a9-24b1875b60e3.png",
-    "publishedAt": "2026-12-07T16:32:38.747Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/25",
-    "sequenceNumber": 25
   },
   {
     "id": 52471,
