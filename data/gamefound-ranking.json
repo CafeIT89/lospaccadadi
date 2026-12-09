@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-09T03:43:11.097Z",
+  "updatedAt": "2026-12-09T20:45:36.805Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 1455813.51,
+      "fundsGathered": 1486843.11,
       "currency": "EUR",
-      "backerCount": 5349,
+      "backerCount": 5460,
       "campaignEndDate": "2026-12-22T19:00:00Z"
-    },
-    {
-      "name": "Dust in the Wind",
-      "creator": "PHALANX",
-      "url": "https://gamefound.com/projects/phalanx/dust-in-the-wind",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/8199/d1a39f7d-1e7b-4c1f-9d32-e284d9f43292.png",
-      "fundsGathered": 233662.37,
-      "currency": "EUR",
-      "backerCount": 1159,
-      "campaignEndDate": "2026-12-10T20:30:00Z"
     },
     {
       "name": "The Breach: Reprint & Hellcore expansion",
       "creator": "Ludus Magnus Studio",
       "url": "https://gamefound.com/projects/lms/thebreach-reprint-hellcoreexpansion",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9795/b9a31b4d-706f-4939-af4c-a6845d3d5f83.png",
-      "fundsGathered": 230477.3,
+      "fundsGathered": 250371.37,
       "currency": "EUR",
-      "backerCount": 1339,
+      "backerCount": 1418,
       "campaignEndDate": "2026-12-10T22:00:00Z"
+    },
+    {
+      "name": "Dust in the Wind",
+      "creator": "PHALANX",
+      "url": "https://gamefound.com/projects/phalanx/dust-in-the-wind",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/8199/d1a39f7d-1e7b-4c1f-9d32-e284d9f43292.png",
+      "fundsGathered": 248114.88,
+      "currency": "EUR",
+      "backerCount": 1225,
+      "campaignEndDate": "2026-12-10T20:30:00Z"
     },
     {
       "name": "Mindbug - Dinopunk",
       "creator": "Nerdlab Games",
       "url": "https://gamefound.com/projects/marvin-hegen/mindbug-dinopunk",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg",
-      "fundsGathered": 207420.06,
+      "fundsGathered": 211738.36,
       "currency": "EUR",
-      "backerCount": 1707,
+      "backerCount": 1734,
       "campaignEndDate": "2026-12-12T21:00:00Z"
     },
     {
@@ -46,9 +46,9 @@
       "creator": "Yellow King",
       "url": "https://gamefound.com/projects/yellow-king/keyforge-online",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11690/f49eade6-1cff-4878-9a5f-f6834b4fc21e.png",
-      "fundsGathered": 197040.25,
+      "fundsGathered": 202487.97,
       "currency": "USD",
-      "backerCount": 1288,
+      "backerCount": 1371,
       "campaignEndDate": "2026-12-12T15:00:00Z"
     }
   ]

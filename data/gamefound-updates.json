@@ -1,42 +1,81 @@
 [
   {
-    "id": 52517,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "The Final 48 Hours! And why back now?",
-    "excerpt": "Save up to €402, get The Wild West expansion for free, unlock extra content, and secure Gamefound exclusives before the campaign ends.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8199/cbc62982-5afa-4612-b89d-73bbf65f18d0.png",
-    "publishedAt": "2026-12-08T20:30:00Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/26",
-    "sequenceNumber": 26
+    "id": 52563,
+    "projectId": 8534,
+    "projectName": "Call of Cthulhu: Old Ones Origins",
+    "projectCreator": "chaosium",
+    "projectSlug": "call-of-cthulhu-old-ones-origins",
+    "title": "Update 35: Project Cancellation and Full Refund Plan for Backers",
+    "excerpt": "Project Cancellation and Full Refund Plan for Backers",
+    "image": "https://imgcdn.gamefound.com/projectimage/projects/8534/836e992f-a1f0-4a32-9de6-4ad0c05f95dd.png",
+    "publishedAt": "2026-12-09T19:14:40.807Z",
+    "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/35",
+    "sequenceNumber": 35
   },
   {
-    "id": 52480,
+    "id": 52551,
     "projectId": 6883,
     "projectName": "The Witcher: No Man's Land",
     "projectCreator": "monster-fight-club",
     "projectSlug": "the-witcher-no-mans-land",
-    "title": "Royal Wyvern & Moa",
-    "excerpt": "The skies of the Continent just got a little more dangerous! Discover the Royal Wyvern and Moa alternate Monster profiles, two challenging new digital scenarios, and a glimpse into the ever-growing future of The Witcher: No Man's Land.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/0a1e3218-08d8-42f5-a33d-c063330766b9.jpg",
-    "publishedAt": "2026-12-08T19:38:48.56Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/22",
-    "sequenceNumber": 22
+    "title": "Royal Griffin, Archgriffin, Opinicus",
+    "excerpt": "Three Griffins, three new Scenarios, and even more ways to play! Discover today's guaranteed preorder bonuses, watch our full Co-Op gameplay demo, and download a FREE Solo Adventure to start exploring The Witcher: No Man's Land for yourself!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/2a2dcd93-100d-4b5b-ad26-99feb10a75fd.jpg",
+    "publishedAt": "2026-12-09T18:10:14.283Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/23",
+    "sequenceNumber": 23
   },
   {
-    "id": 52495,
+    "id": 52557,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "Development Roadmap. What's Next?",
+    "excerpt": "Core game scenarios, expansion development, playtesting, and artwork — here's our schedule for the work ahead.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8199/7d8dd134-4d74-4dd4-a54b-9f8cec9cf451.png",
+    "publishedAt": "2026-12-09T17:28:05.363Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/28",
+    "sequenceNumber": 28
+  },
+  {
+    "id": 52503,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Day 9: Vary joins the Scoundrels crew! | Another Stretch Goal revealed - Companions | New Add-on - Companions Pack!",
+    "excerpt": "Welcome, Scoundrels! The poll is now closed, and Vary has won the vote! Today, we're here with another Stretch Goal reveal - the Companions and the brand-new expansion!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/268ab62c-947f-43cf-bee9-494445e48a26.jpg",
+    "publishedAt": "2026-12-09T17:14:54.883Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/14",
+    "sequenceNumber": 14
+  },
+  {
+    "id": 52501,
     "projectId": 13240,
     "projectName": "Dark Blood: Anathema",
     "projectCreator": "meeple-pug",
     "projectSlug": "dark-blood-anathema",
-    "title": "Anathema Is Funded!",
-    "excerpt": "Anathema has awakened! Behold the prototype miniatures, witness gameplay and the Nightmare Solo Mode, and prepare to vote tomorrow for the new Modular Rituals.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/8ab66585-b843-4d2b-974b-b585bb0ceb9b.png",
-    "publishedAt": "2026-12-08T16:31:46.943Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/3",
-    "sequenceNumber": 3
+    "title": "Day 1 Reveal – The Forbidden Rituals of the Demonologists",
+    "excerpt": "Four forbidden Rituals emerge from the Hell Pit! Discover the Demonologists’ new Spells and Incantations, explore their strategic potential, and vote for which shall become part of Dark Blood: Anathema!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/5535b8f1-8094-4c1d-a062-4a00e6ce32cf.png",
+    "publishedAt": "2026-12-09T16:00:00Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/4",
+    "sequenceNumber": 4
+  },
+  {
+    "id": 52524,
+    "projectId": 13309,
+    "projectName": "Biozero: Tokyo",
+    "projectCreator": "giza-games",
+    "projectSlug": "biozero-tokyo",
+    "title": "Thank You to All Survivors!",
+    "excerpt": "We're grateful to have you all along for the journey.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/a2b13a28-9ea4-4171-8ecd-ad4b7960a700.jpg",
+    "publishedAt": "2026-12-09T04:14:15.877Z",
+    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/9",
+    "sequenceNumber": 9
   },
   {
     "id": 52500,
@@ -50,19 +89,6 @@
     "publishedAt": "2026-12-08T15:37:53.683Z",
     "url": "https://gamefound.com/en/projects/go-on-board/the-witcher-legacy/updates/46",
     "sequenceNumber": 46
-  },
-  {
-    "id": 52477,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Day 7: Vote for NEW Scoundrel! | Board Game Hangover YouTube REVIEW",
-    "excerpt": "Welcome Scoundrels! Time for another Stretch Goal reveal, and today the choice is yours!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/829d1446-b9bf-408d-ae29-71c820e7e34c.jpg",
-    "publishedAt": "2026-12-07T19:42:00.46Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/13",
-    "sequenceNumber": 13
   },
   {
     "id": 52472,
@@ -115,19 +141,6 @@
     "publishedAt": "2026-12-07T13:40:36.42Z",
     "url": "https://gamefound.com/en/projects/wearecgs/blade-runner-2049/updates/2",
     "sequenceNumber": 2
-  },
-  {
-    "id": 52441,
-    "projectId": 13309,
-    "projectName": "Biozero: Tokyo",
-    "projectCreator": "giza-games",
-    "projectSlug": "biozero-tokyo",
-    "title": "Last 24 HOURS to Get Your FREE Bonus Game!",
-    "excerpt": "Still thinking about joining us? Now's the time!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/9589de6d-0cd5-49cd-8b7e-107dfa630124.jpg",
-    "publishedAt": "2026-12-07T11:03:01.037Z",
-    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/8",
-    "sequenceNumber": 8
   },
   {
     "id": 52447,
@@ -284,19 +297,6 @@
     "publishedAt": "2026-12-03T13:01:15.143Z",
     "url": "https://gamefound.com/en/projects/asmodee/arkham-horror/updates/99",
     "sequenceNumber": 99
-  },
-  {
-    "id": 52305,
-    "projectId": 8534,
-    "projectName": "Call of Cthulhu: Old Ones Origins",
-    "projectCreator": "chaosium",
-    "projectSlug": "call-of-cthulhu-old-ones-origins",
-    "title": "Update 34",
-    "excerpt": "Update 34",
-    "image": "https://imgcdn.gamefound.com/projectimage/projects/8534/836e992f-a1f0-4a32-9de6-4ad0c05f95dd.png",
-    "publishedAt": "2026-12-02T21:10:56.883Z",
-    "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/34",
-    "sequenceNumber": 34
   },
   {
     "id": 50780,
@@ -696,7 +696,7 @@
     "projectSlug": "nemesis-legacy",
     "title": "EPIC 8 DAYS of ENDGAME! <3",
     "excerpt": "8 DAYS = 192 HOURS = 11,520 MINUTES = 691,200 SECONDS!\nThis is how long you have kept this Endgame phase alive so far, and honestly, it blows our minds. We are out of words. What’s left is respect, gratitude, and a lot of admiration for this Crew.",
-    "image": "https://imgcdn.gamefound.com/projectupdate/projects/8524/cee1f9c1-9755-4179-95f5-1cf7a18ccd86.jpg",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8524/cee1f9c1-9755-4179-95f5-1cf7a18ccd86.jpg",
     "publishedAt": "2026-11-04T19:00:40.997Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/nemesis-legacy/updates/29",
     "sequenceNumber": 29
