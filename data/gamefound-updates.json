@@ -1,5 +1,31 @@
 [
   {
+    "id": 52560,
+    "projectId": 13247,
+    "projectName": "The Waste of Parts: Siren Signals",
+    "projectCreator": "skykingdomgames",
+    "projectSlug": "the-waste-of-parts-siren-signals",
+    "title": "Day 9 - Off the Record",
+    "excerpt": "That's a Whole Lot of Nope.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13247/da2bcd92-0a78-486c-9915-c4910c97f0e4.png",
+    "publishedAt": "2026-12-09T23:24:11.393Z",
+    "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/7",
+    "sequenceNumber": 7
+  },
+  {
+    "id": 52570,
+    "projectId": 13010,
+    "projectName": "Dice Valley",
+    "projectCreator": "smart-flamingo",
+    "projectSlug": "dice-valley",
+    "title": "THANK YOU! / STRETCH GOALS / WHAT'S NEXT?",
+    "excerpt": "We want to thank you & tell about next steps",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13010/8c79c197-03bd-4fce-842a-38f14e3b49b9.png",
+    "publishedAt": "2026-12-09T22:13:49.777Z",
+    "url": "https://gamefound.com/en/projects/smart-flamingo/dice-valley/updates/12",
+    "sequenceNumber": 12
+  },
+  {
     "id": 52563,
     "projectId": 8534,
     "projectName": "Call of Cthulhu: Old Ones Origins",
@@ -143,19 +169,6 @@
     "sequenceNumber": 2
   },
   {
-    "id": 52447,
-    "projectId": 13010,
-    "projectName": "Dice Valley",
-    "projectCreator": "smart-flamingo",
-    "projectSlug": "dice-valley",
-    "title": "LAST DAY AND FINAL BOSS",
-    "excerpt": "With over 20 stretch goals reached it's now the final chance to join the DICE VALLEY and help us unlock even more good stuff!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13010/0eff084a-071b-4acd-9c2e-816349f59942.png",
-    "publishedAt": "2026-12-07T08:59:36.62Z",
-    "url": "https://gamefound.com/en/projects/smart-flamingo/dice-valley/updates/11",
-    "sequenceNumber": 11
-  },
-  {
     "id": 52358,
     "projectId": 9823,
     "projectName": "Fable Quest",
@@ -193,19 +206,6 @@
     "publishedAt": "2026-12-05T11:00:00Z",
     "url": "https://gamefound.com/en/projects/eldfall-chronicles/eldfall-chronicles-apocrypha/updates/26",
     "sequenceNumber": 26
-  },
-  {
-    "id": 52397,
-    "projectId": 13247,
-    "projectName": "The Waste of Parts: Siren Signals",
-    "projectCreator": "skykingdomgames",
-    "projectSlug": "the-waste-of-parts-siren-signals",
-    "title": "Day 4 - Some Like It Hot!",
-    "excerpt": "New transmission incoming - Coordinates Received",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13247/00959607-2157-4d8f-9f03-e75339da1e73.png",
-    "publishedAt": "2026-12-04T22:28:01Z",
-    "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/6",
-    "sequenceNumber": 6
   },
   {
     "id": 52401,
