@@ -1,5 +1,57 @@
 [
   {
+    "id": 52627,
+    "projectId": 8199,
+    "projectName": "Dust in the Wind",
+    "projectCreator": "phalanx",
+    "projectSlug": "dust-in-the-wind",
+    "title": "The ENDGAME Begins! How Does It Work?",
+    "excerpt": "The campaign countdown is almost over, but the final minutes could last a little longer. Here's how Gamefound's Endgame works - plus a message from the designer.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8199/32c5354c-43b7-40c5-980d-c187b7c13a63.png",
+    "publishedAt": "2026-12-10T20:01:30.22Z",
+    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/30",
+    "sequenceNumber": 30
+  },
+  {
+    "id": 52626,
+    "projectId": 6846,
+    "projectName": "Chronicles of Drunagor: Aftermath",
+    "projectCreator": "wearecgs",
+    "projectSlug": "chronicles-of-drunagor-aftermath",
+    "title": "Development Progress and Errata Pack Preview",
+    "excerpt": "Development progress on Frostfall and Aftermath, an Age of Darkness Errata Pack preview, and our planned Pledge Manager opening in February 2027.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6846/3f11fcc6-f9fb-4aa6-ae3c-89ad2e519fc2.png",
+    "publishedAt": "2026-12-10T19:36:33.187Z",
+    "url": "https://gamefound.com/en/projects/wearecgs/chronicles-of-drunagor-aftermath/updates/30",
+    "sequenceNumber": 30
+  },
+  {
+    "id": 52302,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Gernichora",
+    "excerpt": "Our final preorder bonus reveal is a gloriously grotesque one! Meet the Gernichora, revisit all 24 days of guaranteed preorder bonuses. The reveals may be over, but there's still time to secure your preorder!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/36f67d07-5181-4cd4-b9ef-418a383d3627.jpg",
+    "publishedAt": "2026-12-10T16:58:36.03Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/24",
+    "sequenceNumber": 24
+  },
+  {
+    "id": 52603,
+    "projectId": 4693,
+    "projectName": "Black Rose Wars: Rebirth",
+    "projectCreator": "lms",
+    "projectSlug": "blackrosewars-re",
+    "title": "Secrets of the Tenet Box",
+    "excerpt": "Spoiler from the Tenet Box and Pre-production update!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4693/206fff5b-c10e-4560-ab13-ecd4d5385501.png",
+    "publishedAt": "2026-12-10T15:00:46.513Z",
+    "url": "https://gamefound.com/en/projects/lms/blackrosewars-re/updates/46",
+    "sequenceNumber": 46
+  },
+  {
     "id": 52560,
     "projectId": 13247,
     "projectName": "The Waste of Parts: Siren Signals",
@@ -37,32 +89,6 @@
     "publishedAt": "2026-12-09T19:14:40.807Z",
     "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/35",
     "sequenceNumber": 35
-  },
-  {
-    "id": 52551,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Royal Griffin, Archgriffin, Opinicus",
-    "excerpt": "Three Griffins, three new Scenarios, and even more ways to play! Discover today's guaranteed preorder bonuses, watch our full Co-Op gameplay demo, and download a FREE Solo Adventure to start exploring The Witcher: No Man's Land for yourself!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/2a2dcd93-100d-4b5b-ad26-99feb10a75fd.jpg",
-    "publishedAt": "2026-12-09T18:10:14.283Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/23",
-    "sequenceNumber": 23
-  },
-  {
-    "id": 52557,
-    "projectId": 8199,
-    "projectName": "Dust in the Wind",
-    "projectCreator": "phalanx",
-    "projectSlug": "dust-in-the-wind",
-    "title": "Development Roadmap. What's Next?",
-    "excerpt": "Core game scenarios, expansion development, playtesting, and artwork — here's our schedule for the work ahead.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8199/7d8dd134-4d74-4dd4-a54b-9f8cec9cf451.png",
-    "publishedAt": "2026-12-09T17:28:05.363Z",
-    "url": "https://gamefound.com/en/projects/phalanx/dust-in-the-wind/updates/28",
-    "sequenceNumber": 28
   },
   {
     "id": 52503,
@@ -702,19 +728,6 @@
     "sequenceNumber": 29
   },
   {
-    "id": 49986,
-    "projectId": 6846,
-    "projectName": "Chronicles of Drunagor: Aftermath",
-    "projectCreator": "wearecgs",
-    "projectSlug": "chronicles-of-drunagor-aftermath",
-    "title": "Drunagor App Update",
-    "excerpt": "Explore the latest Drunagor App features, discover what's ahead for Aftermath, and learn more about Blade Runner 2049!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6846/1cc61d6b-a356-4dac-9287-b667c68eb890.png",
-    "publishedAt": "2026-11-04T18:39:35.66Z",
-    "url": "https://gamefound.com/en/projects/wearecgs/chronicles-of-drunagor-aftermath/updates/29",
-    "sequenceNumber": 29
-  },
-  {
     "id": 49882,
     "projectId": 11336,
     "projectName": "Incarnation",
@@ -843,19 +856,6 @@
     "publishedAt": "2026-10-21T14:51:57.853Z",
     "url": "https://gamefound.com/en/projects/hexa-house/barbaric-crown-of-the-frost/updates/20",
     "sequenceNumber": 20
-  },
-  {
-    "id": 48099,
-    "projectId": 4693,
-    "projectName": "Black Rose Wars: Rebirth",
-    "projectCreator": "lms",
-    "projectSlug": "blackrosewars-re",
-    "title": "Inferno: Part 3",
-    "excerpt": "Dominate the power of Hell and discover the new add-ons!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4693/5a1d4d6c-2b85-42e0-8884-12df2e3d920a.png",
-    "publishedAt": "2026-10-19T14:51:47.667Z",
-    "url": "https://gamefound.com/en/projects/lms/blackrosewars-re/updates/45",
-    "sequenceNumber": 45
   },
   {
     "id": 48083,

@@ -1,44 +1,24 @@
 {
-  "updatedAt": "2026-12-10T14:22:00.681Z",
+  "updatedAt": "2026-12-11T09:11:03.134Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 1511464.56,
+      "fundsGathered": 1537830.06,
       "currency": "EUR",
-      "backerCount": 5544,
+      "backerCount": 5643,
       "campaignEndDate": "2026-12-22T19:00:00Z"
-    },
-    {
-      "name": "The Breach: Reprint & Hellcore expansion",
-      "creator": "Ludus Magnus Studio",
-      "url": "https://gamefound.com/projects/lms/thebreach-reprint-hellcoreexpansion",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/9795/b9a31b4d-706f-4939-af4c-a6845d3d5f83.png",
-      "fundsGathered": 264617.28,
-      "currency": "EUR",
-      "backerCount": 1485,
-      "campaignEndDate": "2026-12-10T22:00:00Z"
-    },
-    {
-      "name": "Dust in the Wind",
-      "creator": "PHALANX",
-      "url": "https://gamefound.com/projects/phalanx/dust-in-the-wind",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/8199/d1a39f7d-1e7b-4c1f-9d32-e284d9f43292.png",
-      "fundsGathered": 261795.92,
-      "currency": "EUR",
-      "backerCount": 1290,
-      "campaignEndDate": "2026-12-10T20:30:00Z"
     },
     {
       "name": "Mindbug - Dinopunk",
       "creator": "Nerdlab Games",
       "url": "https://gamefound.com/projects/marvin-hegen/mindbug-dinopunk",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg",
-      "fundsGathered": 215676.16,
+      "fundsGathered": 229368.66,
       "currency": "EUR",
-      "backerCount": 1770,
+      "backerCount": 1897,
       "campaignEndDate": "2026-12-12T21:00:00Z"
     },
     {
@@ -46,10 +26,30 @@
       "creator": "Yellow King",
       "url": "https://gamefound.com/projects/yellow-king/keyforge-online",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11690/f49eade6-1cff-4878-9a5f-f6834b4fc21e.png",
-      "fundsGathered": 204093.04,
+      "fundsGathered": 206204.64,
       "currency": "USD",
-      "backerCount": 1423,
+      "backerCount": 1535,
       "campaignEndDate": "2026-12-12T15:00:00Z"
+    },
+    {
+      "name": "Dark Blood: Anathema - Reprint and Expansion",
+      "creator": "Meeple Pug",
+      "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
+      "fundsGathered": 182031.9,
+      "currency": "EUR",
+      "backerCount": 1059,
+      "campaignEndDate": "2026-12-23T20:00:00Z"
+    },
+    {
+      "name": "Joe Klipfel Presents [Solo Game of the Month]",
+      "creator": "Gabe-Barrett",
+      "url": "https://gamefound.com/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/13316/4296a6c6-2b46-46dd-b590-d27c07102281.png",
+      "fundsGathered": 149223.97,
+      "currency": "USD",
+      "backerCount": 2313,
+      "campaignEndDate": "2026-12-19T05:00:00Z"
     }
   ]
 }
