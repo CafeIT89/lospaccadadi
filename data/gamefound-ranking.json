@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T05:48:41.375Z",
+  "updatedAt": "2026-12-12T22:00:49.453Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 1561994.27,
+      "fundsGathered": 1574853.75,
       "currency": "EUR",
-      "backerCount": 5720,
+      "backerCount": 5772,
       "campaignEndDate": "2026-12-22T19:00:00Z"
     },
     {
@@ -16,29 +16,19 @@
       "creator": "Nerdlab Games",
       "url": "https://gamefound.com/projects/marvin-hegen/mindbug-dinopunk",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg",
-      "fundsGathered": 249541.06,
+      "fundsGathered": 290734.46,
       "currency": "EUR",
-      "backerCount": 2060,
-      "campaignEndDate": "2026-12-12T21:00:00Z"
-    },
-    {
-      "name": "KeyForge Online",
-      "creator": "Yellow King",
-      "url": "https://gamefound.com/projects/yellow-king/keyforge-online",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/11690/f49eade6-1cff-4878-9a5f-f6834b4fc21e.png",
-      "fundsGathered": 212721.78,
-      "currency": "USD",
-      "backerCount": 1619,
-      "campaignEndDate": "2026-12-12T15:00:00Z"
+      "backerCount": 2374,
+      "campaignEndDate": "2026-12-12T22:05:14.823Z"
     },
     {
       "name": "Dark Blood: Anathema - Reprint and Expansion",
       "creator": "Meeple Pug",
       "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
-      "fundsGathered": 189058.51,
+      "fundsGathered": 196302.81,
       "currency": "EUR",
-      "backerCount": 1102,
+      "backerCount": 1138,
       "campaignEndDate": "2026-12-23T20:00:00Z"
     },
     {
@@ -46,10 +36,20 @@
       "creator": "Gabe-Barrett",
       "url": "https://gamefound.com/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13316/4296a6c6-2b46-46dd-b590-d27c07102281.png",
-      "fundsGathered": 151475.48,
+      "fundsGathered": 153589.4,
       "currency": "USD",
-      "backerCount": 2348,
+      "backerCount": 2379,
       "campaignEndDate": "2026-12-19T05:00:00Z"
+    },
+    {
+      "name": "The Book Women",
+      "creator": "SaltandPepper",
+      "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
+      "fundsGathered": 110630.74,
+      "currency": "EUR",
+      "backerCount": 1619,
+      "campaignEndDate": "2027-01-07T15:00:00Z"
     }
   ]
 }
