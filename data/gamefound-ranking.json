@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T09:11:03.134Z",
+  "updatedAt": "2026-12-12T05:48:41.375Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 1537830.06,
+      "fundsGathered": 1561994.27,
       "currency": "EUR",
-      "backerCount": 5643,
+      "backerCount": 5720,
       "campaignEndDate": "2026-12-22T19:00:00Z"
     },
     {
@@ -16,9 +16,9 @@
       "creator": "Nerdlab Games",
       "url": "https://gamefound.com/projects/marvin-hegen/mindbug-dinopunk",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg",
-      "fundsGathered": 229368.66,
+      "fundsGathered": 249541.06,
       "currency": "EUR",
-      "backerCount": 1897,
+      "backerCount": 2060,
       "campaignEndDate": "2026-12-12T21:00:00Z"
     },
     {
@@ -26,9 +26,9 @@
       "creator": "Yellow King",
       "url": "https://gamefound.com/projects/yellow-king/keyforge-online",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11690/f49eade6-1cff-4878-9a5f-f6834b4fc21e.png",
-      "fundsGathered": 206204.64,
+      "fundsGathered": 212721.78,
       "currency": "USD",
-      "backerCount": 1535,
+      "backerCount": 1619,
       "campaignEndDate": "2026-12-12T15:00:00Z"
     },
     {
@@ -36,9 +36,9 @@
       "creator": "Meeple Pug",
       "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
-      "fundsGathered": 182031.9,
+      "fundsGathered": 189058.51,
       "currency": "EUR",
-      "backerCount": 1059,
+      "backerCount": 1102,
       "campaignEndDate": "2026-12-23T20:00:00Z"
     },
     {
@@ -46,9 +46,9 @@
       "creator": "Gabe-Barrett",
       "url": "https://gamefound.com/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13316/4296a6c6-2b46-46dd-b590-d27c07102281.png",
-      "fundsGathered": 149223.97,
+      "fundsGathered": 151475.48,
       "currency": "USD",
-      "backerCount": 2313,
+      "backerCount": 2348,
       "campaignEndDate": "2026-12-19T05:00:00Z"
     }
   ]

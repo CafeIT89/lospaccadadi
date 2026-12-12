@@ -1,5 +1,57 @@
 [
   {
+    "id": 52625,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Narrative Play",
+    "excerpt": "Not every battle is about defeating your opponent. Discover how Narrative Play brings asymmetric objectives, interconnected scenarios, shifting alliances, and lasting consequences to the tabletop in The Witcher: No Man's Land.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/c1f74319-d70c-4db9-8dd9-fd1d50b43ae4.png",
+    "publishedAt": "2026-12-11T19:28:40.08Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/25",
+    "sequenceNumber": 25
+  },
+  {
+    "id": 52592,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Day 11: Next chapter of the Beggar's Game - the brand-new Grand Heist!",
+    "excerpt": "Welcome to Part #2 of the Beggar's Game, as today we reveal another Stretch Goal: the brand-new Grand Heist! This time, the mysterious Beggar sends Scoundrels to the forgotten metropolis.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/d1461d60-ce8d-4e3f-b6df-fd6435eb8095.jpg",
+    "publishedAt": "2026-12-11T18:29:25.363Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/15",
+    "sequenceNumber": 15
+  },
+  {
+    "id": 52667,
+    "projectId": 5617,
+    "projectName": "Spell Rift Legends",
+    "projectCreator": "dragori-games",
+    "projectSlug": "spell-rift-legends",
+    "title": "Development Update #6: Final Refinements Before Printing",
+    "excerpt": "More rewarding level-ups, more distinct worlds, relics of lost legends, and miniatures in production.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5617/7c430331-d7b1-4c0e-bbc5-f163dea6aa2c.png",
+    "publishedAt": "2026-12-11T17:32:36.697Z",
+    "url": "https://gamefound.com/en/projects/dragori-games/spell-rift-legends/updates/23",
+    "sequenceNumber": 23
+  },
+  {
+    "id": 52600,
+    "projectId": 13240,
+    "projectName": "Dark Blood: Anathema",
+    "projectCreator": "meeple-pug",
+    "projectSlug": "dark-blood-anathema",
+    "title": "Second Reveal – The Sinister Rituals of the Warlocks",
+    "excerpt": "The Warlocks’ tempting whispers spread! Discover four new Modular Rituals, explore the arts of sinister generosity and ruthless aggression, and vote for which Rituals shall enter Dark Blood: Anathema!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/161a9b54-9ced-419d-ab7e-6d5467094837.png",
+    "publishedAt": "2026-12-11T10:26:01.047Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/5",
+    "sequenceNumber": 5
+  },
+  {
     "id": 52627,
     "projectId": 8199,
     "projectName": "Dust in the Wind",
@@ -24,19 +76,6 @@
     "publishedAt": "2026-12-10T19:36:33.187Z",
     "url": "https://gamefound.com/en/projects/wearecgs/chronicles-of-drunagor-aftermath/updates/30",
     "sequenceNumber": 30
-  },
-  {
-    "id": 52302,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Gernichora",
-    "excerpt": "Our final preorder bonus reveal is a gloriously grotesque one! Meet the Gernichora, revisit all 24 days of guaranteed preorder bonuses. The reveals may be over, but there's still time to secure your preorder!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/36f67d07-5181-4cd4-b9ef-418a383d3627.jpg",
-    "publishedAt": "2026-12-10T16:58:36.03Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/24",
-    "sequenceNumber": 24
   },
   {
     "id": 52603,
@@ -89,32 +128,6 @@
     "publishedAt": "2026-12-09T19:14:40.807Z",
     "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/35",
     "sequenceNumber": 35
-  },
-  {
-    "id": 52503,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Day 9: Vary joins the Scoundrels crew! | Another Stretch Goal revealed - Companions | New Add-on - Companions Pack!",
-    "excerpt": "Welcome, Scoundrels! The poll is now closed, and Vary has won the vote! Today, we're here with another Stretch Goal reveal - the Companions and the brand-new expansion!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/268ab62c-947f-43cf-bee9-494445e48a26.jpg",
-    "publishedAt": "2026-12-09T17:14:54.883Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/14",
-    "sequenceNumber": 14
-  },
-  {
-    "id": 52501,
-    "projectId": 13240,
-    "projectName": "Dark Blood: Anathema",
-    "projectCreator": "meeple-pug",
-    "projectSlug": "dark-blood-anathema",
-    "title": "Day 1 Reveal – The Forbidden Rituals of the Demonologists",
-    "excerpt": "Four forbidden Rituals emerge from the Hell Pit! Discover the Demonologists’ new Spells and Incantations, explore their strategic potential, and vote for which shall become part of Dark Blood: Anathema!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/5535b8f1-8094-4c1d-a062-4a00e6ce32cf.png",
-    "publishedAt": "2026-12-09T16:00:00Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/4",
-    "sequenceNumber": 4
   },
   {
     "id": 52524,
@@ -765,19 +778,6 @@
     "publishedAt": "2026-11-02T21:22:45.367Z",
     "url": "https://gamefound.com/en/projects/devir/claustrophobia-1692/updates/24",
     "sequenceNumber": 24
-  },
-  {
-    "id": 49751,
-    "projectId": 5617,
-    "projectName": "Spell Rift Legends",
-    "projectCreator": "dragori-games",
-    "projectSlug": "spell-rift-legends",
-    "title": "The Miniature Samples Are Here",
-    "excerpt": "A look at them before their final round of polish.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5617/9565be1d-5340-4f57-85d2-2bfa548aecaf.png",
-    "publishedAt": "2026-10-31T20:42:36.163Z",
-    "url": "https://gamefound.com/en/projects/dragori-games/spell-rift-legends/updates/22",
-    "sequenceNumber": 22
   },
   {
     "id": 49717,
