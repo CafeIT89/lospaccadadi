@@ -1,34 +1,24 @@
 {
-  "updatedAt": "2026-12-12T22:00:49.453Z",
+  "updatedAt": "2026-12-13T13:18:40.990Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 1574853.75,
+      "fundsGathered": 1584771.12,
       "currency": "EUR",
-      "backerCount": 5772,
+      "backerCount": 5814,
       "campaignEndDate": "2026-12-22T19:00:00Z"
-    },
-    {
-      "name": "Mindbug - Dinopunk",
-      "creator": "Nerdlab Games",
-      "url": "https://gamefound.com/projects/marvin-hegen/mindbug-dinopunk",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg",
-      "fundsGathered": 290734.46,
-      "currency": "EUR",
-      "backerCount": 2374,
-      "campaignEndDate": "2026-12-12T22:05:14.823Z"
     },
     {
       "name": "Dark Blood: Anathema - Reprint and Expansion",
       "creator": "Meeple Pug",
       "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
-      "fundsGathered": 196302.81,
+      "fundsGathered": 200376.58,
       "currency": "EUR",
-      "backerCount": 1138,
+      "backerCount": 1159,
       "campaignEndDate": "2026-12-23T20:00:00Z"
     },
     {
@@ -36,9 +26,9 @@
       "creator": "Gabe-Barrett",
       "url": "https://gamefound.com/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13316/4296a6c6-2b46-46dd-b590-d27c07102281.png",
-      "fundsGathered": 153589.4,
+      "fundsGathered": 155215.75,
       "currency": "USD",
-      "backerCount": 2379,
+      "backerCount": 2401,
       "campaignEndDate": "2026-12-19T05:00:00Z"
     },
     {
@@ -46,10 +36,20 @@
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 110630.74,
+      "fundsGathered": 112206.34,
       "currency": "EUR",
-      "backerCount": 1619,
+      "backerCount": 1637,
       "campaignEndDate": "2027-01-07T15:00:00Z"
+    },
+    {
+      "name": "The Waste of Parts: Siren Signals",
+      "creator": "Sky Kingdom Games",
+      "url": "https://gamefound.com/projects/skykingdomgames/the-waste-of-parts-siren-signals",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/13247/bebb33f1-7130-40d8-b8c1-54534d577569.jpg",
+      "fundsGathered": 69403.04,
+      "currency": "USD",
+      "backerCount": 642,
+      "campaignEndDate": "2026-12-19T05:59:00Z"
     }
   ]
 }
