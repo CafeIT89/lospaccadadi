@@ -1,5 +1,31 @@
 [
   {
+    "id": 52718,
+    "projectId": 13247,
+    "projectName": "The Waste of Parts: Siren Signals",
+    "projectCreator": "skykingdomgames",
+    "projectSlug": "the-waste-of-parts-siren-signals",
+    "title": "Day 13 - A Choir of Static",
+    "excerpt": "Some transmissions were never meant to be heard. Others refuse to be silenced.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13247/4992207b-bad4-4f9e-9d53-6056c580e6d4.png",
+    "publishedAt": "2026-12-14T03:50:52.91Z",
+    "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/8",
+    "sequenceNumber": 8
+  },
+  {
+    "id": 52711,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Day 13: New Scoundrel is joining the crew - VOTE",
+    "excerpt": "Welcome to another day of this bizarre adventure! Today, we're back with another poll for the new Scoundrel joining the crew.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/2b1326cc-24d7-4f69-b292-59469db77945.jpg",
+    "publishedAt": "2026-12-13T17:16:57.22Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/16",
+    "sequenceNumber": 16
+  },
+  {
     "id": 52625,
     "projectId": 6883,
     "projectName": "The Witcher: No Man's Land",
@@ -11,19 +37,6 @@
     "publishedAt": "2026-12-11T19:28:40.08Z",
     "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/25",
     "sequenceNumber": 25
-  },
-  {
-    "id": 52592,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Day 11: Next chapter of the Beggar's Game - the brand-new Grand Heist!",
-    "excerpt": "Welcome to Part #2 of the Beggar's Game, as today we reveal another Stretch Goal: the brand-new Grand Heist! This time, the mysterious Beggar sends Scoundrels to the forgotten metropolis.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/d1461d60-ce8d-4e3f-b6df-fd6435eb8095.jpg",
-    "publishedAt": "2026-12-11T18:29:25.363Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/15",
-    "sequenceNumber": 15
   },
   {
     "id": 52667,
@@ -89,19 +102,6 @@
     "publishedAt": "2026-12-10T15:00:46.513Z",
     "url": "https://gamefound.com/en/projects/lms/blackrosewars-re/updates/46",
     "sequenceNumber": 46
-  },
-  {
-    "id": 52560,
-    "projectId": 13247,
-    "projectName": "The Waste of Parts: Siren Signals",
-    "projectCreator": "skykingdomgames",
-    "projectSlug": "the-waste-of-parts-siren-signals",
-    "title": "Day 9 - Off the Record",
-    "excerpt": "That's a Whole Lot of Nope.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13247/da2bcd92-0a78-486c-9915-c4910c97f0e4.png",
-    "publishedAt": "2026-12-09T23:24:11.393Z",
-    "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/7",
-    "sequenceNumber": 7
   },
   {
     "id": 52570,

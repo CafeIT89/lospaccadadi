@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T13:18:40.990Z",
+  "updatedAt": "2026-12-14T07:47:34.081Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 1584771.12,
+      "fundsGathered": 1607116.88,
       "currency": "EUR",
-      "backerCount": 5814,
+      "backerCount": 5900,
       "campaignEndDate": "2026-12-22T19:00:00Z"
     },
     {
@@ -16,9 +16,9 @@
       "creator": "Meeple Pug",
       "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
-      "fundsGathered": 200376.58,
+      "fundsGathered": 204529.12,
       "currency": "EUR",
-      "backerCount": 1159,
+      "backerCount": 1180,
       "campaignEndDate": "2026-12-23T20:00:00Z"
     },
     {
@@ -26,9 +26,9 @@
       "creator": "Gabe-Barrett",
       "url": "https://gamefound.com/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13316/4296a6c6-2b46-46dd-b590-d27c07102281.png",
-      "fundsGathered": 155215.75,
+      "fundsGathered": 156995.88,
       "currency": "USD",
-      "backerCount": 2401,
+      "backerCount": 2434,
       "campaignEndDate": "2026-12-19T05:00:00Z"
     },
     {
@@ -36,9 +36,9 @@
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 112206.34,
+      "fundsGathered": 114260.96,
       "currency": "EUR",
-      "backerCount": 1637,
+      "backerCount": 1658,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -46,9 +46,9 @@
       "creator": "Sky Kingdom Games",
       "url": "https://gamefound.com/projects/skykingdomgames/the-waste-of-parts-siren-signals",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13247/bebb33f1-7130-40d8-b8c1-54534d577569.jpg",
-      "fundsGathered": 69403.04,
+      "fundsGathered": 70957.04,
       "currency": "USD",
-      "backerCount": 642,
+      "backerCount": 654,
       "campaignEndDate": "2026-12-19T05:59:00Z"
     }
   ]
