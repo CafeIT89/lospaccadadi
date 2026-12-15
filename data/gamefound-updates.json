@@ -1,5 +1,96 @@
 [
   {
+    "id": 52725,
+    "projectId": 13201,
+    "projectName": "Avalon: The Riven Veil (2nd Printing)",
+    "projectCreator": "Shadowborne-Games",
+    "projectSlug": "avalon-the-riven-veil-2nd-printing",
+    "title": "Update #9 - Merry Christmas, Pledge Manager Is Live, Panda Is Printing and 20 Warm Winters in Ukraine",
+    "excerpt": "The pledge manager is live, the factory is busy and we have chosen some Games 4 Good project to donate to.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13201/ceff7b03-8e24-4cae-b430-f5265118457e.png",
+    "publishedAt": "2026-12-14T20:29:29.92Z",
+    "url": "https://gamefound.com/en/projects/shadowborne-games/avalon-the-riven-veil-2nd-printing/updates/9",
+    "sequenceNumber": 9
+  },
+  {
+    "id": 52748,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Competitive Play",
+    "excerpt": "Explore Competitive Play in The Witcher: No Man's Land, from points-based company building and 20 core Competitive scenarios to tournament mechanics, Secondary Objectives, and the unpredictable presence of Monsters.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/1c944b65-facf-4671-9539-ebde73df212c.png",
+    "publishedAt": "2026-12-14T20:06:53.79Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/26",
+    "sequenceNumber": 26
+  },
+  {
+    "id": 52730,
+    "projectId": 5385,
+    "projectName": "Dragon Eclipse: The Grand Quest",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "dragon-eclipse-the-grand-quest",
+    "title": "1st wave (OG Dragon Eclipse & MA) SHIPPING UPDATE #6",
+    "excerpt": "Tamers, we're back! Check out another shipping progress report for the 1st wave.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5385/29a5f735-f7ec-4550-9e74-a6e917cbebf8.png",
+    "publishedAt": "2026-12-14T15:28:00Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/dragon-eclipse-the-grand-quest/updates/31",
+    "sequenceNumber": 31
+  },
+  {
+    "id": 52737,
+    "projectId": 6461,
+    "projectName": "Trials of Maya",
+    "projectCreator": "zainmemon",
+    "projectSlug": "trialsofmaya",
+    "title": "What we’ve been up to!",
+    "excerpt": "Phew! It's been a while.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6461/0255e4f5-9a41-474c-a337-ac5bf1957b25.png",
+    "publishedAt": "2026-12-14T14:55:40.153Z",
+    "url": "https://gamefound.com/en/projects/zainmemon/trialsofmaya/updates/28",
+    "sequenceNumber": 28
+  },
+  {
+    "id": 52728,
+    "projectId": 5386,
+    "projectName": "This War of Mine: Second Edition",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "this-war-of-mine-second-edition",
+    "title": "English edition's SHIPPING UPDATE #6",
+    "excerpt": "We're back with the latest shipping progress report for the English version of This War of Mine Second Edition!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5386/ab1e2f9f-7b1c-4baf-a4d9-49bcc6393a1b.png",
+    "publishedAt": "2026-12-14T14:29:00Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/39",
+    "sequenceNumber": 39
+  },
+  {
+    "id": 52539,
+    "projectId": 13240,
+    "projectName": "Dark Blood: Anathema",
+    "projectCreator": "meeple-pug",
+    "projectSlug": "dark-blood-anathema",
+    "title": "Third Reveal – The Sepulchral Rituals of the Necromancers",
+    "excerpt": "Four forbidden Rituals have been unearthed from the crypt! Discover the Necromancers’ new Spells and Incantations, explore their sinister strategies, and vote for which shall rise in Dark Blood: Anathema!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/ee4d8480-e2d5-4674-bf8c-2fb9365ceb80.png",
+    "publishedAt": "2026-12-14T13:25:24.157Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/6",
+    "sequenceNumber": 6
+  },
+  {
+    "id": 52722,
+    "projectId": 13309,
+    "projectName": "Biozero: Tokyo",
+    "projectCreator": "giza-games",
+    "projectSlug": "biozero-tokyo",
+    "title": "Late Pledge is open!",
+    "excerpt": "Missed the BioZero: Tokyo campaign?",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/ac546a30-0c1c-446c-90c8-24f2cbce5be7.jpg",
+    "publishedAt": "2026-12-14T11:57:28Z",
+    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/10",
+    "sequenceNumber": 10
+  },
+  {
     "id": 52718,
     "projectId": 13247,
     "projectName": "The Waste of Parts: Siren Signals",
@@ -26,19 +117,6 @@
     "sequenceNumber": 16
   },
   {
-    "id": 52625,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Narrative Play",
-    "excerpt": "Not every battle is about defeating your opponent. Discover how Narrative Play brings asymmetric objectives, interconnected scenarios, shifting alliances, and lasting consequences to the tabletop in The Witcher: No Man's Land.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/c1f74319-d70c-4db9-8dd9-fd1d50b43ae4.png",
-    "publishedAt": "2026-12-11T19:28:40.08Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/25",
-    "sequenceNumber": 25
-  },
-  {
     "id": 52667,
     "projectId": 5617,
     "projectName": "Spell Rift Legends",
@@ -50,19 +128,6 @@
     "publishedAt": "2026-12-11T17:32:36.697Z",
     "url": "https://gamefound.com/en/projects/dragori-games/spell-rift-legends/updates/23",
     "sequenceNumber": 23
-  },
-  {
-    "id": 52600,
-    "projectId": 13240,
-    "projectName": "Dark Blood: Anathema",
-    "projectCreator": "meeple-pug",
-    "projectSlug": "dark-blood-anathema",
-    "title": "Second Reveal – The Sinister Rituals of the Warlocks",
-    "excerpt": "The Warlocks’ tempting whispers spread! Discover four new Modular Rituals, explore the arts of sinister generosity and ruthless aggression, and vote for which Rituals shall enter Dark Blood: Anathema!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/161a9b54-9ced-419d-ab7e-6d5467094837.png",
-    "publishedAt": "2026-12-11T10:26:01.047Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/5",
-    "sequenceNumber": 5
   },
   {
     "id": 52627,
@@ -130,19 +195,6 @@
     "sequenceNumber": 35
   },
   {
-    "id": 52524,
-    "projectId": 13309,
-    "projectName": "Biozero: Tokyo",
-    "projectCreator": "giza-games",
-    "projectSlug": "biozero-tokyo",
-    "title": "Thank You to All Survivors!",
-    "excerpt": "We're grateful to have you all along for the journey.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/a2b13a28-9ea4-4171-8ecd-ad4b7960a700.jpg",
-    "publishedAt": "2026-12-09T04:14:15.877Z",
-    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/9",
-    "sequenceNumber": 9
-  },
-  {
     "id": 52500,
     "projectId": 6154,
     "projectName": "The Witcher: Legacy",
@@ -180,19 +232,6 @@
     "publishedAt": "2026-12-07T16:41:12.693Z",
     "url": "https://gamefound.com/en/projects/fox-troll-games/boktor-a-cooperative-dungeon-quest/updates/45",
     "sequenceNumber": 45
-  },
-  {
-    "id": 52471,
-    "projectId": 5385,
-    "projectName": "Dragon Eclipse: The Grand Quest",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "dragon-eclipse-the-grand-quest",
-    "title": "1st wave (OG Dragon Eclipse & MA) SHIPPING UPDATE #5",
-    "excerpt": "Welcome, Tamers! Check out today's update for the latest news on the 1st wave fulfillment progress.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5385/0b9bcd46-e6e2-438b-88f4-9b1abb705d78.png",
-    "publishedAt": "2026-12-07T16:29:01.143Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/dragon-eclipse-the-grand-quest/updates/30",
-    "sequenceNumber": 30
   },
   {
     "id": 52206,
@@ -427,19 +466,6 @@
     "publishedAt": "2026-11-30T15:21:15.63Z",
     "url": "https://gamefound.com/en/projects/ice-makes/terrorscape-2/updates/62",
     "sequenceNumber": 62
-  },
-  {
-    "id": 52085,
-    "projectId": 5386,
-    "projectName": "This War of Mine: Second Edition",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "this-war-of-mine-second-edition",
-    "title": "English edition's SHIPPING UPDATE #5",
-    "excerpt": "Check out today's fulfillment progress report for the English edition!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5386/44ab4603-9f52-453f-9433-6b627a5b0684.webp",
-    "publishedAt": "2026-11-28T17:50:41.53Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/38",
-    "sequenceNumber": 38
   },
   {
     "id": 51002,
@@ -689,19 +715,6 @@
     "sequenceNumber": 53
   },
   {
-    "id": 50097,
-    "projectId": 13201,
-    "projectName": "Avalon: The Riven Veil (2nd Printing)",
-    "projectCreator": "Shadowborne-Games",
-    "projectSlug": "avalon-the-riven-veil-2nd-printing",
-    "title": "Update #8 - Pledge Manager Opens Soon, Panda Lights the Forges, Component Improvements and Games 4 Good",
-    "excerpt": "The pledge manager opens within the next week (and what to do when it does), the first stage of manufacturing has begun with our partner Panda, a fix for the warping holofoil tiles and our 1% match-fund for Games 4 Good.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13201/69a1b552-58f5-48bd-af08-8d471948e00c.png",
-    "publishedAt": "2026-11-09T18:31:57.777Z",
-    "url": "https://gamefound.com/en/projects/shadowborne-games/avalon-the-riven-veil-2nd-printing/updates/8",
-    "sequenceNumber": 8
-  },
-  {
     "id": 50105,
     "projectId": 8492,
     "projectName": "Heroes of Might and Magic III: Factory, Bulwark & Forge Expansions",
@@ -830,19 +843,6 @@
     "publishedAt": "2026-10-23T12:00:34.917Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/labyrinth/updates/28",
     "sequenceNumber": 28
-  },
-  {
-    "id": 48272,
-    "projectId": 6461,
-    "projectName": "Trials of Maya",
-    "projectCreator": "zainmemon",
-    "projectSlug": "trialsofmaya",
-    "title": "Play Trials of MAYA at SPIEL Essen! + Late Pledges Are Open!",
-    "excerpt": "Hall 3, Booth 3V120, October 22-25",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6461/a78b7c6e-4a68-412b-a125-6e55015431eb.jpg",
-    "publishedAt": "2026-10-21T21:56:18.9Z",
-    "url": "https://gamefound.com/en/projects/zainmemon/trialsofmaya/updates/27",
-    "sequenceNumber": 27
   },
   {
     "id": 48238,
