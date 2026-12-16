@@ -1,5 +1,44 @@
 [
   {
+    "id": 52830,
+    "projectId": 6154,
+    "projectName": "The Witcher: Legacy",
+    "projectCreator": "go-on-board",
+    "projectSlug": "the-witcher-legacy",
+    "title": "We Have Answers for You",
+    "excerpt": "Development Progress / Updated Timeline Explained / Shipping Timeline & Costs / Refunds / Q&A",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6154/96baa8b8-e9ba-4cb6-b269-77fcfd114d06.png",
+    "publishedAt": "2026-12-16T16:07:22.52Z",
+    "url": "https://gamefound.com/en/projects/go-on-board/the-witcher-legacy/updates/47",
+    "sequenceNumber": 47
+  },
+  {
+    "id": 52815,
+    "projectId": 13182,
+    "projectName": "Pirate Piggies",
+    "projectCreator": "pirate-piggies",
+    "projectSlug": "pirate_piggies",
+    "title": "Update #5  🏴‍☠️ Six Seas, Six Ways to Face Danger🌊",
+    "excerpt": "Six seas, each with its own dangers. Take a look at how the map shapes your adventure, plus a peek behind the scenes at our latest prototype work!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13182/e750b88a-81da-4f01-a8cf-10860a47d187.png",
+    "publishedAt": "2026-12-16T15:22:50.35Z",
+    "url": "https://gamefound.com/en/projects/pirate-piggies/pirate_piggies/updates/5",
+    "sequenceNumber": 5
+  },
+  {
+    "id": 52646,
+    "projectId": 13240,
+    "projectName": "Dark Blood: Anathema",
+    "projectCreator": "meeple-pug",
+    "projectSlug": "dark-blood-anathema",
+    "title": "The Doomsayers’ Prophecy – Ritual Voting, New Location Cards & Rulebook Translations!",
+    "excerpt": "Four Rituals, only two places in the Doomsayers’ forbidden scriptures. Cast your vote, explore eight new Location Cards, watch a full two-player duel, and help proofread the translated beta rulebooks!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/ea043ac0-39b2-41c5-bbd9-b41383c1bb39.png",
+    "publishedAt": "2026-12-16T14:13:07.77Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/7",
+    "sequenceNumber": 7
+  },
+  {
     "id": 52788,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -89,19 +128,6 @@
     "publishedAt": "2026-12-14T14:29:00Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/39",
     "sequenceNumber": 39
-  },
-  {
-    "id": 52539,
-    "projectId": 13240,
-    "projectName": "Dark Blood: Anathema",
-    "projectCreator": "meeple-pug",
-    "projectSlug": "dark-blood-anathema",
-    "title": "Third Reveal – The Sepulchral Rituals of the Necromancers",
-    "excerpt": "Four forbidden Rituals have been unearthed from the crypt! Discover the Necromancers’ new Spells and Incantations, explore their sinister strategies, and vote for which shall rise in Dark Blood: Anathema!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/ee4d8480-e2d5-4674-bf8c-2fb9365ceb80.png",
-    "publishedAt": "2026-12-14T13:25:24.157Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/6",
-    "sequenceNumber": 6
   },
   {
     "id": 52722,
@@ -206,19 +232,6 @@
     "publishedAt": "2026-12-09T19:14:40.807Z",
     "url": "https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/35",
     "sequenceNumber": 35
-  },
-  {
-    "id": 52500,
-    "projectId": 6154,
-    "projectName": "The Witcher: Legacy",
-    "projectCreator": "go-on-board",
-    "projectSlug": "the-witcher-legacy",
-    "title": "Revised Shipping Schedule",
-    "excerpt": "Shipping update / New equipment illustrations / Development and story progress / You Ask, We Answer",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6154/8f2d8d6c-ae84-4a35-a8b0-facf0562c436.png",
-    "publishedAt": "2026-12-08T15:37:53.683Z",
-    "url": "https://gamefound.com/en/projects/go-on-board/the-witcher-legacy/updates/46",
-    "sequenceNumber": 46
   },
   {
     "id": 52472,
@@ -674,19 +687,6 @@
     "publishedAt": "2026-11-16T11:12:40.943Z",
     "url": "https://gamefound.com/en/projects/greenstuffworld/infestia/updates/2",
     "sequenceNumber": 2
-  },
-  {
-    "id": 50464,
-    "projectId": 13182,
-    "projectName": "Pirate Piggies",
-    "projectCreator": "pirate-piggies",
-    "projectSlug": "pirate_piggies",
-    "title": "Update #4 Take the Helm 🧭",
-    "excerpt": "Climb aboard the 3D ship in Pirate Piggies. Your pirate has a place on deck, and every turn your crew makes carries you all a little closer to trouble.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13182/0870e0c7-52d9-4cd2-96a9-d172a84ff5dc.png",
-    "publishedAt": "2026-11-14T19:02:00Z",
-    "url": "https://gamefound.com/en/projects/pirate-piggies/pirate_piggies/updates/4",
-    "sequenceNumber": 4
   },
   {
     "id": 50479,
