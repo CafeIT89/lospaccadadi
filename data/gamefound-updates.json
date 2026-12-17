@@ -1,5 +1,83 @@
 [
   {
+    "id": 52893,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Day 17: Final chapter of the Beggar's Game - new Grand Heist! | Full experience SUMMARY | AMA event on Discord & MORE",
+    "excerpt": "Welcome, Scoundrels! We’re back with another packed update today, revealing the final chapter of Beggar’s Game, taking a closer look at the full Scoundrels experience, continuing the Endgame SG story, and kicking off a 24-hour AMA on our Discord!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/366e0a3c-0075-4c9d-ab2b-2db34bd47965.jpg",
+    "publishedAt": "2026-12-17T19:01:52.903Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/19",
+    "sequenceNumber": 19
+  },
+  {
+    "id": 52898,
+    "projectId": 11178,
+    "projectName": "The Bad Karmas and the Curse of Cthulhu: Volume 6 + The Curse of Competition DLC",
+    "projectCreator": "xplored",
+    "projectSlug": "the-bad-karmas-and-the-curse-of-cthulhu-volume-6--curse-of-competition-dlc",
+    "title": "PAX, Hong Kong, & Teburu Holiday Bundles!",
+    "excerpt": "With the late pledge ongoing and the year coming to an end, we have an update on our recent travels as well as new opportunities to get Teburu!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11178/80d06252-de36-4cd1-b8fd-1a269af5a3ab.jpg",
+    "publishedAt": "2026-12-17T18:45:00Z",
+    "url": "https://gamefound.com/en/projects/xplored/the-bad-karmas-and-the-curse-of-cthulhu-volume-6--curse-of-competition-dlc/updates/21",
+    "sequenceNumber": 21
+  },
+  {
+    "id": 52882,
+    "projectId": 4392,
+    "projectName": "Blasphemous: The Board Game",
+    "projectCreator": "lms",
+    "projectSlug": "blasphemous-the-boardgame",
+    "title": "PENITENTS, MARK YOUR CALENDARS!",
+    "excerpt": "Pledge Manager Closing: January 26th, 2027",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4392/aa0bac83-a778-4afb-8c42-53539760307f.png",
+    "publishedAt": "2026-12-17T15:47:02.1Z",
+    "url": "https://gamefound.com/en/projects/lms/blasphemous-the-boardgame/updates/56",
+    "sequenceNumber": 56
+  },
+  {
+    "id": 52877,
+    "projectId": 8492,
+    "projectName": "Heroes of Might and Magic III: Factory, Bulwark & Forge Expansions",
+    "projectCreator": "archon-studio",
+    "projectSlug": "heroes-of-might-and-magic-iii-the-board-game-factory-bulwark-forge-expansions",
+    "title": "Fond Goodbyes: Remembering Tomek Tworek",
+    "excerpt": "Thoughts and prayers to our late artist",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8492/5f7d5aed-78ba-4e43-bc11-3ec525f8ef65.png",
+    "publishedAt": "2026-12-17T15:00:00Z",
+    "url": "https://gamefound.com/en/projects/archon-studio/heroes-of-might-and-magic-iii-the-board-game-factory-bulwark-forge-expansions/updates/20",
+    "sequenceNumber": 20
+  },
+  {
+    "id": 52790,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "Preorders Extended",
+    "excerpt": "You've asked for a little more time, and we've heard you! We're extending preorders for The Witcher: No Man's Land.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/4c4150de-dbb8-4eb2-9066-4d8ce83162d4.png",
+    "publishedAt": "2026-12-17T14:57:11.37Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/28",
+    "sequenceNumber": 28
+  },
+  {
+    "id": 52863,
+    "projectId": 3848,
+    "projectName": "Grimcoven",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "grimcoven",
+    "title": "Merry Christmas, Hunters! | THANK YOU for joining the Coven",
+    "excerpt": "This is the end of our journey here, but the very beginning of your hunting future. Let's take this one last moment to praise the Coven, together.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3848/16f1e252-ffca-46ec-83ff-c778bf41a463.png",
+    "publishedAt": "2026-12-17T13:59:53.273Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/grimcoven/updates/55",
+    "sequenceNumber": 55
+  },
+  {
     "id": 52833,
     "projectId": 6398,
     "projectName": "Feed the Kraken: Sea of Shadows",
@@ -24,19 +102,6 @@
     "publishedAt": "2026-12-17T02:51:49.617Z",
     "url": "https://gamefound.com/en/projects/skykingdomgames/the-waste-of-parts-siren-signals/updates/9",
     "sequenceNumber": 9
-  },
-  {
-    "id": 52828,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Off-Day update: When the Dust Settles - Print-and-Play DEMO is available!",
-    "excerpt": "Today we're back with an extra update with a small yet exciting surprise! We're revealing the DEMO version of a standalone gamebook - When the Dust Settles! Read on to learn how to start.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/834c9689-381f-4aa0-94bf-500439017862.jpg",
-    "publishedAt": "2026-12-16T18:30:00Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/18",
-    "sequenceNumber": 18
   },
   {
     "id": 52830,
@@ -76,19 +141,6 @@
     "publishedAt": "2026-12-16T14:13:07.77Z",
     "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/7",
     "sequenceNumber": 7
-  },
-  {
-    "id": 52784,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Terrain",
-    "excerpt": "Discover how terrain, movement, positioning, and our [RE]action™ System shape encounters.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/c5a31f78-4448-4fd0-bd7a-86f2d3e8a1c9.png",
-    "publishedAt": "2026-12-15T16:55:57.52Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/27",
-    "sequenceNumber": 27
   },
   {
     "id": 50350,
@@ -442,19 +494,6 @@
     "sequenceNumber": 26
   },
   {
-    "id": 52208,
-    "projectId": 4392,
-    "projectName": "Blasphemous: The Board Game",
-    "projectCreator": "lms",
-    "projectSlug": "blasphemous-the-boardgame",
-    "title": "Beyond the Veil of Dreams",
-    "excerpt": "Wounds of Eventide spotlight and Pre-production Update",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4392/bc501fca-cfe6-4539-b6e1-b3f048539bfa.png",
-    "publishedAt": "2026-12-02T11:19:45.907Z",
-    "url": "https://gamefound.com/en/projects/lms/blasphemous-the-boardgame/updates/55",
-    "sequenceNumber": 55
-  },
-  {
     "id": 52194,
     "projectId": 1939,
     "projectName": "Hell Legends",
@@ -557,19 +596,6 @@
     "publishedAt": "2026-11-25T18:46:28.373Z",
     "url": "https://gamefound.com/en/projects/smart-flamingo/primal-hex/updates/26",
     "sequenceNumber": 26
-  },
-  {
-    "id": 50905,
-    "projectId": 11178,
-    "projectName": "The Bad Karmas and the Curse of Cthulhu: Volume 6 + The Curse of Competition DLC",
-    "projectCreator": "xplored",
-    "projectSlug": "the-bad-karmas-and-the-curse-of-cthulhu-volume-6--curse-of-competition-dlc",
-    "title": "Late Pledge Now Open!",
-    "excerpt": "A post-campaign update on the launch of the Late Pledge.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11178/34ddbbac-81f9-4afb-8eb6-eec44887807b.png",
-    "publishedAt": "2026-11-24T17:00:00Z",
-    "url": "https://gamefound.com/en/projects/xplored/the-bad-karmas-and-the-curse-of-cthulhu-volume-6--curse-of-competition-dlc/updates/20",
-    "sequenceNumber": 20
   },
   {
     "id": 50870,
@@ -728,19 +754,6 @@
     "sequenceNumber": 53
   },
   {
-    "id": 50105,
-    "projectId": 8492,
-    "projectName": "Heroes of Might and Magic III: Factory, Bulwark & Forge Expansions",
-    "projectCreator": "archon-studio",
-    "projectSlug": "heroes-of-might-and-magic-iii-the-board-game-factory-bulwark-forge-expansions",
-    "title": "Post-Campaign Survey",
-    "excerpt": "Leave your feedback to shape the future!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8492/3a9ecdc9-f5fd-487a-ba4b-13243a695556.png",
-    "publishedAt": "2026-11-06T15:00:00Z",
-    "url": "https://gamefound.com/en/projects/archon-studio/heroes-of-might-and-magic-iii-the-board-game-factory-bulwark-forge-expansions/updates/19",
-    "sequenceNumber": 19
-  },
-  {
     "id": 49991,
     "projectId": 8524,
     "projectName": "Nemesis Legacy",
@@ -804,19 +817,6 @@
     "publishedAt": "2026-10-30T20:40:34.97Z",
     "url": "https://gamefound.com/en/projects/chip-theory-games/wroth-reprint--wreck-expansion/updates/13",
     "sequenceNumber": 13
-  },
-  {
-    "id": 48169,
-    "projectId": 3848,
-    "projectName": "Grimcoven",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "grimcoven",
-    "title": "LANG (other than English) versions SHIPPING UPDATE #8 | New chapter for fulfillment and REPLACEMENT shipments",
-    "excerpt": "Check out the latest LANG edition's shipping news. Also, learn more about the Awaken Realms' warehouse and what this new chapter means for our future projects' deliveries and replacement shipments handling!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3848/251e8d5a-4ce6-4c74-a642-4a3020e6ea83.png",
-    "publishedAt": "2026-10-28T14:02:00Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/grimcoven/updates/54",
-    "sequenceNumber": 54
   },
   {
     "id": 48389,
