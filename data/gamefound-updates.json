@@ -1,5 +1,18 @@
 [
   {
+    "id": 52833,
+    "projectId": 6398,
+    "projectName": "Feed the Kraken: Sea of Shadows",
+    "projectCreator": "funtails-gmbh",
+    "projectSlug": "feed-the-kraken-sea-of-shadows",
+    "title": "THANK YOU!",
+    "excerpt": "What lies ahead on our journey?",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6398/e1d0d93c-a30e-4d44-a0ac-74d76272ae36.png",
+    "publishedAt": "2026-12-17T12:04:56.153Z",
+    "url": "https://gamefound.com/en/projects/funtails-gmbh/feed-the-kraken-sea-of-shadows/updates/12",
+    "sequenceNumber": 12
+  },
+  {
     "id": 52848,
     "projectId": 13247,
     "projectName": "The Waste of Parts: Siren Signals",
@@ -453,19 +466,6 @@
     "publishedAt": "2026-12-01T14:49:29.187Z",
     "url": "https://gamefound.com/en/projects/hodarispiele/hell-legends/updates/36",
     "sequenceNumber": 36
-  },
-  {
-    "id": 52141,
-    "projectId": 6398,
-    "projectName": "Feed the Kraken: Sea of Shadows",
-    "projectCreator": "funtails-gmbh",
-    "projectSlug": "feed-the-kraken-sea-of-shadows",
-    "title": "Less than 24 hours to go!",
-    "excerpt": "The Sea of Shadows awaits. Don't miss the boat!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6398/c5fa7473-e675-4bab-809e-5ccd1037441f.png",
-    "publishedAt": "2026-11-30T17:20:42.57Z",
-    "url": "https://gamefound.com/en/projects/funtails-gmbh/feed-the-kraken-sea-of-shadows/updates/11",
-    "sequenceNumber": 11
   },
   {
     "id": 52143,
