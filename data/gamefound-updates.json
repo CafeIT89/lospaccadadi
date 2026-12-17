@@ -1,5 +1,18 @@
 [
   {
+    "id": 52828,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Off-Day update: When the Dust Settles - Print-and-Play DEMO is available!",
+    "excerpt": "Today we're back with an extra update with a small yet exciting surprise! We're revealing the DEMO version of a standalone gamebook - When the Dust Settles! Read on to learn how to start.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/834c9689-381f-4aa0-94bf-500439017862.jpg",
+    "publishedAt": "2026-12-16T18:30:00Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/18",
+    "sequenceNumber": 18
+  },
+  {
     "id": 52830,
     "projectId": 6154,
     "projectName": "The Witcher: Legacy",
@@ -37,19 +50,6 @@
     "publishedAt": "2026-12-16T14:13:07.77Z",
     "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/7",
     "sequenceNumber": 7
-  },
-  {
-    "id": 52788,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Day 15: Salvatore wins the latest VOTE! | Stretch Goal: Enemy Variety pack | New Add-ons and Pledge Levels AVAILABLE!",
-    "excerpt": "Welcome, Scoundrels! We're back with a huge update today, sharing voting results, a Day 15 Stretch Goal, expanding the Enemy pool, new pledging options, and more!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/2aab36de-ac69-496a-be37-ce360fd4a850.jpg",
-    "publishedAt": "2026-12-15T20:00:02.353Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/17",
-    "sequenceNumber": 17
   },
   {
     "id": 52784,
