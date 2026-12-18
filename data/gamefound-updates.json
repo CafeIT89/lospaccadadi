@@ -1,5 +1,18 @@
 [
   {
+    "id": 52651,
+    "projectId": 13240,
+    "projectName": "Dark Blood: Anathema",
+    "projectCreator": "meeple-pug",
+    "projectSlug": "dark-blood-anathema",
+    "title": "The Pagan Rituals of Sororitas Lunaris & The New Objective Cards",
+    "excerpt": "The moon shall rise and the Mater demands a sacrifice! Vote for the new Rituals of the Sororitas Lunaris and explore how scoring the new Objective cards can change your strategy.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/0ff6aef8-88f0-4786-bd84-74d458c93e35.png",
+    "publishedAt": "2026-12-18T11:37:36.583Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/8",
+    "sequenceNumber": 8
+  },
+  {
     "id": 52893,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -128,19 +141,6 @@
     "publishedAt": "2026-12-16T15:22:50.35Z",
     "url": "https://gamefound.com/en/projects/pirate-piggies/pirate_piggies/updates/5",
     "sequenceNumber": 5
-  },
-  {
-    "id": 52646,
-    "projectId": 13240,
-    "projectName": "Dark Blood: Anathema",
-    "projectCreator": "meeple-pug",
-    "projectSlug": "dark-blood-anathema",
-    "title": "The Doomsayers’ Prophecy – Ritual Voting, New Location Cards & Rulebook Translations!",
-    "excerpt": "Four Rituals, only two places in the Doomsayers’ forbidden scriptures. Cast your vote, explore eight new Location Cards, watch a full two-player duel, and help proofread the translated beta rulebooks!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/ea043ac0-39b2-41c5-bbd9-b41383c1bb39.png",
-    "publishedAt": "2026-12-16T14:13:07.77Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/7",
-    "sequenceNumber": 7
   },
   {
     "id": 50350,
