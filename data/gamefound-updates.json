@@ -1,5 +1,57 @@
 [
   {
+    "id": 52915,
+    "projectId": 10031,
+    "projectName": "The Thing: The Boardgame & The Cardgame",
+    "projectCreator": "pendragon-game-studio-srl",
+    "projectSlug": "the-thing-the-boardgame--the-cardgame",
+    "title": "Pledge Manager Opening",
+    "excerpt": "Pledge Manager Launch Announcement",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/10031/ddcae1f7-ff16-412e-a873-4d541f2dd6bd.png",
+    "publishedAt": "2026-12-18T17:00:00Z",
+    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/27",
+    "sequenceNumber": 27
+  },
+  {
+    "id": 52914,
+    "projectId": 3917,
+    "projectName": "Blood",
+    "projectCreator": "lms",
+    "projectSlug": "blood_lms",
+    "title": "ALL WE WANT FOR CHRISTMAS IS... BLOOD!",
+    "excerpt": "Christmas Production Update",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3917/35f4c49c-5d6b-42c5-b396-f7d35a7bb4f6.jpg",
+    "publishedAt": "2026-12-18T15:18:00.593Z",
+    "url": "https://gamefound.com/en/projects/lms/blood_lms/updates/59",
+    "sequenceNumber": 59
+  },
+  {
+    "id": 52899,
+    "projectId": 6571,
+    "projectName": "Claustrophobia 1692",
+    "projectCreator": "devir",
+    "projectSlug": "claustrophobia-1692",
+    "title": "Fulfillment Update: Final Production Samples Received!",
+    "excerpt": "Hello Claustrophobes! The fulfillment of orders is chugging along, and we’re excited to announce that the final production samples have arrived at the Devir Office!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6571/3954e23a-40fa-4907-bd8f-e73c5b482ace.jpeg",
+    "publishedAt": "2026-12-18T14:31:24.9Z",
+    "url": "https://gamefound.com/en/projects/devir/claustrophobia-1692/updates/25",
+    "sequenceNumber": 25
+  },
+  {
+    "id": 52800,
+    "projectId": 4792,
+    "projectName": "DMD: Forbidden Reaches",
+    "projectCreator": "asmodee",
+    "projectSlug": "dmd-forbidden-reaches",
+    "title": "Production Update",
+    "excerpt": "Bigzilla and Bigthulhu in their plastic colors. Coordination between factories as plastic production moves forward.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4792/c5b6b6da-5614-4289-bd58-9173f6ecf6fe.png",
+    "publishedAt": "2026-12-18T13:01:00Z",
+    "url": "https://gamefound.com/en/projects/asmodee/dmd-forbidden-reaches/updates/103",
+    "sequenceNumber": 103
+  },
+  {
     "id": 52651,
     "projectId": 13240,
     "projectName": "Dark Blood: Anathema",
@@ -403,19 +455,6 @@
     "sequenceNumber": 40
   },
   {
-    "id": 52257,
-    "projectId": 4792,
-    "projectName": "DMD: Forbidden Reaches",
-    "projectCreator": "asmodee",
-    "projectSlug": "dmd-forbidden-reaches",
-    "title": "Production Update",
-    "excerpt": "Bigzilla Plastic Previews and Bigthulhu's Packing Progress.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4792/339d23ec-69b9-454d-8af0-52696a80f46d.png",
-    "publishedAt": "2026-12-04T12:03:00Z",
-    "url": "https://gamefound.com/en/projects/asmodee/dmd-forbidden-reaches/updates/102",
-    "sequenceNumber": 102
-  },
-  {
     "id": 52319,
     "projectId": 11418,
     "projectName": "Aberration: Oblivion's Embrace",
@@ -479,19 +518,6 @@
     "publishedAt": "2026-12-02T17:11:46.75Z",
     "url": "https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/48",
     "sequenceNumber": 48
-  },
-  {
-    "id": 52286,
-    "projectId": 10031,
-    "projectName": "The Thing: The Boardgame & The Cardgame",
-    "projectCreator": "pendragon-game-studio-srl",
-    "projectSlug": "the-thing-the-boardgame--the-cardgame",
-    "title": "Thank you for this incredible campaign!",
-    "excerpt": "Thank You to the Community and Crowdfunding Campaign recap",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/10031/456eca57-9e4d-45b6-bfd3-6bd621347d4c.png",
-    "publishedAt": "2026-12-02T16:00:00Z",
-    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/26",
-    "sequenceNumber": 26
   },
   {
     "id": 52194,
@@ -778,32 +804,6 @@
     "publishedAt": "2026-11-04T15:54:33.727Z",
     "url": "https://gamefound.com/en/projects/monolith-board-games-sarl/incarnation/updates/6",
     "sequenceNumber": 6
-  },
-  {
-    "id": 49859,
-    "projectId": 3917,
-    "projectName": "Blood",
-    "projectCreator": "lms",
-    "projectSlug": "blood_lms",
-    "title": "THE GATES ARE STILL OPEN!",
-    "excerpt": "Production Galore!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3917/564eb0ce-9cfe-4208-80b5-7f61ed77359e.png",
-    "publishedAt": "2026-11-03T14:24:15.07Z",
-    "url": "https://gamefound.com/en/projects/lms/blood_lms/updates/58",
-    "sequenceNumber": 58
-  },
-  {
-    "id": 49837,
-    "projectId": 6571,
-    "projectName": "Claustrophobia 1692",
-    "projectCreator": "devir",
-    "projectSlug": "claustrophobia-1692",
-    "title": "Last Week for Pledge Management!",
-    "excerpt": "Pledge management closes Sunday! There are still 197 outstanding forms, so make sure to fill yours out soon!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6571/597410ef-3c1b-4725-b3f4-7027f94fc124.jpg",
-    "publishedAt": "2026-11-02T21:22:45.367Z",
-    "url": "https://gamefound.com/en/projects/devir/claustrophobia-1692/updates/24",
-    "sequenceNumber": 24
   },
   {
     "id": 49717,
