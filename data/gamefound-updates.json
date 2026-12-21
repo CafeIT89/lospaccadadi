@@ -1,5 +1,31 @@
 [
   {
+    "id": 53960,
+    "projectId": 13462,
+    "projectName": "Quests of Drakana",
+    "projectCreator": "boardvideogames",
+    "projectSlug": "quests-of-drakana",
+    "title": "Welcome to the Adventure!",
+    "excerpt": "Over 800 adventurers have already joined us! In this first update, discover the story behind the project, check out our new video and have your say in our first poll.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13462/16231061-255d-4c7e-8834-149ec8447b25.png",
+    "publishedAt": "2026-12-21T14:30:01.507Z",
+    "url": "https://gamefound.com/en/projects/boardvideogames/quests-of-drakana/updates/1",
+    "sequenceNumber": 1
+  },
+  {
+    "id": 53964,
+    "projectId": 13309,
+    "projectName": "Biozero: Tokyo",
+    "projectCreator": "giza-games",
+    "projectSlug": "biozero-tokyo",
+    "title": "File Delivery Begins",
+    "excerpt": "We have some exciting news about the game files!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/2223c2d8-2e1b-475d-b2aa-135441643456.jpg",
+    "publishedAt": "2026-12-21T12:06:02.12Z",
+    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/11",
+    "sequenceNumber": 11
+  },
+  {
     "id": 52927,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -297,19 +323,6 @@
     "publishedAt": "2026-12-14T14:29:00Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/39",
     "sequenceNumber": 39
-  },
-  {
-    "id": 52722,
-    "projectId": 13309,
-    "projectName": "Biozero: Tokyo",
-    "projectCreator": "giza-games",
-    "projectSlug": "biozero-tokyo",
-    "title": "Late Pledge is open!",
-    "excerpt": "Missed the BioZero: Tokyo campaign?",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/ac546a30-0c1c-446c-90c8-24f2cbce5be7.jpg",
-    "publishedAt": "2026-12-14T11:57:28Z",
-    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/10",
-    "sequenceNumber": 10
   },
   {
     "id": 52667,
