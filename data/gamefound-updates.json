@@ -1,5 +1,83 @@
 [
   {
+    "id": 53975,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Day 21: FINAL 24 HOURS to back! | Variety Pack III UNLOCKED - Unique Oddities | ENDGAME Stretch Goal NEWS & MORE",
+    "excerpt": "We're almost at the finish line, Scoundrels! Learn more about what awaits you when the Endgame begins. Also, check out today's Stretch Goal reveal, which will make your crew even more interested in searching for some Oddities...",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/d46f0495-03a7-4dd2-8ede-c32374085232.jpg",
+    "publishedAt": "2026-12-21T18:29:36.757Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/21",
+    "sequenceNumber": 21
+  },
+  {
+    "id": 52618,
+    "projectId": 6025,
+    "projectName": "Here to Slay DUNGEONS",
+    "projectCreator": "unstable-games",
+    "projectSlug": "here-to-slay-dungeons",
+    "title": "A gift (or 26) from us to you 🎁",
+    "excerpt": "Your reward for extending the Endgame clock has finally arrived in PDF form!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6025/61170f72-9099-4416-81ab-ee5280d5194a.jpg",
+    "publishedAt": "2026-12-21T18:00:17.77Z",
+    "url": "https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/49",
+    "sequenceNumber": 49
+  },
+  {
+    "id": 53985,
+    "projectId": 6846,
+    "projectName": "Chronicles of Drunagor: Aftermath",
+    "projectCreator": "wearecgs",
+    "projectSlug": "chronicles-of-drunagor-aftermath",
+    "title": "Game Development Reaches 80% Completion",
+    "excerpt": "Development is 80% complete! We're moving forward with revisions and layout, with the Pledge Manager scheduled to open in February 2027.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6846/439b76ea-82ad-45ba-b867-eed4d32d80ab.png",
+    "publishedAt": "2026-12-21T17:49:43.847Z",
+    "url": "https://gamefound.com/en/projects/wearecgs/chronicles-of-drunagor-aftermath/updates/31",
+    "sequenceNumber": 31
+  },
+  {
+    "id": 53979,
+    "projectId": 6571,
+    "projectName": "Claustrophobia 1692",
+    "projectCreator": "devir",
+    "projectSlug": "claustrophobia-1692",
+    "title": "Fulfillment Update: Final Production Samples for De Profundis!",
+    "excerpt": "Hello Claustrophobes! Following up from last Friday's update, we're happy to announce the production samples for the De Profundis expansion!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6571/63c28444-0bb3-405c-a19b-3526c159e243.jpeg",
+    "publishedAt": "2026-12-21T16:18:29.1Z",
+    "url": "https://gamefound.com/en/projects/devir/claustrophobia-1692/updates/26",
+    "sequenceNumber": 26
+  },
+  {
+    "id": 53976,
+    "projectId": 10031,
+    "projectName": "The Thing: The Boardgame & The Cardgame",
+    "projectCreator": "pendragon-game-studio-srl",
+    "projectSlug": "the-thing-the-boardgame--the-cardgame",
+    "title": "The Pledge Manager is now open!",
+    "excerpt": "Pledge Manager Opening & Event Deck - Part 2",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/10031/e86be06a-49ae-4e08-9174-409ea50d5ec6.png",
+    "publishedAt": "2026-12-21T16:00:00Z",
+    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/28",
+    "sequenceNumber": 28
+  },
+  {
+    "id": 52653,
+    "projectId": 13240,
+    "projectName": "Dark Blood: Anathema",
+    "projectCreator": "meeple-pug",
+    "projectSlug": "dark-blood-anathema",
+    "title": "Gamefound Play, The Maddening Rituals of Cult of Awe & The New Events",
+    "excerpt": "Experience Dark Blood Anathema in your browser, discover how the 10 new Event Cards bring chaos to the table, and vote for the Spell and Incantation that will drive the Cult of Awe ever deeper into Madness!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/cb01481d-1df9-4420-8c86-0624c7fc9c9f.png",
+    "publishedAt": "2026-12-21T15:32:50.967Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/9",
+    "sequenceNumber": 9
+  },
+  {
     "id": 53960,
     "projectId": 13462,
     "projectName": "Quests of Drakana",
@@ -24,19 +102,6 @@
     "publishedAt": "2026-12-21T12:06:02.12Z",
     "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/11",
     "sequenceNumber": 11
-  },
-  {
-    "id": 52927,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Day 19: New Stretch Goal - Voiceover APP | Storage Solution concept | Answers to your questions & MORE!",
-    "excerpt": "We're coming back to the hideout with plenty of new, exciting things to share! Read on and learn more about today's Stretch Goal, the storage solution for the Core Box, the answers to your AMA questions, and much more.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/c440e4f4-9240-4a8f-b06c-487e2976225b.jpg",
-    "publishedAt": "2026-12-19T20:27:00.56Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/20",
-    "sequenceNumber": 20
   },
   {
     "id": 52936,
@@ -78,19 +143,6 @@
     "sequenceNumber": 100
   },
   {
-    "id": 52915,
-    "projectId": 10031,
-    "projectName": "The Thing: The Boardgame & The Cardgame",
-    "projectCreator": "pendragon-game-studio-srl",
-    "projectSlug": "the-thing-the-boardgame--the-cardgame",
-    "title": "Pledge Manager Opening",
-    "excerpt": "Pledge Manager Launch Announcement",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/10031/ddcae1f7-ff16-412e-a873-4d541f2dd6bd.png",
-    "publishedAt": "2026-12-18T17:00:00Z",
-    "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/27",
-    "sequenceNumber": 27
-  },
-  {
     "id": 52914,
     "projectId": 3917,
     "projectName": "Blood",
@@ -104,19 +156,6 @@
     "sequenceNumber": 59
   },
   {
-    "id": 52899,
-    "projectId": 6571,
-    "projectName": "Claustrophobia 1692",
-    "projectCreator": "devir",
-    "projectSlug": "claustrophobia-1692",
-    "title": "Fulfillment Update: Final Production Samples Received!",
-    "excerpt": "Hello Claustrophobes! The fulfillment of orders is chugging along, and we’re excited to announce that the final production samples have arrived at the Devir Office!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6571/3954e23a-40fa-4907-bd8f-e73c5b482ace.jpeg",
-    "publishedAt": "2026-12-18T14:31:24.9Z",
-    "url": "https://gamefound.com/en/projects/devir/claustrophobia-1692/updates/25",
-    "sequenceNumber": 25
-  },
-  {
     "id": 52800,
     "projectId": 4792,
     "projectName": "DMD: Forbidden Reaches",
@@ -128,19 +167,6 @@
     "publishedAt": "2026-12-18T13:01:00Z",
     "url": "https://gamefound.com/en/projects/asmodee/dmd-forbidden-reaches/updates/103",
     "sequenceNumber": 103
-  },
-  {
-    "id": 52651,
-    "projectId": 13240,
-    "projectName": "Dark Blood: Anathema",
-    "projectCreator": "meeple-pug",
-    "projectSlug": "dark-blood-anathema",
-    "title": "The Pagan Rituals of Sororitas Lunaris & The New Objective Cards",
-    "excerpt": "The moon shall rise and the Mater demands a sacrifice! Vote for the new Rituals of the Sororitas Lunaris and explore how scoring the new Objective cards can change your strategy.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/0ff6aef8-88f0-4786-bd84-74d458c93e35.png",
-    "publishedAt": "2026-12-18T11:37:36.583Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/8",
-    "sequenceNumber": 8
   },
   {
     "id": 52864,
@@ -351,19 +377,6 @@
     "sequenceNumber": 30
   },
   {
-    "id": 52626,
-    "projectId": 6846,
-    "projectName": "Chronicles of Drunagor: Aftermath",
-    "projectCreator": "wearecgs",
-    "projectSlug": "chronicles-of-drunagor-aftermath",
-    "title": "Development Progress and Errata Pack Preview",
-    "excerpt": "Development progress on Frostfall and Aftermath, an Age of Darkness Errata Pack preview, and our planned Pledge Manager opening in February 2027.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6846/3f11fcc6-f9fb-4aa6-ae3c-89ad2e519fc2.png",
-    "publishedAt": "2026-12-10T19:36:33.187Z",
-    "url": "https://gamefound.com/en/projects/wearecgs/chronicles-of-drunagor-aftermath/updates/30",
-    "sequenceNumber": 30
-  },
-  {
     "id": 52603,
     "projectId": 4693,
     "projectName": "Black Rose Wars: Rebirth",
@@ -544,19 +557,6 @@
     "publishedAt": "2026-12-03T16:04:27.73Z",
     "url": "https://gamefound.com/en/projects/papertigers/miskatonic-expeditions/updates/28",
     "sequenceNumber": 28
-  },
-  {
-    "id": 50780,
-    "projectId": 6025,
-    "projectName": "Here to Slay DUNGEONS",
-    "projectCreator": "unstable-games",
-    "projectSlug": "here-to-slay-dungeons",
-    "title": "Play Here to Slay DUNGEONS Online Now! 🤯🔥",
-    "excerpt": "You can now play Here to Slay DUNGEONS online through Gamefound Play + we’re reopening Pledge Manager!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6025/2cae778a-4c72-4f95-9626-80d7e98dce20.jpg",
-    "publishedAt": "2026-12-02T17:11:46.75Z",
-    "url": "https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/48",
-    "sequenceNumber": 48
   },
   {
     "id": 52194,

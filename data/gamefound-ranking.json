@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T15:00:31.776Z",
+  "updatedAt": "2026-12-22T00:28:08.908Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 2108825.72,
+      "fundsGathered": 2233151.65,
       "currency": "EUR",
-      "backerCount": 7361,
+      "backerCount": 7787,
       "campaignEndDate": "2026-12-22T19:00:00Z"
     },
     {
@@ -16,9 +16,9 @@
       "creator": "Meeple Pug",
       "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
-      "fundsGathered": 246960.7,
+      "fundsGathered": 258186.1,
       "currency": "EUR",
-      "backerCount": 1410,
+      "backerCount": 1472,
       "campaignEndDate": "2026-12-23T20:00:00Z"
     },
     {
@@ -26,9 +26,9 @@
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 129306.61,
+      "fundsGathered": 130699.73,
       "currency": "EUR",
-      "backerCount": 1857,
+      "backerCount": 1877,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -36,9 +36,9 @@
       "creator": "Masqueoca",
       "url": "https://gamefound.com/projects/masqueoca/crusade-and-revolution-definitive-edition",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11733/fb7e3736-87d1-4a0d-8fb0-8c15dc682fa7.png",
-      "fundsGathered": 72134.34,
+      "fundsGathered": 75111.99,
       "currency": "EUR",
-      "backerCount": 746,
+      "backerCount": 776,
       "campaignEndDate": "2026-12-22T18:00:00Z"
     },
     {
@@ -46,9 +46,9 @@
       "creator": "Queti Tectonics",
       "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
-      "fundsGathered": 57177.3,
+      "fundsGathered": 58435.3,
       "currency": "USD",
-      "backerCount": 236,
+      "backerCount": 241,
       "campaignEndDate": "2027-01-15T12:00:00Z"
     }
   ]
