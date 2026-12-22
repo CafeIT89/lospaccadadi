@@ -1,5 +1,83 @@
 [
   {
+    "id": 54045,
+    "projectId": 6096,
+    "projectName": "The Elder Scrolls: Heroes of Tamriel",
+    "projectCreator": "chip-theory-games",
+    "projectSlug": "the-elder-scrolls-heroes-of-tamriel",
+    "title": "December Update: Fulfillment, containers, fulfillment, and containers!",
+    "excerpt": "Fulfillment continues through the holidays!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6096/766e0ace-e80f-44a6-89aa-1ce22f80ee56.png",
+    "publishedAt": "2026-12-22T21:25:43.08Z",
+    "url": "https://gamefound.com/en/projects/chip-theory-games/the-elder-scrolls-heroes-of-tamriel/updates/28",
+    "sequenceNumber": 28
+  },
+  {
+    "id": 53949,
+    "projectId": 13513,
+    "projectName": "T-T-K",
+    "projectCreator": "tinek",
+    "projectSlug": "t-t-k",
+    "title": "How To Play",
+    "excerpt": "Beauty lies in simplicity, but devil is in the details. In this update we dive into core rules of the game - why do you always die and others don't.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13513/a2a91694-47ae-4f65-a18a-d20a504faf4c.png",
+    "publishedAt": "2026-12-22T20:34:13.323Z",
+    "url": "https://gamefound.com/en/projects/tinek/t-t-k/updates/2",
+    "sequenceNumber": 2
+  },
+  {
+    "id": 54017,
+    "projectId": 6883,
+    "projectName": "The Witcher: No Man's Land",
+    "projectCreator": "monster-fight-club",
+    "projectSlug": "the-witcher-no-mans-land",
+    "title": "From the Designer's Desk: Building a Tournament Team",
+    "excerpt": "Join lead game designer Mack Martin as he assembles a 150-point Blue Stripes tournament team, explaining his choice of Characters, Pawns, Tactics, Spells, and even his Monster. Discover the tactical considerations behind building a Competitive team.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/5437b413-e354-4e48-8f49-968942d46c94.png",
+    "publishedAt": "2026-12-22T19:18:07.703Z",
+    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/29",
+    "sequenceNumber": 29
+  },
+  {
+    "id": 54014,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Endgame #1: It's the Final Countdown! | New Stretch Goal - Commission mode cards | The 13th Scoundrel AVAILABLE!",
+    "excerpt": "It has begun. Welcome to the Endgame, Scoundrels! Check out the Endgame Stretch Goal and learn more about how your choices shaped it. Also, the 13th Scoundrel is now available for purchase.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/821a390b-ed33-4186-9cb8-8f6649ea3c8e.jpg",
+    "publishedAt": "2026-12-22T18:59:00.603Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/23",
+    "sequenceNumber": 23
+  },
+  {
+    "id": 54033,
+    "projectId": 12995,
+    "projectName": "Too Little Time",
+    "projectCreator": "chip-theory-games",
+    "projectSlug": "too-little-time",
+    "title": "Pledge Manager is LIVE!",
+    "excerpt": "Time to close out your pledge!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/12995/d377f68f-6fa9-46c1-b2f6-a6405e2206b4.webp",
+    "publishedAt": "2026-12-22T18:42:07.367Z",
+    "url": "https://gamefound.com/en/projects/chip-theory-games/too-little-time/updates/15",
+    "sequenceNumber": 15
+  },
+  {
+    "id": 48616,
+    "projectId": 9719,
+    "projectName": "The Lord of the Rings: Ascension",
+    "projectCreator": "stoneblade",
+    "projectSlug": "the-lord-of-the-rings-ascension",
+    "title": "New Art: Merry & Pippin",
+    "excerpt": "We’re back with another look at two new pieces of art from The Lord of the Rings™: Ascension™",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/9719/e8ec37aa-6b25-43c6-a582-52b5d2baaec7.png",
+    "publishedAt": "2026-12-22T17:00:00Z",
+    "url": "https://gamefound.com/en/projects/stoneblade/the-lord-of-the-rings-ascension/updates/53",
+    "sequenceNumber": 53
+  },
+  {
     "id": 53971,
     "projectId": 5386,
     "projectName": "This War of Mine: Second Edition",
@@ -11,19 +89,6 @@
     "publishedAt": "2026-12-22T13:28:53.213Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/40",
     "sequenceNumber": 40
-  },
-  {
-    "id": 53975,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Day 21: FINAL 24 HOURS to back! | Variety Pack III UNLOCKED - Unique Oddities | ENDGAME Stretch Goal NEWS & MORE",
-    "excerpt": "We're almost at the finish line, Scoundrels! Learn more about what awaits you when the Endgame begins. Also, check out today's Stretch Goal reveal, which will make your crew even more interested in searching for some Oddities...",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/d46f0495-03a7-4dd2-8ede-c32374085232.jpg",
-    "publishedAt": "2026-12-21T18:29:36.757Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/21",
-    "sequenceNumber": 21
   },
   {
     "id": 52618,
@@ -232,19 +297,6 @@
     "publishedAt": "2026-12-17T15:00:00Z",
     "url": "https://gamefound.com/en/projects/archon-studio/heroes-of-might-and-magic-iii-the-board-game-factory-bulwark-forge-expansions/updates/20",
     "sequenceNumber": 20
-  },
-  {
-    "id": 52790,
-    "projectId": 6883,
-    "projectName": "The Witcher: No Man's Land",
-    "projectCreator": "monster-fight-club",
-    "projectSlug": "the-witcher-no-mans-land",
-    "title": "Preorders Extended",
-    "excerpt": "You've asked for a little more time, and we've heard you! We're extending preorders for The Witcher: No Man's Land.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6883/4c4150de-dbb8-4eb2-9066-4d8ce83162d4.png",
-    "publishedAt": "2026-12-17T14:57:11.37Z",
-    "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/28",
-    "sequenceNumber": 28
   },
   {
     "id": 52863,
@@ -533,19 +585,6 @@
     "sequenceNumber": 26
   },
   {
-    "id": 48121,
-    "projectId": 9719,
-    "projectName": "The Lord of the Rings: Ascension",
-    "projectCreator": "stoneblade",
-    "projectSlug": "the-lord-of-the-rings-ascension",
-    "title": "New Art: Cave Troll & Hammerhand's Horn",
-    "excerpt": "We’re back with another look at two new pieces of art from The Lord of the Rings™: Ascension™",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/9719/1ebd5a89-e610-470d-b953-a34034fa484e.png",
-    "publishedAt": "2026-12-03T17:00:00Z",
-    "url": "https://gamefound.com/en/projects/stoneblade/the-lord-of-the-rings-ascension/updates/52",
-    "sequenceNumber": 52
-  },
-  {
     "id": 52324,
     "projectId": 11313,
     "projectName": "Miskatonic Expeditions",
@@ -663,19 +702,6 @@
     "sequenceNumber": 18
   },
   {
-    "id": 50868,
-    "projectId": 6096,
-    "projectName": "The Elder Scrolls: Heroes of Tamriel",
-    "projectCreator": "chip-theory-games",
-    "projectSlug": "the-elder-scrolls-heroes-of-tamriel",
-    "title": "The Guild Vault Is Back...",
-    "excerpt": "*Cue \"O Fortuna\" from Carmina Burana*",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/6096/46100963-dc82-4827-b850-e51083e5ee78.png",
-    "publishedAt": "2026-11-24T02:01:37.663Z",
-    "url": "https://gamefound.com/en/projects/chip-theory-games/the-elder-scrolls-heroes-of-tamriel/updates/27",
-    "sequenceNumber": 27
-  },
-  {
     "id": 50785,
     "projectId": 5640,
     "projectName": "Ronin's Revenge",
@@ -700,19 +726,6 @@
     "publishedAt": "2026-11-20T17:47:30.16Z",
     "url": "https://gamefound.com/en/projects/chip-theory-games/20-strong-awaken-realms-nemesis/updates/18",
     "sequenceNumber": 18
-  },
-  {
-    "id": 50729,
-    "projectId": 13513,
-    "projectName": "T-T-K",
-    "projectCreator": "tinek",
-    "projectSlug": "t-t-k",
-    "title": "Polish Localisation of the Project Page",
-    "excerpt": "Just updated the page with full Polish localisation. Enjoy the gibberish ;)\nPL: Strona projektu właśnie dostała pełne polskie tłumaczenie.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13513/5f273789-0db4-453c-bcb4-c4ae9c764bef.png",
-    "publishedAt": "2026-11-20T02:14:44.593Z",
-    "url": "https://gamefound.com/en/projects/tinek/t-t-k/updates/1",
-    "sequenceNumber": 1
   },
   {
     "id": 50688,
@@ -765,19 +778,6 @@
     "publishedAt": "2026-11-16T11:12:40.943Z",
     "url": "https://gamefound.com/en/projects/greenstuffworld/infestia/updates/2",
     "sequenceNumber": 2
-  },
-  {
-    "id": 50479,
-    "projectId": 12995,
-    "projectName": "Too Little Time",
-    "projectCreator": "chip-theory-games",
-    "projectSlug": "too-little-time",
-    "title": "The Time Loop Continues - $25k Away from Fully Stretched!",
-    "excerpt": "This End Game time loop might have as much replayability as Too Little Time!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/12995/5907d9b1-07b9-4d52-b9b4-bed88879c390.webp",
-    "publishedAt": "2026-11-14T17:45:32.47Z",
-    "url": "https://gamefound.com/en/projects/chip-theory-games/too-little-time/updates/14",
-    "sequenceNumber": 14
   },
   {
     "id": 50370,

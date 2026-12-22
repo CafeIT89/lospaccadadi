@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-22T13:53:57.574Z",
+  "updatedAt": "2026-12-22T22:59:38.016Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 2362635.31,
+      "fundsGathered": 2682015.99,
       "currency": "EUR",
-      "backerCount": 8220,
-      "campaignEndDate": "2026-12-22T19:00:00Z"
+      "backerCount": 9272,
+      "campaignEndDate": "2026-12-22T23:04:54.14Z"
     },
     {
       "name": "Dark Blood: Anathema - Reprint and Expansion",
       "creator": "Meeple Pug",
       "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
-      "fundsGathered": 266564.48,
+      "fundsGathered": 276581.48,
       "currency": "EUR",
-      "backerCount": 1520,
+      "backerCount": 1581,
       "campaignEndDate": "2026-12-23T20:00:00Z"
     },
     {
@@ -26,30 +26,30 @@
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 131907.49,
+      "fundsGathered": 134371.33,
       "currency": "EUR",
-      "backerCount": 1891,
+      "backerCount": 1926,
       "campaignEndDate": "2027-01-07T15:00:00Z"
-    },
-    {
-      "name": "Crusade and Revolution Definitive Edition",
-      "creator": "Masqueoca",
-      "url": "https://gamefound.com/projects/masqueoca/crusade-and-revolution-definitive-edition",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/11733/fb7e3736-87d1-4a0d-8fb0-8c15dc682fa7.png",
-      "fundsGathered": 80454.79,
-      "currency": "EUR",
-      "backerCount": 831,
-      "campaignEndDate": "2026-12-22T18:00:00Z"
     },
     {
       "name": "Ember: Obsidian Protocol-The Third Faction: Guardians of Freedom!",
       "creator": "Queti Tectonics",
       "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
-      "fundsGathered": 59545.1,
+      "fundsGathered": 60345.1,
       "currency": "USD",
-      "backerCount": 246,
+      "backerCount": 249,
       "campaignEndDate": "2027-01-15T12:00:00Z"
+    },
+    {
+      "name": "Era of Pioneers",
+      "creator": "Steinbock-Brettspiele",
+      "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
+      "fundsGathered": 34060.1,
+      "currency": "EUR",
+      "backerCount": 381,
+      "campaignEndDate": "2027-01-20T19:00:00Z"
     }
   ]
 }
