@@ -1,5 +1,18 @@
 [
   {
+    "id": 53971,
+    "projectId": 5386,
+    "projectName": "This War of Mine: Second Edition",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "this-war-of-mine-second-edition",
+    "title": "English Edition Shipping Update #6, LANG Progress & Holiday Break",
+    "excerpt": "We're back with the last update in 2026, including the latest shipping progress report for the English version of This War of Mine Second Edition!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5386/29bdefe6-0152-4720-9578-99c102098691.png",
+    "publishedAt": "2026-12-22T13:28:53.213Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/40",
+    "sequenceNumber": 40
+  },
+  {
     "id": 53975,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -336,19 +349,6 @@
     "publishedAt": "2026-12-14T14:55:40.153Z",
     "url": "https://gamefound.com/en/projects/zainmemon/trialsofmaya/updates/28",
     "sequenceNumber": 28
-  },
-  {
-    "id": 52728,
-    "projectId": 5386,
-    "projectName": "This War of Mine: Second Edition",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "this-war-of-mine-second-edition",
-    "title": "English edition's SHIPPING UPDATE #6",
-    "excerpt": "We're back with the latest shipping progress report for the English version of This War of Mine Second Edition!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5386/ab1e2f9f-7b1c-4baf-a4d9-49bcc6393a1b.png",
-    "publishedAt": "2026-12-14T14:29:00Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/this-war-of-mine-second-edition/updates/39",
-    "sequenceNumber": 39
   },
   {
     "id": 52667,
