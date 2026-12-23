@@ -1,34 +1,24 @@
 {
-  "updatedAt": "2026-12-23T13:38:45.198Z",
+  "updatedAt": "2026-12-23T22:52:40.142Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 2778128.73,
+      "fundsGathered": 2839040.83,
       "currency": "EUR",
-      "backerCount": 9576,
-      "campaignEndDate": "2026-12-23T13:43:37.727Z"
-    },
-    {
-      "name": "Dark Blood: Anathema - Reprint and Expansion",
-      "creator": "Meeple Pug",
-      "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
-      "fundsGathered": 291748.6,
-      "currency": "EUR",
-      "backerCount": 1652,
-      "campaignEndDate": "2026-12-23T20:00:00Z"
+      "backerCount": 9774,
+      "campaignEndDate": "2026-12-23T22:59:58.753Z"
     },
     {
       "name": "The Book Women",
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 135623.17,
+      "fundsGathered": 137088.89,
       "currency": "EUR",
-      "backerCount": 1945,
+      "backerCount": 1967,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -36,9 +26,9 @@
       "creator": "Queti Tectonics",
       "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
-      "fundsGathered": 62667.4,
+      "fundsGathered": 64347.4,
       "currency": "USD",
-      "backerCount": 259,
+      "backerCount": 265,
       "campaignEndDate": "2027-01-15T12:00:00Z"
     },
     {
@@ -46,10 +36,20 @@
       "creator": "Steinbock-Brettspiele",
       "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
-      "fundsGathered": 34791.38,
+      "fundsGathered": 35521.49,
       "currency": "EUR",
-      "backerCount": 391,
+      "backerCount": 400,
       "campaignEndDate": "2027-01-20T19:00:00Z"
+    },
+    {
+      "name": "ORCHESTRA",
+      "creator": "Board Game Bureau",
+      "url": "https://gamefound.com/projects/bgbureau/orchestra",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/11770/f2092f8c-c75c-40f7-9c47-d4c4e961c3f3.png",
+      "fundsGathered": 10938.31,
+      "currency": "USD",
+      "backerCount": 107,
+      "campaignEndDate": "2026-12-31T02:59:00Z"
     }
   ]
 }
