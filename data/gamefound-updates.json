@@ -1,5 +1,44 @@
 [
   {
+    "id": 54025,
+    "projectId": 11313,
+    "projectName": "Miskatonic Expeditions",
+    "projectCreator": "papertigers",
+    "projectSlug": "miskatonic-expeditions",
+    "title": "The Doors of Miskatonic University Open: Print & Play Core Game Now Available",
+    "excerpt": "Plus a First Look at the Campaign Book",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11313/ca7f50da-9ada-4b08-9c31-12945a1df8fa.jpg",
+    "publishedAt": "2026-12-23T11:31:07.943Z",
+    "url": "https://gamefound.com/en/projects/papertigers/miskatonic-expeditions/updates/29",
+    "sequenceNumber": 29
+  },
+  {
+    "id": 52656,
+    "projectId": 13240,
+    "projectName": "Dark Blood: Anathema",
+    "projectCreator": "meeple-pug",
+    "projectSlug": "dark-blood-anathema",
+    "title": "Seventh Reveal - The Holy Rituals of Crux Populi",
+    "excerpt": "The bells of judgment toll! Discover four new holy Rituals for Crux Populi and vote for one Spell and one Incantation to join Dark Blood: Anathema. The Holy Crusade is here!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/17b681a1-b950-43c5-83fd-9b802b60ce30.png",
+    "publishedAt": "2026-12-23T11:17:47.067Z",
+    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/10",
+    "sequenceNumber": 10
+  },
+  {
+    "id": 54041,
+    "projectId": 8527,
+    "projectName": "Scoundrels",
+    "projectCreator": "awaken-realms",
+    "projectSlug": "scoundrels",
+    "title": "Endgame #2: 12 Hours in and still counting! | First 5 additional Commission mode cards UNLOCKED!",
+    "excerpt": "Scoundrels! The party goes on, and with 12 hours of Endgame completed, you unlocked 5 new cards that are now part of the Endgame Stretch Goal.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/26ebe641-8d00-455f-a0a6-d9b8369c5c27.jpg",
+    "publishedAt": "2026-12-23T09:14:28.307Z",
+    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/24",
+    "sequenceNumber": 24
+  },
+  {
     "id": 54045,
     "projectId": 6096,
     "projectName": "The Elder Scrolls: Heroes of Tamriel",
@@ -37,19 +76,6 @@
     "publishedAt": "2026-12-22T19:18:07.703Z",
     "url": "https://gamefound.com/en/projects/monster-fight-club/the-witcher-no-mans-land/updates/29",
     "sequenceNumber": 29
-  },
-  {
-    "id": 54014,
-    "projectId": 8527,
-    "projectName": "Scoundrels",
-    "projectCreator": "awaken-realms",
-    "projectSlug": "scoundrels",
-    "title": "Endgame #1: It's the Final Countdown! | New Stretch Goal - Commission mode cards | The 13th Scoundrel AVAILABLE!",
-    "excerpt": "It has begun. Welcome to the Endgame, Scoundrels! Check out the Endgame Stretch Goal and learn more about how your choices shaped it. Also, the 13th Scoundrel is now available for purchase.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8527/821a390b-ed33-4186-9cb8-8f6649ea3c8e.jpg",
-    "publishedAt": "2026-12-22T18:59:00.603Z",
-    "url": "https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/23",
-    "sequenceNumber": 23
   },
   {
     "id": 54033,
@@ -141,19 +167,6 @@
     "publishedAt": "2026-12-21T16:00:00Z",
     "url": "https://gamefound.com/en/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame/updates/28",
     "sequenceNumber": 28
-  },
-  {
-    "id": 52653,
-    "projectId": 13240,
-    "projectName": "Dark Blood: Anathema",
-    "projectCreator": "meeple-pug",
-    "projectSlug": "dark-blood-anathema",
-    "title": "Gamefound Play, The Maddening Rituals of Cult of Awe & The New Events",
-    "excerpt": "Experience Dark Blood Anathema in your browser, discover how the 10 new Event Cards bring chaos to the table, and vote for the Spell and Incantation that will drive the Cult of Awe ever deeper into Madness!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13240/cb01481d-1df9-4420-8c86-0624c7fc9c9f.png",
-    "publishedAt": "2026-12-21T15:32:50.967Z",
-    "url": "https://gamefound.com/en/projects/meeple-pug/dark-blood-anathema/updates/9",
-    "sequenceNumber": 9
   },
   {
     "id": 53960,
@@ -583,19 +596,6 @@
     "publishedAt": "2026-12-04T01:24:37.143Z",
     "url": "https://gamefound.com/en/projects/ghostfire-gaming/aberration-oblivions-embrace-expansion-and-reprint/updates/26",
     "sequenceNumber": 26
-  },
-  {
-    "id": 52324,
-    "projectId": 11313,
-    "projectName": "Miskatonic Expeditions",
-    "projectCreator": "papertigers",
-    "projectSlug": "miskatonic-expeditions",
-    "title": "From Lovecraftian Horrors to Furry Evolution",
-    "excerpt": "The monsters of Miskatonic Expeditions are finally all gathered! Take a look at some familiar Lovecraftian creatures and discover what we've been up to at Paper Tigers with our newly funded project, EWOLVE!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11313/eff046ee-5c46-4984-a1e9-acb44d93a750.png",
-    "publishedAt": "2026-12-03T16:04:27.73Z",
-    "url": "https://gamefound.com/en/projects/papertigers/miskatonic-expeditions/updates/28",
-    "sequenceNumber": 28
   },
   {
     "id": 52194,
