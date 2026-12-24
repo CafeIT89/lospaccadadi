@@ -78,6 +78,19 @@
     "sequenceNumber": 21
   },
   {
+    "id": 52798,
+    "projectId": 8094,
+    "projectName": "Bloodwork: The Reckoning",
+    "projectCreator": "i-demo-games",
+    "projectSlug": "bloodwork-the-reckoning",
+    "title": "Bloodwork Rising: The Complete Game Revealed",
+    "excerpt": "Behold, Bloodwork Rising! The complete IDG Bloodwork Proof is here, and our files are officially with Eastar! Discover 1,000+ cards, all 36 missions, major refinements, stunning new artwork, and our updated production timeline.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8094/0d47610e-a38e-4004-aac0-5e9f3f43b1d6.jpg",
+    "publishedAt": "2026-12-23T14:13:24.65Z",
+    "url": "https://gamefound.com/en/projects/i-demo-games/bloodwork-the-reckoning/updates/54",
+    "sequenceNumber": 54
+  },
+  {
     "id": 54025,
     "projectId": 11313,
     "projectName": "Miskatonic Expeditions",
@@ -791,19 +804,6 @@
     "publishedAt": "2026-11-12T12:35:07.643Z",
     "url": "https://gamefound.com/en/projects/ocgames/gi-joe-operation-cobra---first-chapter/updates/6",
     "sequenceNumber": 6
-  },
-  {
-    "id": 46607,
-    "projectId": 8094,
-    "projectName": "Bloodwork: The Reckoning",
-    "projectCreator": "i-demo-games",
-    "projectSlug": "bloodwork-the-reckoning",
-    "title": "Deep Dive #1 - Hallbjorn the Warrior",
-    "excerpt": "Hallbjorn begins with a hammer. Somehow he ends up wearing a wizard's hat and wielding a wand. Join us for our first Deep Dive as we explore his story, skills, subclasses, and outrageous build possibilities!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8094/677f25f6-f2fe-43c4-a22a-e7e409f521ce.jpg",
-    "publishedAt": "2026-11-10T14:46:06.8Z",
-    "url": "https://gamefound.com/en/projects/i-demo-games/bloodwork-the-reckoning/updates/53",
-    "sequenceNumber": 53
   },
   {
     "id": 49882,
