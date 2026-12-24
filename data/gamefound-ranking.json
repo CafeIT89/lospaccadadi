@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-24T05:57:54.453Z",
+  "updatedAt": "2026-12-24T13:44:17.528Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 2855351.99,
+      "fundsGathered": 2888004.69,
       "currency": "EUR",
-      "backerCount": 9835,
-      "campaignEndDate": "2026-12-24T05:59:37.703Z"
+      "backerCount": 9943,
+      "campaignEndDate": "2026-12-24T13:48:02.673Z"
     },
     {
       "name": "The Book Women",
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 137554.85,
+      "fundsGathered": 138254.81,
       "currency": "EUR",
-      "backerCount": 1971,
+      "backerCount": 1981,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -36,9 +36,9 @@
       "creator": "Steinbock-Brettspiele",
       "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
-      "fundsGathered": 35779.72,
+      "fundsGathered": 36264.94,
       "currency": "EUR",
-      "backerCount": 404,
+      "backerCount": 409,
       "campaignEndDate": "2027-01-20T19:00:00Z"
     },
     {
@@ -46,9 +46,9 @@
       "creator": "Board Game Bureau",
       "url": "https://gamefound.com/projects/bgbureau/orchestra",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11770/f2092f8c-c75c-40f7-9c47-d4c4e961c3f3.png",
-      "fundsGathered": 11178.31,
+      "fundsGathered": 11371.31,
       "currency": "USD",
-      "backerCount": 109,
+      "backerCount": 111,
       "campaignEndDate": "2026-12-31T02:59:00Z"
     }
   ]
