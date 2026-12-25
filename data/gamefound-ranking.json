@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-25T13:37:54.465Z",
+  "updatedAt": "2026-12-25T22:48:27.877Z",
   "projects": [
     {
       "name": "Scoundrels",
       "creator": "Awaken Realms",
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
-      "fundsGathered": 2947960.26,
+      "fundsGathered": 2971675.03,
       "currency": "EUR",
-      "backerCount": 10144,
-      "campaignEndDate": "2026-12-25T13:42:21.353Z"
+      "backerCount": 10229,
+      "campaignEndDate": "2026-12-25T22:47:23.85Z"
     },
     {
       "name": "The Book Women",
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 139771.37,
+      "fundsGathered": 140005.45,
       "currency": "EUR",
-      "backerCount": 2006,
+      "backerCount": 2010,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -26,9 +26,9 @@
       "creator": "Queti Tectonics",
       "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
-      "fundsGathered": 68055.7,
+      "fundsGathered": 68928.2,
       "currency": "USD",
-      "backerCount": 280,
+      "backerCount": 283,
       "campaignEndDate": "2027-01-15T12:00:00Z"
     },
     {
@@ -36,9 +36,9 @@
       "creator": "Steinbock-Brettspiele",
       "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
-      "fundsGathered": 37624.71,
+      "fundsGathered": 37945.59,
       "currency": "EUR",
-      "backerCount": 426,
+      "backerCount": 430,
       "campaignEndDate": "2027-01-20T19:00:00Z"
     },
     {
