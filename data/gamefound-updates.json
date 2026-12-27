@@ -1,5 +1,18 @@
 [
   {
+    "id": 54129,
+    "projectId": 11765,
+    "projectName": "Dungeon of Tanares",
+    "projectCreator": "dragori-games",
+    "projectSlug": "dungeon-of-tanares",
+    "title": "The Foundation: Gameplay and Narrative",
+    "excerpt": "Party builds, unexpected side quests, new Vampire and Dryad sculpts, and the winner of our Caravan vote.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11765/89e4430f-3403-4b5f-8881-8eea28b54414.jpeg",
+    "publishedAt": "2026-12-27T18:42:52.707Z",
+    "url": "https://gamefound.com/en/projects/dragori-games/dungeon-of-tanares/updates/23",
+    "sequenceNumber": 23
+  },
+  {
     "id": 54120,
     "projectId": 8527,
     "projectName": "Scoundrels",
@@ -687,19 +700,6 @@
     "publishedAt": "2026-11-26T13:46:49.37Z",
     "url": "https://gamefound.com/en/projects/go-on-board/cyberpunk-2077-the-board-game/updates/64",
     "sequenceNumber": 64
-  },
-  {
-    "id": 50982,
-    "projectId": 11765,
-    "projectName": "Dungeon of Tanares",
-    "projectCreator": "dragori-games",
-    "projectSlug": "dungeon-of-tanares",
-    "title": "Late Pledge Is Open, Plus the Complete Miniature Guide",
-    "excerpt": "Our first monthly update: how the open world is taking shape, all 400+ miniatures, and the first vote to design our Heroes’ Caravan miniature.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/11765/a1b4df73-e680-4fc7-a884-f2eafcede65b.jpeg",
-    "publishedAt": "2026-11-26T04:45:31.12Z",
-    "url": "https://gamefound.com/en/projects/dragori-games/dungeon-of-tanares/updates/22",
-    "sequenceNumber": 22
   },
   {
     "id": 50957,
