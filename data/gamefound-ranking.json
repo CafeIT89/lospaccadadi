@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27T22:10:41.863Z",
+  "updatedAt": "2026-12-28T06:12:30.129Z",
   "projects": [
     {
       "name": "The Book Women",
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 143409.41,
+      "fundsGathered": 143685.21,
       "currency": "EUR",
-      "backerCount": 2044,
+      "backerCount": 2046,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -16,7 +16,7 @@
       "creator": "Queti Tectonics",
       "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
-      "fundsGathered": 71934.6,
+      "fundsGathered": 71737.8,
       "currency": "USD",
       "backerCount": 295,
       "campaignEndDate": "2027-01-15T12:00:00Z"
@@ -26,9 +26,9 @@
       "creator": "Steinbock-Brettspiele",
       "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
-      "fundsGathered": 39745.92,
+      "fundsGathered": 39663.48,
       "currency": "EUR",
-      "backerCount": 456,
+      "backerCount": 458,
       "campaignEndDate": "2027-01-20T19:00:00Z"
     },
     {
@@ -36,9 +36,9 @@
       "creator": "Board Game Bureau",
       "url": "https://gamefound.com/projects/bgbureau/orchestra",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11770/f2092f8c-c75c-40f7-9c47-d4c4e961c3f3.png",
-      "fundsGathered": 11556.39,
+      "fundsGathered": 11758.39,
       "currency": "USD",
-      "backerCount": 113,
+      "backerCount": 115,
       "campaignEndDate": "2026-12-31T02:59:00Z"
     },
     {
