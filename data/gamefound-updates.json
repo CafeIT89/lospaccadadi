@@ -1,5 +1,31 @@
 [
   {
+    "id": 54151,
+    "projectId": 3809,
+    "projectName": "Cyberpunk 2077: The Board Game",
+    "projectCreator": "go-on-board",
+    "projectSlug": "cyberpunk-2077-the-board-game",
+    "title": "Night City Is Leaving the Factory!",
+    "excerpt": "First Container Leaves This Week / The Scale of Night City / Community Q&A",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3809/134112f2-4da0-463f-aaef-33d89f9e4bd2.png",
+    "publishedAt": "2026-12-29T13:30:57.793Z",
+    "url": "https://gamefound.com/en/projects/go-on-board/cyberpunk-2077-the-board-game/updates/65",
+    "sequenceNumber": 65
+  },
+  {
+    "id": 54149,
+    "projectId": 5586,
+    "projectName": "Terrorscape 2",
+    "projectCreator": "ice-makes",
+    "projectSlug": "terrorscape-2",
+    "title": "Happy Holidays & Cheers to 2027!",
+    "excerpt": "Wish you a Happy New Year!",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5586/e6f66679-a957-437c-aa44-14c8fd4135d5.png",
+    "publishedAt": "2026-12-29T11:02:59.367Z",
+    "url": "https://gamefound.com/en/projects/ice-makes/terrorscape-2/updates/63",
+    "sequenceNumber": 63
+  },
+  {
     "id": 54129,
     "projectId": 11765,
     "projectName": "Dungeon of Tanares",
@@ -663,19 +689,6 @@
     "sequenceNumber": 36
   },
   {
-    "id": 51028,
-    "projectId": 5586,
-    "projectName": "Terrorscape 2",
-    "projectCreator": "ice-makes",
-    "projectSlug": "terrorscape-2",
-    "title": "Season 2 Fulfillment is About to Begin!",
-    "excerpt": "In this update, we'll share the latest progress on the global fulfillment.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/5586/a67446c9-394f-44da-8354-5fd7b8a094ec.jpg",
-    "publishedAt": "2026-11-30T15:21:15.63Z",
-    "url": "https://gamefound.com/en/projects/ice-makes/terrorscape-2/updates/62",
-    "sequenceNumber": 62
-  },
-  {
     "id": 51002,
     "projectId": 11735,
     "projectName": "Heroes vs Hordes",
@@ -687,19 +700,6 @@
     "publishedAt": "2026-11-26T14:20:19.863Z",
     "url": "https://gamefound.com/en/projects/luteloot/heroesvshordes/updates/1",
     "sequenceNumber": 1
-  },
-  {
-    "id": 50993,
-    "projectId": 3809,
-    "projectName": "Cyberpunk 2077: The Board Game",
-    "projectCreator": "go-on-board",
-    "projectSlug": "cyberpunk-2077-the-board-game",
-    "title": "Wounds from the last game healed, progress uploaded.",
-    "excerpt": "Factory Update / Community Q&A /\nEDIT — [30.11.2026]",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/3809/f6e4249e-7b67-4378-b53a-b5b3975cc839.png",
-    "publishedAt": "2026-11-26T13:46:49.37Z",
-    "url": "https://gamefound.com/en/projects/go-on-board/cyberpunk-2077-the-board-game/updates/64",
-    "sequenceNumber": 64
   },
   {
     "id": 50957,
