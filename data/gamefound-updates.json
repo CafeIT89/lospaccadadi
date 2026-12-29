@@ -1,5 +1,18 @@
 [
   {
+    "id": 54015,
+    "projectId": 4948,
+    "projectName": "Tekken: The Board Game",
+    "projectCreator": "go-on-board",
+    "projectSlug": "tekken-the-board-game",
+    "title": "Updated Production Timeline & Next Steps",
+    "excerpt": "Updated Production Roadmap / Localization Complete / English Core Rulebook / Final Core Box Setup",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4948/8b8e4d8a-745b-423f-a0e6-0456006579c9.png",
+    "publishedAt": "2026-12-29T16:59:48.057Z",
+    "url": "https://gamefound.com/en/projects/go-on-board/tekken-the-board-game/updates/33",
+    "sequenceNumber": 33
+  },
+  {
     "id": 54151,
     "projectId": 3809,
     "projectName": "Cyberpunk 2077: The Board Game",
@@ -934,19 +947,6 @@
     "publishedAt": "2026-09-25T10:00:00Z",
     "url": "https://gamefound.com/en/projects/ramezware/boardquest-blight-of-the-undead/updates/12",
     "sequenceNumber": 12
-  },
-  {
-    "id": 42756,
-    "projectId": 4948,
-    "projectName": "Tekken: The Board Game",
-    "projectCreator": "go-on-board",
-    "projectSlug": "tekken-the-board-game",
-    "title": "To All 3,957 Challengers…",
-    "excerpt": "Thank You, Fighters / If This Campaign Was a Tournament… / TEKKEN at the Table / What’s Next",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/4948/96abca1b-1e6f-46d6-bff8-77a17b8e2878.png",
-    "publishedAt": "2026-09-09T12:00:34.93Z",
-    "url": "https://gamefound.com/en/projects/go-on-board/tekken-the-board-game/updates/32",
-    "sequenceNumber": 32
   },
   {
     "id": 40332,
