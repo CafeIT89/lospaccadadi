@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T14:11:21.520Z",
+  "updatedAt": "2026-12-30T23:49:57.408Z",
   "projects": [
     {
       "name": "The Book Women",
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 148145.19,
+      "fundsGathered": 149591.07,
       "currency": "EUR",
-      "backerCount": 2104,
+      "backerCount": 2118,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -16,9 +16,9 @@
       "creator": "Queti Tectonics",
       "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
-      "fundsGathered": 76469.8,
+      "fundsGathered": 76819.1,
       "currency": "USD",
-      "backerCount": 313,
+      "backerCount": 314,
       "campaignEndDate": "2027-01-15T12:00:00Z"
     },
     {
@@ -26,9 +26,9 @@
       "creator": "Steinbock-Brettspiele",
       "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
-      "fundsGathered": 42798.12,
+      "fundsGathered": 43498.81,
       "currency": "EUR",
-      "backerCount": 495,
+      "backerCount": 505,
       "campaignEndDate": "2027-01-20T19:00:00Z"
     },
     {
@@ -36,9 +36,9 @@
       "creator": "Board Game Bureau",
       "url": "https://gamefound.com/projects/bgbureau/orchestra",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11770/f2092f8c-c75c-40f7-9c47-d4c4e961c3f3.png",
-      "fundsGathered": 13945.05,
+      "fundsGathered": 14143.51,
       "currency": "USD",
-      "backerCount": 134,
+      "backerCount": 137,
       "campaignEndDate": "2026-12-31T02:59:00Z"
     },
     {
@@ -46,9 +46,9 @@
       "creator": "giochix",
       "url": "https://gamefound.com/projects/giochix/today-ji",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8568/26e33007-d003-4155-b0d2-8c577f2c6e46.jpg",
-      "fundsGathered": 11894.56,
+      "fundsGathered": 12893.79,
       "currency": "EUR",
-      "backerCount": 219,
+      "backerCount": 237,
       "campaignEndDate": "2027-01-21T16:30:00Z"
     }
   ]
