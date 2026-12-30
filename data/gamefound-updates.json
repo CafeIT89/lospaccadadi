@@ -1,5 +1,31 @@
 [
   {
+    "id": 54176,
+    "projectId": 13309,
+    "projectName": "Biozero: Tokyo",
+    "projectCreator": "giza-games",
+    "projectSlug": "biozero-tokyo",
+    "title": "Full-Build Edition File Updates + 2 Translations Complete",
+    "excerpt": "We have a few updates to share regarding the game files and translations.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/53aef7b1-1ecc-459c-a127-3b03b2fdcd05.jpg",
+    "publishedAt": "2026-12-30T11:02:23.047Z",
+    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/13",
+    "sequenceNumber": 13
+  },
+  {
+    "id": 54172,
+    "projectId": 1939,
+    "projectName": "Hell Legends",
+    "projectCreator": "hodarispiele",
+    "projectSlug": "hell-legends",
+    "title": "Happy Holidays! There is a great new year ahead of us!",
+    "excerpt": "Hope you had an amazing Christmas holiday and spent the time with your families and loved ones. Nothing pressing to report, just wishing you a happy rest of the year.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/1939/d6605297-0376-4cd1-ad78-d15efe79bee6.png",
+    "publishedAt": "2026-12-30T09:00:00Z",
+    "url": "https://gamefound.com/en/projects/hodarispiele/hell-legends/updates/37",
+    "sequenceNumber": 37
+  },
+  {
     "id": 54015,
     "projectId": 4948,
     "projectName": "Tekken: The Board Game",
@@ -89,19 +115,6 @@
     "publishedAt": "2026-12-24T09:45:47.877Z",
     "url": "https://gamefound.com/en/projects/ply-games/six-sided-summoner/updates/10",
     "sequenceNumber": 10
-  },
-  {
-    "id": 54085,
-    "projectId": 13309,
-    "projectName": "Biozero: Tokyo",
-    "projectCreator": "giza-games",
-    "projectSlug": "biozero-tokyo",
-    "title": "Files Delivery Update",
-    "excerpt": "The PnP files are ready for download now!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/13309/f3a52f6e-78a4-48e1-976b-dd6824a6287f.jpg",
-    "publishedAt": "2026-12-23T20:40:08.707Z",
-    "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo/updates/12",
-    "sequenceNumber": 12
   },
   {
     "id": 54061,
@@ -687,19 +700,6 @@
     "publishedAt": "2026-12-04T01:24:37.143Z",
     "url": "https://gamefound.com/en/projects/ghostfire-gaming/aberration-oblivions-embrace-expansion-and-reprint/updates/26",
     "sequenceNumber": 26
-  },
-  {
-    "id": 52194,
-    "projectId": 1939,
-    "projectName": "Hell Legends",
-    "projectCreator": "hodarispiele",
-    "projectSlug": "hell-legends",
-    "title": "November Update - Pre-Production Print Components, Last Minute Adjusments, WebApp Screenshots, Production Limits and BGG Microbadge",
-    "excerpt": "November is over and we're going full speed ahead! Our Pre-Production Print Components have arrived and passed inspection, bringing us another big step closer to the finish line. We're also sharing updates on the WebApp, improved Player Aids and more.",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/1939/c73b31dd-f8d0-4e92-8235-a39defd290aa.jpg",
-    "publishedAt": "2026-12-01T14:49:29.187Z",
-    "url": "https://gamefound.com/en/projects/hodarispiele/hell-legends/updates/36",
-    "sequenceNumber": 36
   },
   {
     "id": 51002,
