@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T23:49:57.408Z",
+  "updatedAt": "2026-12-31T06:08:57.325Z",
   "projects": [
     {
       "name": "The Book Women",
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 149591.07,
+      "fundsGathered": 149950.07,
       "currency": "EUR",
-      "backerCount": 2118,
+      "backerCount": 2123,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -16,9 +16,9 @@
       "creator": "Queti Tectonics",
       "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
-      "fundsGathered": 76819.1,
+      "fundsGathered": 77320.1,
       "currency": "USD",
-      "backerCount": 314,
+      "backerCount": 318,
       "campaignEndDate": "2027-01-15T12:00:00Z"
     },
     {
@@ -26,30 +26,30 @@
       "creator": "Steinbock-Brettspiele",
       "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
-      "fundsGathered": 43498.81,
+      "fundsGathered": 43754.5,
       "currency": "EUR",
-      "backerCount": 505,
+      "backerCount": 510,
       "campaignEndDate": "2027-01-20T19:00:00Z"
-    },
-    {
-      "name": "ORCHESTRA",
-      "creator": "Board Game Bureau",
-      "url": "https://gamefound.com/projects/bgbureau/orchestra",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/11770/f2092f8c-c75c-40f7-9c47-d4c4e961c3f3.png",
-      "fundsGathered": 14143.51,
-      "currency": "USD",
-      "backerCount": 137,
-      "campaignEndDate": "2026-12-31T02:59:00Z"
     },
     {
       "name": "Todai-ji",
       "creator": "giochix",
       "url": "https://gamefound.com/projects/giochix/today-ji",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8568/26e33007-d003-4155-b0d2-8c577f2c6e46.jpg",
-      "fundsGathered": 12893.79,
+      "fundsGathered": 13385.15,
       "currency": "EUR",
-      "backerCount": 237,
+      "backerCount": 247,
       "campaignEndDate": "2027-01-21T16:30:00Z"
+    },
+    {
+      "name": "KINGDOMS TCG | EXPANDED DOMAIN",
+      "creator": "B-E-S-I / Jacob Blake / John Kingdoms",
+      "url": "https://gamefound.com/projects/besi/kingdoms-tcg--the-expansion",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/13041/da5d4ce4-97b0-4b2f-aa1d-c630622bd5a3.png",
+      "fundsGathered": 6448.17,
+      "currency": "CAD",
+      "backerCount": 15,
+      "campaignEndDate": "2027-01-01T03:29:00Z"
     }
   ]
 }
