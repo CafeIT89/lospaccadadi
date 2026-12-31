@@ -1,5 +1,18 @@
 [
   {
+    "id": 50685,
+    "projectId": 9719,
+    "projectName": "The Lord of the Rings: Ascension",
+    "projectCreator": "stoneblade",
+    "projectSlug": "the-lord-of-the-rings-ascension",
+    "title": "New Art: Grond & Proudfoot Heckler",
+    "excerpt": "We’re back with another look at two new pieces of art from The Lord of the Rings™: Ascension™",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/9719/8bdb962d-c7ae-482f-ba9e-a5f98cf0b378.png",
+    "publishedAt": "2026-12-31T17:00:00Z",
+    "url": "https://gamefound.com/en/projects/stoneblade/the-lord-of-the-rings-ascension/updates/54",
+    "sequenceNumber": 54
+  },
+  {
     "id": 54176,
     "projectId": 13309,
     "projectName": "Biozero: Tokyo",
@@ -232,19 +245,6 @@
     "publishedAt": "2026-12-22T18:42:07.367Z",
     "url": "https://gamefound.com/en/projects/chip-theory-games/too-little-time/updates/15",
     "sequenceNumber": 15
-  },
-  {
-    "id": 48616,
-    "projectId": 9719,
-    "projectName": "The Lord of the Rings: Ascension",
-    "projectCreator": "stoneblade",
-    "projectSlug": "the-lord-of-the-rings-ascension",
-    "title": "New Art: Merry & Pippin",
-    "excerpt": "We’re back with another look at two new pieces of art from The Lord of the Rings™: Ascension™",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/9719/e8ec37aa-6b25-43c6-a582-52b5d2baaec7.png",
-    "publishedAt": "2026-12-22T17:00:00Z",
-    "url": "https://gamefound.com/en/projects/stoneblade/the-lord-of-the-rings-ascension/updates/53",
-    "sequenceNumber": 53
   },
   {
     "id": 53971,
