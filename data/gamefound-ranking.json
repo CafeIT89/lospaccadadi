@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T23:30:23.497Z",
+  "updatedAt": "2027-01-01T06:44:02.434Z",
   "projects": [
     {
       "name": "The Book Women",
       "creator": "SaltandPepper",
       "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "fundsGathered": 151549.59,
+      "fundsGathered": 151770.39,
       "currency": "EUR",
-      "backerCount": 2147,
+      "backerCount": 2150,
       "campaignEndDate": "2027-01-07T15:00:00Z"
     },
     {
@@ -16,9 +16,9 @@
       "creator": "Queti Tectonics",
       "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
-      "fundsGathered": 78599.1,
+      "fundsGathered": 78989.1,
       "currency": "USD",
-      "backerCount": 324,
+      "backerCount": 326,
       "campaignEndDate": "2027-01-15T12:00:00Z"
     },
     {
@@ -26,9 +26,9 @@
       "creator": "Steinbock-Brettspiele",
       "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
-      "fundsGathered": 44386.42,
+      "fundsGathered": 44598.24,
       "currency": "EUR",
-      "backerCount": 520,
+      "backerCount": 522,
       "campaignEndDate": "2027-01-20T19:00:00Z"
     },
     {
@@ -36,20 +36,20 @@
       "creator": "giochix",
       "url": "https://gamefound.com/projects/giochix/today-ji",
       "image": "https://imgcdn.gamefound.com/projectimage/projects/8568/26e33007-d003-4155-b0d2-8c577f2c6e46.jpg",
-      "fundsGathered": 14503.63,
+      "fundsGathered": 14750.58,
       "currency": "EUR",
-      "backerCount": 265,
+      "backerCount": 270,
       "campaignEndDate": "2027-01-21T16:30:00Z"
     },
     {
-      "name": "KINGDOMS TCG | EXPANDED DOMAIN",
-      "creator": "B-E-S-I / Jacob Blake / John Kingdoms",
-      "url": "https://gamefound.com/projects/besi/kingdoms-tcg--the-expansion",
-      "image": "https://imgcdn.gamefound.com/projectimage/projects/13041/da5d4ce4-97b0-4b2f-aa1d-c630622bd5a3.png",
-      "fundsGathered": 7602.11,
-      "currency": "CAD",
-      "backerCount": 18,
-      "campaignEndDate": "2027-01-01T03:29:00Z"
+      "name": "TINY DUNGEON ED. 10º ANIVERSARIO",
+      "creator": "Akuma Studio",
+      "url": "https://gamefound.com/projects/akumastudio/tiny-dungeon-ed-10-aniversario",
+      "image": "https://imgcdn.gamefound.com/projectimage/projects/13775/ec860476-ac8b-41e3-a2fb-8c58c81c12d1.jpg",
+      "fundsGathered": 3030,
+      "currency": "EUR",
+      "backerCount": 22,
+      "campaignEndDate": "2027-01-07T22:59:00Z"
     }
   ]
 }

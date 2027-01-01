@@ -1,5 +1,18 @@
 [
   {
+    "id": 54201,
+    "projectId": 8203,
+    "projectName": "Dead Men Tales",
+    "projectCreator": "asmodee",
+    "projectSlug": "dead-men-tales",
+    "title": "Closing Out the Year with Painted Plaguebearer Survivors and Samples!",
+    "excerpt": "A year-end check-in with photos of the Plaguebearer painted miniatures and enamel pin samples.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8203/887e4208-966e-4a0a-b972-3cb3726237f0.png",
+    "publishedAt": "2027-01-01T03:54:14.033Z",
+    "url": "https://gamefound.com/en/projects/asmodee/dead-men-tales/updates/123",
+    "sequenceNumber": 123
+  },
+  {
     "id": 50685,
     "projectId": 9719,
     "projectName": "The Lord of the Rings: Ascension",
@@ -635,19 +648,6 @@
     "publishedAt": "2026-12-05T15:00:00Z",
     "url": "https://gamefound.com/en/projects/tabletop-tycoon/fable-quest/updates/19",
     "sequenceNumber": 19
-  },
-  {
-    "id": 52391,
-    "projectId": 8203,
-    "projectName": "Dead Men Tales",
-    "projectCreator": "asmodee",
-    "projectSlug": "dead-men-tales",
-    "title": "Production Update – Graphic Previews",
-    "excerpt": "An updated WIP Rulebook and a handful of cards you haven’t seen yet!",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8203/93d7d9f8-f4ed-4c5e-bd92-94ab2f4a7eaf.png",
-    "publishedAt": "2026-12-05T14:18:10.333Z",
-    "url": "https://gamefound.com/en/projects/asmodee/dead-men-tales/updates/122",
-    "sequenceNumber": 122
   },
   {
     "id": 52337,
