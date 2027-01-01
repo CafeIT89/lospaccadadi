@@ -1,5 +1,18 @@
 [
   {
+    "id": 54233,
+    "projectId": 8391,
+    "projectName": "Barbaric: Crown of the Frost",
+    "projectCreator": "hexa-house",
+    "projectSlug": "barbaric-crown-of-the-frost",
+    "title": "Happy New Year 2027! — A New Year, A Better BARBARIC!",
+    "excerpt": "Happy New Year to all our BARBARIC Backers! We are currently focused on gameplay testing, refining the dismount mechanics, and rebalancing existing characters to deliver a more polished and enjoyable gameplay experience.",
+    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8391/82e9f8d5-caf6-4040-9cb0-75e228246fa0.jpg",
+    "publishedAt": "2027-01-01T12:32:41.187Z",
+    "url": "https://gamefound.com/en/projects/hexa-house/barbaric-crown-of-the-frost/updates/21",
+    "sequenceNumber": 21
+  },
+  {
     "id": 54201,
     "projectId": 8203,
     "projectName": "Dead Men Tales",
@@ -869,19 +882,6 @@
     "publishedAt": "2026-10-23T12:00:34.917Z",
     "url": "https://gamefound.com/en/projects/awaken-realms/labyrinth/updates/28",
     "sequenceNumber": 28
-  },
-  {
-    "id": 48238,
-    "projectId": 8391,
-    "projectName": "Barbaric: Crown of the Frost",
-    "projectCreator": "hexa-house",
-    "projectSlug": "barbaric-crown-of-the-frost",
-    "title": "🇩🇪 HEXA HOUSE IS HEADING TO SPIEL ESSEN 2026! 🎲",
-    "excerpt": "Greetings from Essen, Germany! 🇩🇪",
-    "image": "https://imgcdn.gamefound.com/projectupdatethumb/projects/8391/7a2159cd-047a-4abe-8e38-d0e8ca2cbdbd.jpg",
-    "publishedAt": "2026-10-21T14:51:57.853Z",
-    "url": "https://gamefound.com/en/projects/hexa-house/barbaric-crown-of-the-frost/updates/20",
-    "sequenceNumber": 20
   },
   {
     "id": 48083,
